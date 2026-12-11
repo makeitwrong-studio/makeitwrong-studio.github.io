@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" data-l="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make It Wrong Studio · YouTube channel</title>
+<meta name="description" content="The main YouTube channel of Make It Wrong Studio: videos from all our channels (Leo &amp; Trixie Adventures, Happily Ever Felt, Midnight for Lazy Souls, Inside Quiet Window) plus trailers and gameplay from our mobile games.">
+<link rel="canonical" href="https://makeitwrong-studio.github.io/studio/">
+<link rel="icon" href="icon.png">
+<script>(function(){var l;try{l=(localStorage.getItem('miw-lang')||localStorage.getItem('lp-lang'))}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-l',l);document.documentElement.lang=l})();</script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1430;--bg2:#0e1c40;--fg:#f4efe4;--muted:#a7b2cf;--accent:#ff8a1f;--seal:#f2563c;--card:#122350;--line:#253a6e;--ok:#5fd0a0;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 620px at 50% -200px,#1c2f6a 0%,var(--bg) 60%) fixed,var(--bg);color:var(--fg);font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.65;padding:0 max(16px,env(safe-area-inset-left));overflow-x:hidden}
+main{max-width:880px;margin:0 auto;padding:28px 0 64px}
+img{max-width:100%}
+a{color:var(--accent);font-weight:600}
+/* header (same pattern as other sub pages) */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.back{font-size:.9rem;color:var(--accent);font-weight:600}
+.right{display:flex;gap:10px;align-items:center}
+.brand{display:inline-flex;align-items:center;background:#173041;color:#fff;border-radius:12px;padding:8px 14px;font-weight:700;letter-spacing:.08em;font-size:.9rem;text-decoration:none;line-height:1.2;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.brand .r{display:inline-block;transform:scaleX(-1);color:#ff7a45}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.lang button{font:600 .8rem 'Poppins',sans-serif;border:0;background:none;color:var(--muted);padding:6px 12px;cursor:pointer}
+html[data-l="vi"] .lang [data-set="vi"],html[data-l="en"] .lang [data-set="en"]{background:var(--accent);color:#1a0d00}
+html[data-l="vi"] .en,html[data-l="en"] .vi{display:none!important}
+.app{display:flex;align-items:center;gap:14px;margin:26px 0 14px}
+.app img{width:72px;height:72px;flex:none;border-radius:50%;box-shadow:0 0 0 2px var(--line),0 0 26px rgba(255,138,31,.28)}
+h1{font-family:'Archivo Black','Poppins',sans-serif;font-weight:400;font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.1;margin:0;letter-spacing:.01em}
+.flip{display:inline-block;color:var(--accent);transform:scaleX(-1);text-shadow:0 0 18px rgba(255,138,31,.55)}
+.sub{color:var(--muted);font-size:.95rem}
+/* hero */
+.hero{position:relative;border-radius:22px;overflow:hidden;margin:10px 0 0;box-shadow:0 18px 50px rgba(0,0,0,.5);aspect-ratio:12/5;background:#0b1530}
+@media (max-width:560px){.hero{aspect-ratio:4/3}.hero .mos{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr)}}
+.hero .mos{position:absolute;inset:-6%;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);gap:6px;transform:rotate(-4deg) scale(1.08);animation:drift 16s ease-in-out infinite alternate}
+.hero .mos img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block;filter:saturate(1.05)}
+.hero .veil{position:absolute;inset:0;background:radial-gradient(ellipse 62% 70% at 50% 50%,rgba(10,20,48,.92) 0%,rgba(10,20,48,.78) 45%,rgba(10,20,48,.35) 100%)}
+.hero .wm{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 12px}
+.hero .wm b{font-family:"Archivo Black","Arial Black",sans-serif;font-weight:400;font-size:clamp(1.6rem,7vw,3.6rem);line-height:1;letter-spacing:.02em;color:var(--fg);text-shadow:0 4px 24px rgba(0,0,0,.5)}
+.hero .wm .st{font-family:"Archivo Black",sans-serif;font-size:clamp(.6rem,1.6vw,.85rem);letter-spacing:.3em;color:var(--seal);border:2px solid var(--seal);border-radius:6px;padding:4px 8px 4px 12px;transform:rotate(-7deg);margin:10px 0 0 30%;background:rgba(10,20,48,.6);animation:stampIn .5s cubic-bezier(.3,1.8,.5,1) 1.5s both}
+.hero .wm small{margin-top:12px;font-size:clamp(.62rem,1.5vw,.8rem);letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+@keyframes stampIn{from{opacity:0;transform:rotate(-7deg) scale(2.4)}to{opacity:1;transform:rotate(-7deg) scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.08) 45%,transparent 60%);transform:translateX(-100%);animation:sheen 6s ease-in-out 1.2s infinite}
+@keyframes drift{to{transform:rotate(-4deg) scale(1.14) translateX(-2%)}}
+@keyframes sheen{0%{transform:translateX(-100%)}40%,100%{transform:translateX(100%)}}
+.slogan{font-size:clamp(1.25rem,3.6vw,1.6rem);font-weight:700;margin:22px 0 4px;line-height:1.3}
+.slogan .w{color:var(--accent)}
+.lead{color:var(--muted);font-size:1.02rem;margin:6px 0 0;max-width:62ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#d92d20;color:#fff;text-decoration:none;font-weight:600;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(217,45,32,.35)}
+.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.btn.alt:hover{box-shadow:0 10px 24px rgba(255,138,31,.2)}
+.btn .yt rect{fill:#fff}.btn .yt path{fill:#d92d20}
+.btn.alt .yt rect{fill:#FF0000}.btn.alt .yt path{fill:#fff}
+/* marquee */
+.mq{position:relative;margin:30px calc(50% - 50vw) 8px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq .row{display:flex;gap:12px;width:max-content;animation:mq 60s linear infinite}
+.mq .row.r2{animation-direction:reverse;animation-duration:70s;margin-top:12px}
+.mq img{width:220px;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:1px solid var(--line);flex:none}
+.mq:hover .row{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 12px;text-align:center}
+.stat b{display:block;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:2rem;line-height:1.1;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.85rem;line-height:1.35;display:block;margin-top:4px}
+@media (max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* sections */
+h2{font-size:clamp(1.3rem,3.4vw,1.6rem);margin:46px 0 4px;line-height:1.25}
+h2 .k{display:block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:4px}
+.intro{color:var(--muted);margin:4px 0 16px;max-width:64ch}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;transition:transform .25s,border-color .25s}
+.pill:hover{transform:translateY(-4px);border-color:var(--accent)}
+.pill .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,138,31,.12);font-size:1.4rem;margin-bottom:8px}
+.pill h3{margin:0 0 4px;font-size:1.02rem}
+.pill p{margin:0;color:var(--muted);font-size:.92rem}
+@media (max-width:700px){.pillars{grid-template-columns:1fr}}
+/* games */
+.gcard{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin:14px 0;transition:transform .25s,box-shadow .25s}
+.gcard:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(0,0,0,.35)}
+.gcard .pic{position:relative;overflow:hidden;min-height:180px}
+.gcard .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gcard:hover .pic img{transform:scale(1.05)}
+.gcard .body{padding:18px 20px}
+.gcard h3{margin:2px 0 4px;font-size:1.15rem;line-height:1.3}
+.gcard p{margin:4px 0 10px;color:var(--muted);font-size:.93rem}
+.gi{width:44px;height:44px;border-radius:12px;float:right;margin:0 0 6px 10px}
+.tag{display:inline-block;font-size:.74rem;font-weight:600;border-radius:999px;padding:2px 10px;border:1px solid}
+.tag.live{color:var(--ok);border-color:var(--ok)}.tag.live::before{content:"● "}
+.tag.soon{color:var(--accent);border-color:var(--accent)}
+.tag.wip{color:#d9def0;border-style:dashed;border-color:rgba(217,222,240,.6)}
+.mini{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;padding:7px 14px;border-radius:999px;border:2px solid var(--accent);color:var(--accent);text-decoration:none;margin:2px 6px 2px 0;transition:background .2s}
+.mini.main{background:var(--accent);color:#1a0d00}
+.mini:hover{filter:brightness(1.08)}
+.mini.dash{border-style:dashed;border-color:var(--line);color:var(--muted)}
+@media (max-width:640px){.gcard{grid-template-columns:1fr}.gcard .pic{aspect-ratio:2/1;min-height:0}}
+.devs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.dev{position:relative;border-radius:18px;padding:18px;overflow:hidden;border:1px dashed var(--line);background:linear-gradient(160deg,var(--c1),var(--c2));min-height:180px;transition:transform .25s}
+.dev:hover{transform:translateY(-4px) rotate(-.4deg)}
+.dev .em{font-size:2rem;line-height:1;display:block;margin-bottom:8px;animation:bob 3.4s ease-in-out infinite}
+.dev:nth-child(2) .em{animation-delay:.6s}.dev:nth-child(3) .em{animation-delay:1.2s}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.dev h3{margin:0 0 4px;font-size:1rem;line-height:1.3}
+.dev p{margin:0 0 10px;font-size:.88rem;color:#d9def0}
+@media (max-width:760px){.devs{grid-template-columns:1fr}}
+/* channels */
+.chs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.ch:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(0,0,0,.35);border-color:var(--cc)}
+.ch .cov{position:relative;aspect-ratio:12/5;overflow:hidden}
+.ch .cov img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.ch:hover .cov img{transform:scale(1.06)}
+.ch .av{width:58px;height:58px;border-radius:50%;margin:-30px 0 0 16px;position:relative;border:3px solid var(--card);background:var(--card);object-fit:contain}
+.ch .cb{padding:4px 18px 18px;display:flex;flex-direction:column;flex:1}
+.ch h3{margin:6px 0 2px;font-size:1.08rem}
+.ch h3 .c{color:var(--cc)}
+.ch .for{font-size:.78rem;color:var(--cc);font-weight:600;letter-spacing:.04em}
+.ch p{margin:6px 0 12px;color:var(--muted);font-size:.92rem;flex:1}
+.age{display:inline-block;font-size:.72rem;font-weight:700;border-radius:6px;padding:0 6px;background:#b3261e;color:#fff;margin-left:6px;vertical-align:2px}
+@media (max-width:640px){.chs{grid-template-columns:1fr}}
+/* what you'll watch */
+.watch{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+@media (max-width:820px){.watch{grid-template-columns:repeat(2,minmax(0,1fr))}.watch .wi:last-child{grid-column:1/-1}}
+.wi{flex-direction:column}
+.wi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.wi .e{font-size:1.4rem;line-height:1.2}
+.wi b{display:block;font-size:.95rem}
+.wi span{color:var(--muted);font-size:.86rem;line-height:1.45;display:block}
+/* how */
+.how{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 22px 16px}
+.how ol{margin:12px 0 4px;padding-left:1.3em}
+.how li{margin:8px 0}
+.how li::marker{color:var(--accent);font-weight:700}
+/* final cta */
+.cta{position:relative;text-align:center;margin:52px 0 10px;padding:38px 20px 34px;border-radius:24px;background:radial-gradient(600px 260px at 50% 0,#22397d,#101f49);border:1px solid var(--line);overflow:hidden}
+.cta .big{font-family:'Archivo Black',sans-serif;font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.1;margin:0}
+.cta .big .flip{animation:flipR 4s ease-in-out infinite}
+@keyframes flipR{0%,55%{transform:scaleX(1);color:var(--fg);text-shadow:none}70%,100%{transform:scaleX(-1);color:var(--accent);text-shadow:0 0 18px rgba(255,138,31,.55)}}
+.cta p{color:var(--muted);margin:10px auto 18px;max-width:52ch}
+.cta .btns{justify-content:center}
+.stamp{position:absolute;right:18px;top:16px;font-family:'Archivo Black',sans-serif;font-size:.72rem;letter-spacing:.28em;color:var(--seal);border:2px solid var(--seal);border-radius:6px;padding:5px 8px 5px 11px;transform:rotate(-8deg);opacity:.85}
+footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:34px}
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.app .flip{animation:flipIn 1.4s cubic-bezier(.3,1.6,.5,1) .4s both}
+@keyframes flipIn{from{transform:scaleX(1);color:var(--fg);text-shadow:none}to{transform:scaleX(-1)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero .mos{transform:rotate(-4deg) scale(1.08)}}
+</style></head><body><main>
+<div class="top"><a class="back" href="../">← Make It Wrong Studio</a>
+<div class="right"><div class="lang" role="group" aria-label="Language"><button type="button" data-set="vi">Tiếng Việt</button><button type="button" data-set="en">English</button></div>
+<a class="brand" href="../" aria-label="Make It Wrong Studio">MAKE IT W<span class="r">R</span>ONG</a></div></div>
+
+<div class="app"><img src="icon.png" alt="Make It Wrong Studio channel avatar" width="72" height="72">
+<div><h1>Make It W<span class="flip">R</span>ong Studio</h1><div class="sub"><span class="vi">Kênh YouTube chung của studio</span><span class="en">The studio's main YouTube channel</span> · @MakeItWrongStudio</div></div></div>
+
+<div class="hero" role="img" aria-label="Make It Wrong Studio: games, stories and music"><div class="mos"><img src="../leo-trixie/hero.jpg" alt=""><img src="../spiritsealchronicles/img/shot1_en.jpg" alt=""><img src="../happily-ever-felt/img/ep2.jpg" alt=""><img src="../inside-quiet-window/img/a2.jpg" alt=""><img src="../nua-dem/img/ep1.jpg" alt=""><img src="../little-paws/img/shot1_en.jpg" alt=""><img src="../beast-guardians/cover.jpg" alt=""><img src="../happily-ever-felt/img/ep5.jpg" alt=""><img src="../inside-quiet-window/img/a6.jpg" alt=""></div><div class="veil"></div><div class="wm"><b>MAKE IT W<span class="flip">R</span>ONG</b><span class="st">◆ STUDIO ◆</span><small><span class="vi">Game · Truyện · Âm nhạc</span><span class="en">Games · Stories · Music</span></small></div></div>
+
+<p class="slogan"><span class="vi">Làm “sai” một chút, để mọi thứ <span class="w">vui hơn rất nhiều.</span></span><span class="en">We make it a little wrong, so it turns out <span class="w">a lot more fun.</span></span></p>
+<p class="lead"><span class="vi">Đây là nơi mọi thứ của Make It Wrong Studio gặp nhau: khủng long và Cổng Thời Gian, cổ tích khâu bằng vải nỉ, những câu chuyện kỳ bí lúc nửa đêm, những bản lo-fi bên ô cửa sổ, và cả những Linh thú đang chờ bạn phong ấn. Một kênh, đủ mọi thế giới.</span><span class="en">This is where everything from Make It Wrong Studio comes together: dinosaurs and the Time Gate, fairy tales stitched in felt, midnight mysteries, lo-fi albums by the window, and spirit beasts waiting to be sealed. One channel, every world we build.</span></p>
+<div class="btns"><a class="btn" href="https://www.youtube.com/@MakeItWrongStudio"><svg class="yt" viewBox="0 0 28 20" width="21" height="15" aria-hidden="true"><rect width="28" height="20" rx="5"/><path d="M11 5.5v9l8-4.5z"/></svg><span class="vi">Xem trên YouTube</span><span class="en">Watch on YouTube</span></a><a class="btn alt" href="https://www.youtube.com/@MakeItWrongStudio?sub_confirmation=1"><span class="vi">🔔 Đăng ký kênh</span><span class="en">🔔 Subscribe</span></a></div>
+
+<div class="mq" aria-hidden="true">
+<div class="row"><img src="../happily-ever-felt/img/ep1.jpg" alt=""><img src="../spiritsealchronicles/img/shot1_en.jpg" alt=""><img src="../inside-quiet-window/img/a1.jpg" alt=""><img src="../nua-dem/img/ep1.jpg" alt=""><img src="../happily-ever-felt/img/ep2.jpg" alt=""><img src="../little-paws/img/shot1_en.jpg" alt=""><img src="../inside-quiet-window/img/a2.jpg" alt=""><img src="../happily-ever-felt/img/ep3.jpg" alt=""><img src="../nua-dem/img/ep2.jpg" alt=""><img src="../spiritsealchronicles/img/shot2_en.jpg" alt=""><img src="../happily-ever-felt/img/ep1.jpg" alt=""><img src="../spiritsealchronicles/img/shot1_en.jpg" alt=""><img src="../inside-quiet-window/img/a1.jpg" alt=""><img src="../nua-dem/img/ep1.jpg" alt=""><img src="../happily-ever-felt/img/ep2.jpg" alt=""><img src="../little-paws/img/shot1_en.jpg" alt=""><img src="../inside-quiet-window/img/a2.jpg" alt=""><img src="../happily-ever-felt/img/ep3.jpg" alt=""><img src="../nua-dem/img/ep2.jpg" alt=""><img src="../spiritsealchronicles/img/shot2_en.jpg" alt=""></div>
+<div class="row r2"><img src="../inside-quiet-window/img/a5.jpg" alt=""><img src="../happily-ever-felt/img/ep4.jpg" alt=""><img src="../nua-dem/img/ep3.jpg" alt=""><img src="../spiritsealchronicles/img/shot3_en.jpg" alt=""><img src="../happily-ever-felt/img/ep5.jpg" alt=""><img src="../inside-quiet-window/img/a8.jpg" alt=""><img src="../nua-dem/img/ep4.jpg" alt=""><img src="../happily-ever-felt/img/ep6.jpg" alt=""><img src="../little-paws/img/shot3_en.jpg" alt=""><img src="../inside-quiet-window/img/a3.jpg" alt=""><img src="../inside-quiet-window/img/a5.jpg" alt=""><img src="../happily-ever-felt/img/ep4.jpg" alt=""><img src="../nua-dem/img/ep3.jpg" alt=""><img src="../spiritsealchronicles/img/shot3_en.jpg" alt=""><img src="../happily-ever-felt/img/ep5.jpg" alt=""><img src="../inside-quiet-window/img/a8.jpg" alt=""><img src="../nua-dem/img/ep4.jpg" alt=""><img src="../happily-ever-felt/img/ep6.jpg" alt=""><img src="../little-paws/img/shot3_en.jpg" alt=""><img src="../inside-quiet-window/img/a3.jpg" alt=""></div>
+</div>
+
+<div class="stats rv">
+<div class="stat"><b data-n="2">2</b><span class="vi">game đã có trên Google Play</span><span class="en">games out now on Google Play</span></div>
+<div class="stat"><b data-n="4">4</b><span class="vi">game mới đang được làm</span><span class="en">new games in the works</span></div>
+<div class="stat"><b data-n="4">4</b><span class="vi">kênh YouTube, mỗi kênh một thế giới</span><span class="en">YouTube channels, one world each</span></div>
+<div class="stat"><b data-n="5">5</b><span class="vi">ngôn ngữ trong game Spirit Seal</span><span class="en">languages in Spirit Seal</span></div>
+</div>
+
+<h2 class="rv"><span class="k"><span class="vi">Tinh thần studio</span><span class="en">Our spirit</span></span><span class="vi">Vì sao lại là “Make It Wrong”?</span><span class="en">Why “Make It Wrong”?</span></h2>
+<p class="intro rv"><span class="vi">Chữ R lật ngược trong logo là lời hứa của chúng tôi: dám thử cách làm khác, rồi chăm chút đến khi nó thật sự đúng với người chơi và người xem.</span><span class="en">The flipped R in our logo is a promise: dare to try it differently, then polish until it feels exactly right for the people playing and watching.</span></p>
+<div class="pillars">
+<div class="pill rv"><div class="ic">🔄</div><h3><span class="vi">Thử điều lạ trước</span><span class="en">Try the odd idea first</span></h3><p><span class="vi">Khủng long du hành thời gian, cổ tích bằng vải nỉ, game phong ấn Linh thú Ngũ Hành: ý tưởng nào lạ mà hay, chúng tôi làm.</span><span class="en">Time-travelling dinosaurs, felt fairy tales, a Five-Element spirit beast RPG: if an idea is odd and good, we make it.</span></p></div>
+<div class="pill rv"><div class="ic">🎨</div><h3><span class="vi">Chăm chút từng chi tiết</span><span class="en">Care in every detail</span></h3><p><span class="vi">Từ một khung hình, một tiếng động đến màn chơi cuối cùng, mọi thứ được xem lại, chỉnh sửa và kiểm tra trước khi ra mắt.</span><span class="en">From a single frame or sound to the very last level, everything is reviewed, refined and tested before release.</span></p></div>
+<div class="pill rv"><div class="ic">🌏</div><h3><span class="vi">Cho mọi lứa tuổi, khắp thế giới</span><span class="en">For every age, everywhere</span></h3><p><span class="vi">Có góc cho các bé, có góc cho người lớn; có tiếng Việt, tiếng Anh và nhiều ngôn ngữ khác.</span><span class="en">A corner for kids, a corner for grown-ups, in Vietnamese, English and more languages.</span></p></div>
+</div>
+
+<h2 class="rv"><span class="k"><span class="vi">Game của studio</span><span class="en">Our games</span></span><span class="vi">Chơi ngay trên điện thoại</span><span class="en">Play now on your phone</span></h2>
+<p class="intro rv"><span class="vi">Trên kênh có trailer, gameplay và những khoảnh khắc đẹp nhất từ các game của chúng tôi.</span><span class="en">On the channel you'll find trailers, gameplay and the best moments from our games.</span></p>
+
+<div class="gcard rv"><div class="pic"><img src="../spiritsealchronicles/feature.jpg" alt="Spirit Seal Chronicles feature art" loading="lazy"></div>
+<div class="body"><img class="gi" src="../spiritsealchronicles/icon.png" alt=""><span class="tag live"><span class="vi">Đã phát hành</span><span class="en">Out now</span></span>
+<h3><span class="vi">Linh Thú Ký: Spirit Seal</span><span class="en">Spirit Seal Chronicles</span></h3>
+<p><span class="vi">Game nhập vai đánh theo lượt: phong ấn Linh thú Ngũ Hành, xây đội hình 3 đấu 3 và khám phá vùng đất Mộc. Lồng tiếng Việt và Anh.</span><span class="en">A turn-based RPG: seal Spirit Beasts of the Five Elements, build your 3 vs 3 team and explore the Wood region. Voiced in Vietnamese and English.</span></p>
+<a class="mini main" href="../spiritsealchronicles/"><span class="vi">Trang game</span><span class="en">Game page</span></a><a class="mini" href="https://play.google.com/store/apps/details?id=com.makeitwrongstudio.spiritsealchronicles">Google Play</a></div></div>
+
+<div class="gcard rv"><div class="pic"><img class="vi" src="../little-paws/img/feature_vi.jpg" alt="Little Paws feature art" loading="lazy"><img class="en" src="../little-paws/img/feature_en.jpg" alt="Little Paws feature art" loading="lazy"></div>
+<div class="body"><img class="gi" src="../little-paws/icon.png" alt=""><span class="tag live"><span class="vi">Đã phát hành</span><span class="en">Out now</span></span>
+<h3>Little Paws</h3>
+<p><span class="vi">Nuôi và sưu tầm 100 giống mèo đáng yêu, trang trí 20 căn phòng, kèm 3 mini game mỗi game 600 màn. Thư giãn, không áp lực.</span><span class="en">Raise and collect 100 adorable cat breeds, decorate 20 rooms, plus 3 mini games with 600 levels each. Cozy and pressure-free.</span></p>
+<a class="mini main" href="../little-paws/"><span class="vi">Trang game</span><span class="en">Game page</span></a><a class="mini" href="https://play.google.com/store/apps/details?id=com.makeitwrongstudio.littlepaws">Google Play</a></div></div>
+
+<div class="gcard rv"><div class="pic"><img src="../beast-guardians/cover.jpg" alt="Spirit Seal: Beast Guardians cover" loading="lazy"></div>
+<div class="body"><img class="gi" src="../beast-guardians/icon.png" alt=""><span class="tag soon"><span class="vi">Sắp ra mắt</span><span class="en">Coming soon</span></span>
+<h3><span class="vi">Linh Thú Hộ Trận</span><span class="en">Spirit Seal: Beast Guardians</span></h3>
+<p><span class="vi">Triệu hồi Linh thú sáu hệ, giữ vững các đường trận và bảo vệ Đền Thiêng trước Ma tộc xảo quyệt.</span><span class="en">Summon Spirit Beasts of six elements, hold the lanes and guard the Sacred Shrine against a cunning Demon Clan.</span></p>
+<a class="mini main" href="../beast-guardians/"><span class="vi">Trang game</span><span class="en">Game page</span></a><span class="mini dash"><span class="vi">Sắp có trên Google Play</span><span class="en">Coming to Google Play</span></span></div></div>
+
+<div class="devs">
+<div class="dev rv" style="--c1:#2a1f5c;--c2:#123a52"><span class="em">🫙</span><span class="tag wip"><span class="vi">Đang phát triển</span><span class="en">In development</span></span><h3>Spirit Seal: Seal Sort</h3><p><span class="vi">Game xếp ấn giải đố nhẹ nhàng: gom Linh ấn Ngũ Hành vào đúng hũ, có Linh thú hộ ấn giúp sức.</span><span class="en">A relaxing sort puzzle: gather Five-Element seals into the right jars, with guardian beasts lending a hand.</span></p></div>
+<div class="dev rv" style="--c1:#0d3b5a;--c2:#15524f"><span class="em">🏝️</span><span class="tag wip"><span class="vi">Đang phát triển</span><span class="en">In development</span></span><h3>Floatress: Ocean Survival</h3><p><span class="vi">Sinh tồn trên biển hậu tận thế, pixel art: nối những hòn đảo nổi, xây pháo đài và chống lại quái vật biển khổng lồ.</span><span class="en">Pixel-art sea survival after the end of the world: link floating islands, build a fortress and hold off giant sea monsters.</span></p></div>
+<div class="dev rv" style="--c1:#5a2a1a;--c2:#3a1f4f"><span class="em">🍜</span><span class="tag wip"><span class="vi">Đang phát triển</span><span class="en">In development</span></span><h3>Mix &amp; Munch Street</h3><p><span class="vi">Làm chủ sạp đồ ăn phố đêm, pixel art: tự phối món từ hàng trăm nguyên liệu, đặt tên và chinh phục cả con phố.</span><span class="en">Pixel-art night-market tycoon: mix your own dishes from hundreds of ingredients, name them and win the whole street.</span></p></div>
+</div>
+
+<h2 class="rv"><span class="k"><span class="vi">Kênh YouTube</span><span class="en">YouTube channels</span></span><span class="vi">Bốn kênh, bốn thế giới</span><span class="en">Four channels, four worlds</span></h2>
+<p class="intro rv"><span class="vi">Mỗi kênh có phong cách riêng và người xem riêng. Kênh studio gom tất cả về một chỗ, để bạn không bỏ lỡ tập nào.</span><span class="en">Each channel has its own style and audience. The studio channel brings them all together, so you never miss an episode.</span></p>
+<div class="chs">
+<div class="ch rv" style="--cc:#7FD1BC"><div class="cov"><img src="../leo-trixie/hero.jpg" alt="" loading="lazy"></div><img class="av" src="../leo-trixie/icon.png" alt="Leo &amp; Trixie Adventures avatar"><div class="cb"><span class="for"><span class="vi">Cho các bé</span><span class="en">For kids</span></span><h3><span class="c">Leo &amp; Trixie</span> Adventures</h3><p><span class="vi">Leo và cô bạn khủng long ba sừng Trixie qua Cổng Thời Gian, gặp những loài khủng long có thật. Kiến thức dựa trên cổ sinh vật học, kể bằng hoạt hình vui nhộn.</span><span class="en">Leo and his triceratops friend Trixie step through the Time Gate to meet real dinosaurs. Real paleontology, told through playful animation.</span></p><div><a class="mini main" href="../leo-trixie/"><span class="vi">Trang kênh</span><span class="en">Channel page</span></a><a class="mini" href="https://www.youtube.com/@Leo_Trixie.Adventures">YouTube</a></div></div></div>
+<div class="ch rv" style="--cc:#F08A7E"><div class="cov"><img src="../happily-ever-felt/hero.jpg" alt="" loading="lazy"></div><img class="av" src="../happily-ever-felt/icon.png" alt="Happily Ever Felt avatar"><div class="cb"><span class="for"><span class="vi">Cho các bé và cả nhà</span><span class="en">For kids and families</span></span><h3><span class="c">Happily Ever Felt</span></h3><p><span class="vi">Truyện cổ tích khắp thế giới được khâu lại bằng vải nỉ, đúng nguồn gốc từng câu chuyện, nhẹ nhàng cho giờ đi ngủ. Có tiếng Anh và tiếng Việt.</span><span class="en">Fairy tales from around the world stitched in felt, true to each story's origin and gentle enough for bedtime. In English and Vietnamese.</span></p><div><a class="mini main" href="../happily-ever-felt/"><span class="vi">Trang kênh</span><span class="en">Channel page</span></a><a class="mini" href="https://www.youtube.com/@HappilyEverFelt">YouTube</a></div></div></div>
+<div class="ch rv" style="--cc:#ff9e30"><div class="cov"><img src="../nua-dem/hero.jpg" alt="" loading="lazy"></div><img class="av" src="../nua-dem/icon.png" alt="Nửa Đêm cho Người Lười avatar" style="object-fit:cover"><div class="cb"><span class="for"><span class="vi">Cho người trưởng thành</span><span class="en">For adults</span><span class="age">18+</span></span><h3><span class="c">Nửa Đêm</span> <span class="vi">cho Người Lười</span><span class="en">· Midnight for Lazy Souls</span></h3><p><span class="vi">00:00. Đèn tắt. Những chuyện kỳ bí có ghi chép từ khắp thế giới, kể bằng tranh sơn dầu chuyển động. Rợn vừa đủ, không máu me.</span><span class="en">00:00. Lights out. Documented mysteries and strange tales from around the world, told in moving oil paintings. Eerie, never gory.</span></p><div><a class="mini main" href="../nua-dem/"><span class="vi">Trang kênh</span><span class="en">Channel page</span></a><a class="mini" href="https://www.youtube.com/@N%E1%BB%ADa%C4%90%C3%AAmchoNg%C6%B0%E1%BB%9DiL%C6%B0%E1%BB%9Di">YouTube</a></div></div></div>
+<div class="ch rv" style="--cc:#E7B66F"><div class="cov"><img src="../inside-quiet-window/hero.jpg" alt="" loading="lazy"></div><img class="av" src="../inside-quiet-window/icon.png" alt="Inside Quiet Window avatar" style="object-fit:cover"><div class="cb"><span class="for"><span class="vi">Để học, làm việc, thư giãn</span><span class="en">For study, work and rest</span></span><h3>Inside <span class="c">Quiet</span> Window</h3><p><span class="vi">Mỗi album là một giờ trong ngày nhìn qua cùng một ô cửa sổ, cùng Nori và chú mèo Miso: lo-fi, jazzhop, chillhop và city pop.</span><span class="en">Every album is one hour of the day through the same window, with Nori and her cat Miso: lo-fi, jazzhop, chillhop and city pop.</span></p><div><a class="mini main" href="../inside-quiet-window/"><span class="vi">Trang kênh</span><span class="en">Channel page</span></a><a class="mini" href="https://www.youtube.com/@InsideQuietWindow">YouTube</a></div></div></div>
+</div>
+
+<h2 class="rv"><span class="k"><span class="vi">Trên kênh có gì</span><span class="en">On the channel</span></span><span class="vi">Mỗi tuần một điều mới</span><span class="en">Something new every week</span></h2>
+<div class="watch">
+<div class="wi rv"><span class="e">🦕</span><div><b><span class="vi">Phiêu lưu khủng long</span><span class="en">Dinosaur adventures</span></b><span><span class="vi">Tập mới của Leo &amp; Trixie</span><span class="en">New Leo &amp; Trixie episodes</span></span></div></div>
+<div class="wi rv"><span class="e">🧵</span><div><b><span class="vi">Cổ tích vải nỉ</span><span class="en">Felt fairy tales</span></b><span><span class="vi">Truyện mới từ một đất nước mới</span><span class="en">A new tale from a new country</span></span></div></div>
+<div class="wi rv"><span class="e">🕯️</span><div><b><span class="vi">Chuyện nửa đêm</span><span class="en">Midnight tales</span></b><span><span class="vi">Mở cửa đúng 00:00</span><span class="en">Doors open at 00:00</span></span></div></div>
+<div class="wi rv"><span class="e">🎧</span><div><b><span class="vi">Album lo-fi</span><span class="en">Lo-fi albums</span></b><span><span class="vi">Nghe trọn 45–55 phút</span><span class="en">45–55 minutes each</span></span></div></div>
+<div class="wi rv"><span class="e">🎮</span><div><b><span class="vi">Trailer và gameplay</span><span class="en">Trailers and gameplay</span></b><span><span class="vi">Game mới của studio</span><span class="en">The studio's newest games</span></span></div></div>
+</div>
+
+<h2 class="rv"><span class="k"><span class="vi">Cách chúng tôi làm</span><span class="en">How we make it</span></span><span class="vi">Người kể chuyện, công cụ hiện đại</span><span class="en">Storytellers with modern tools</span></h2>
+<div class="how rv"><ol>
+<li><span class="vi"><b>Ý tưởng và nghiên cứu.</b> Mỗi tập, mỗi game bắt đầu từ nguồn đáng tin: cổ sinh vật học, truyện cổ có ghi chép, tài liệu về những bí ẩn có thật.</span><span class="en"><b>Ideas and research.</b> Every episode and game starts from reliable sources: paleontology, recorded folk tales, documented mysteries.</span></li>
+<li><span class="vi"><b>Sáng tạo có hỗ trợ AI.</b> Chúng tôi dùng công cụ AI cho hình ảnh, giọng đọc và âm nhạc, sau đó studio chọn lọc, chỉnh sửa và kiểm tra kỹ.</span><span class="en"><b>AI-assisted creation.</b> We use AI tools for visuals, voices and music, then the studio curates, edits and checks everything closely.</span></li>
+<li><span class="vi"><b>Đúng và an toàn.</b> Kênh thiếu nhi được đặt là nội dung dành cho trẻ em, kể nhẹ nhàng; kênh người lớn có nhãn rõ ràng.</span><span class="en"><b>Accurate and safe.</b> Kids' channels are set as made for kids and told gently; the adult channel is clearly labelled.</span></li>
+</ol></div>
+
+<div class="cta rv"><span class="stamp">STUDIO</span>
+<p class="big">MAKE IT W<span class="flip">R</span>ONG</p>
+<p><span class="vi">Đăng ký kênh để là người đầu tiên xem tập mới, album mới và game mới của studio.</span><span class="en">Subscribe to be the first to see our new episodes, albums and games.</span></p>
+<div class="btns"><a class="btn" href="https://www.youtube.com/@MakeItWrongStudio?sub_confirmation=1"><svg class="yt" viewBox="0 0 28 20" width="21" height="15" aria-hidden="true"><rect width="28" height="20" rx="5"/><path d="M11 5.5v9l8-4.5z"/></svg><span class="vi">Đăng ký kênh</span><span class="en">Subscribe</span></a><a class="btn alt" href="../"><span class="vi">Về trang chủ studio</span><span class="en">Studio homepage</span></a></div></div>
+
+<footer>© Make It Wrong Studio · <a href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a></footer>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-set]');if(!b)return;var l=b.getAttribute('data-set'),d=document.documentElement;d.setAttribute('data-l',l);d.lang=l;try{localStorage.setItem('miw-lang',l);localStorage.setItem('lp-lang',l)}catch(x){}});</script>
+<script>(function(){var els=document.querySelectorAll('.rv');var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function count(el){var n=+el.getAttribute('data-n'),t0=null;if(red){el.textContent=n;return}function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/900);el.textContent=Math.round(n*p);if(p<1)requestAnimationFrame(f)}el.textContent='0';requestAnimationFrame(f)}
+if(!('IntersectionObserver' in window)||red){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+els.forEach(function(e,i){e.style.transitionDelay=(i%3)*70+'ms';io.observe(e)});})();</script>
+</body></html>
