@@ -158,7 +158,7 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
 var walls=document.querySelectorAll('.wall');
 function fit(w){var im=w.querySelector('img'),W=+im.getAttribute('width'),H=+im.getAttribute('height'),tw=Math.round(w.clientWidth*1.5),th=Math.round(tw*H/W);
 w.style.backgroundSize=tw+'px '+th+'px';w.style.setProperty('--tw',tw+'px');w.style.setProperty('--th',th+'px');
-var d=Math.hypot(tw,th)/35;w.style.setProperty('--t',d.toFixed(1)+'s')}
+var d=Math.hypot(tw,th)/62;w.style.setProperty('--t',d.toFixed(1)+'s')}
 function load(w){if(w.dataset.on)return;w.dataset.on=1;w.style.backgroundImage='url('+w.querySelector('img').getAttribute('src')+')';fit(w);w.classList.add('go')}
 if('IntersectionObserver' in window){var wo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);wo.unobserve(e.target)}})},{rootMargin:'300px'});walls.forEach(function(w){wo.observe(w)})}else{walls.forEach(load)}
 var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){walls.forEach(function(w){if(w.dataset.on)fit(w)})},200)});
