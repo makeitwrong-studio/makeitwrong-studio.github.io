@@ -90,11 +90,12 @@ footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:24px}
 .wallc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px 16px;margin:16px 0}
 .wallc h3{margin:4px 0 4px;font-size:1.08rem}
 .wallc p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
-.wall{--h:clamp(240px,46vw,480px);display:block;position:relative;height:var(--h);overflow:hidden;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
-.wall img{position:absolute;top:0;left:0;width:150%;height:auto;max-width:none;animation:pan var(--d) ease-in-out infinite alternate}
-@keyframes pan{from{transform:translate(0,0)}to{transform:translate(-33.34%,calc(-100% + var(--h)))}}
+.wall{--h:clamp(240px,46vw,480px);display:block;position:relative;height:var(--h);overflow:hidden;border-radius:14px;background-color:var(--bg);border:1px solid var(--line);background-repeat:repeat;image-rendering:pixelated;image-rendering:crisp-edges}
+.wall img{display:none}
+.wall.go{animation:drift var(--t,30s) linear infinite}
+@keyframes drift{from{background-position:0 0}to{background-position:calc(-1*var(--tw)) calc(-1*var(--th))}}
 .wall .zoom{position:absolute;right:10px;bottom:10px;background:var(--accent);color:#fff;font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px}
-@media (prefers-reduced-motion:reduce){.wall img{animation:none;height:auto;width:100%;position:static}.wall{height:auto}}
+@media (prefers-reduced-motion:reduce){.wall.go{animation:none}}
 .cta{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin:28px 0 0}
 .cta b{display:block;font-size:1.1rem;margin-bottom:4px}
 </style>
@@ -153,6 +154,14 @@ function setL(l){d.setAttribute('data-l',l);d.lang=l;try{localStorage.setItem('m
 var nums=document.querySelectorAll('[data-n]');
 function run(el){var n=+el.getAttribute('data-n'),t0=null;function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target);io.unobserve(e.target)}})},{threshold:.4});nums.forEach(function(el){io.observe(el)})}else{nums.forEach(function(el){el.textContent=el.getAttribute('data-n')})}
+
+var walls=document.querySelectorAll('.wall');
+function fit(w){var im=w.querySelector('img'),W=+im.getAttribute('width'),H=+im.getAttribute('height'),tw=Math.round(w.clientWidth*1.5),th=Math.round(tw*H/W);
+w.style.backgroundSize=tw+'px '+th+'px';w.style.setProperty('--tw',tw+'px');w.style.setProperty('--th',th+'px');
+var d=Math.hypot(tw,th)/70;w.style.setProperty('--t',d.toFixed(1)+'s')}
+function load(w){if(w.dataset.on)return;w.dataset.on=1;w.style.backgroundImage='url('+w.querySelector('img').getAttribute('src')+')';fit(w);w.classList.add('go')}
+if('IntersectionObserver' in window){var wo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);wo.unobserve(e.target)}})},{rootMargin:'300px'});walls.forEach(function(w){wo.observe(w)})}else{walls.forEach(load)}
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){walls.forEach(function(w){if(w.dataset.on)fit(w)})},200)});
 document.addEventListener('click',function(e){var b=e.target.closest('[data-set]');if(b)setL(b.getAttribute('data-set'));});
 })();
 </script>
