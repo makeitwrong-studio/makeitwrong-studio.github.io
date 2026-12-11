@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="vi" data-l="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mix &amp; Munch Street · Make It Wrong Studio</title>
+<meta name="description" content="Mix &amp; Munch Street (Phố Mix Món): a pixel night-market food tycoon. Mix 300 ingredients into dishes no one has tasted, name them and grow one little cart into the brightest restaurant on the street. Coming soon to Android.">
+<link rel="canonical" href="https://makeitwrong-studio.github.io/mix-munch-street/">
+<link rel="icon" href="icon.png">
+<meta property="og:image" content="https://makeitwrong-studio.github.io/mix-munch-street/cover.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>(function(){var l;try{l=localStorage.getItem('miw-lang')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-l',l);document.documentElement.lang=l})();</script>
+<style>
+:root{--bg:#fff7f0;--fg:#173041;--muted:#566f7a;--accent:#e2562f;--card:#fff;--line:#f0dccd;--gold:#b7731d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f2029;--fg:#e8f4f1;--muted:#a3bcc5;--accent:#ff8a5c;--card:#163240;--line:#2a4a58;--gold:#ffc46b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f2029;--fg:#e8f4f1;--muted:#a3bcc5;--accent:#ff8a5c;--card:#163240;--line:#2a4a58;--gold:#ffc46b;color-scheme:dark}
+*{box-sizing:border-box}
+img{max-width:100%;height:auto}
+html[data-l="vi"] .en,html[data-l="en"] .vi{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.65;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right))}
+main{max-width:960px;margin:0 auto;padding:24px 0 64px}
+a{color:var(--accent);font-weight:600}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;background:#173041;color:#fff;border-radius:12px;padding:8px 14px;font-weight:700;letter-spacing:.08em;font-size:.9rem;text-decoration:none;line-height:1.2;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.brand .r{display:inline-block;transform:scaleX(-1);color:#ff7a45}
+.back{font-size:.9rem}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.lang button{font:600 .8rem 'Poppins',sans-serif;border:0;background:none;color:var(--muted);padding:6px 12px;cursor:pointer}
+html[data-l="vi"] .lang [data-set="vi"],html[data-l="en"] .lang [data-set="en"]{background:var(--accent);color:#fff}
+.right{display:flex;gap:10px;align-items:center}
+.app{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin:28px 0 18px}
+.app img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 18px rgba(23,48,65,.15)}
+h1{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.12;margin:0}
+.dev{color:var(--accent);font-weight:600;font-size:.95rem;margin-top:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px;background:var(--card)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 22px}
+.btn.soon{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:transparent;color:var(--muted);border:2px dashed var(--line);font-weight:600}
+.hero{width:100%;border-radius:20px;display:block;margin:0 0 4px}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 22px 18px;margin:18px 0}
+h2{font-size:1.2rem;margin:16px 0 6px}
+p{margin:6px 0}
+.hook{font-weight:700;color:var(--gold);letter-spacing:.02em}
+.label{font-size:1.2rem;margin:34px 0 4px}
+.meta{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+.teaser{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;margin:10px 0 4px}
+.teaser div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 6px}
+.teaser b{display:block;font-size:1.5rem;line-height:1.1;color:var(--accent)}
+.teaser span{font-size:.85rem;color:var(--muted)}
+.deck{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:560px){.deck{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:760px){.deck{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.tc{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:2/3;min-width:0;transition:transform .25s ease;animation:rise .6s both;animation-delay:calc(var(--i)*70ms)}
+.tc img{display:block;width:100%;height:100%;object-fit:cover}
+.tc::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.35) 48%,transparent 60%);transform:translateX(-120%);animation:shine 5s ease-in-out infinite;animation-delay:calc(var(--i)*.45s + 1s)}
+.tc:hover{transform:translateY(-6px) rotate(-1deg)}
+@keyframes shine{0%,70%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tc,.tc::after{animation:none}.tc::after{display:none}.tc:hover{transform:none}}
+.more{text-align:center;color:var(--muted);font-size:.95rem;margin:18px 0 0}
+.foot{color:var(--muted);font-size:.9rem;text-align:center;margin-top:28px}
+footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:24px}
+
+.teaser{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:560px){.teaser{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tagline{font-size:clamp(1.15rem,3.4vw,1.5rem);font-weight:700;line-height:1.3;margin:18px 0 4px}
+.feat{display:grid;gap:12px;grid-template-columns:1fr}
+@media (min-width:700px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.f{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 18px}
+.f .ic{font-size:1.5rem;line-height:1}
+.f h3{font-size:1.02rem;margin:8px 0 4px}
+.f p{font-size:.93rem;color:var(--muted);margin:0}
+.px{image-rendering:pixelated;image-rendering:crisp-edges}
+.ing{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ing figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 8px 6px;text-align:center}
+.ing img{height:clamp(56px,12vw,96px);width:auto;max-width:100%;display:block;margin:0 auto}
+.ing figcaption{color:var(--muted);font-size:.82rem}
+.dishes{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (min-width:560px){.dishes{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:14px;aspect-ratio:1;display:grid;place-items:center;animation:rise .6s both;animation-delay:calc(var(--i)*60ms);transition:transform .25s}
+.dish:hover{transform:translateY(-4px) rotate(-2deg)}
+.dish img{width:86%}
+.dish.mys{color:var(--accent);font:700 2.6rem 'Poppins',sans-serif;border:2px dashed var(--line)}
+.stalls{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:700px){.stalls{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stalls img{width:100%;aspect-ratio:6/5;object-fit:contain;object-position:center bottom;display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px}
+.crowd{width:100%;display:block}
+
+.big{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr));margin:10px 0 6px}
+@media (min-width:640px){.big{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.big div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 8px;text-align:center;font-size:.85rem;color:var(--muted)}
+.big b{display:block;font-size:clamp(2rem,6vw,2.8rem);line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.wallc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px 16px;margin:16px 0}
+.wallc h3{margin:4px 0 4px;font-size:1.08rem}
+.wallc p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
+.wall{--h:clamp(240px,46vw,480px);display:block;position:relative;height:var(--h);overflow:hidden;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.wall img{position:absolute;top:0;left:0;width:150%;height:auto;max-width:none;animation:pan var(--d) ease-in-out infinite alternate}
+@keyframes pan{from{transform:translate(0,0)}to{transform:translate(-33.34%,calc(-100% + var(--h)))}}
+.wall .zoom{position:absolute;right:10px;bottom:10px;background:var(--accent);color:#fff;font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px}
+@media (prefers-reduced-motion:reduce){.wall img{animation:none;height:auto;width:100%;position:static}.wall{height:auto}}
+.cta{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin:28px 0 0}
+.cta b{display:block;font-size:1.1rem;margin-bottom:4px}
+</style>
+</head><body><main>
+<div class="top"><a class="back" href="../">← Make It Wrong Studio</a>
+<div class="right"><div class="lang" role="group" aria-label="Language"><button type="button" data-set="vi">Tiếng Việt</button><button type="button" data-set="en">English</button></div>
+<a class="brand" href="../" aria-label="Make It Wrong Studio">MAKE IT W<span class="r">R</span>ONG</a></div></div>
+
+<div class="app"><img src="icon.png" alt="Mix &amp; Munch Street icon" width="96" height="96">
+<div><h1><span class="vi">Phố Mix Món</span><span class="en">Mix &amp; Munch Street</span></h1>
+<div class="dev">Make It Wrong Studio</div>
+<div class="tags"><span class="tag">Android</span><span class="tag vi">Sắp ra mắt</span><span class="tag en">Coming soon</span><span class="tag vi">Kinh doanh phố đêm</span><span class="tag en">Night-market tycoon</span><span class="tag vi">Sáng tạo món ăn</span><span class="tag en">Food crafting</span><span class="tag">Pixel art</span></div></div></div>
+
+<div class="btns"><span class="btn soon"><svg class="gp" viewBox="0 0 23.5 25.8" width="18" height="20" aria-hidden="true"><path fill="#4285F4" d="M1.2 0.6C0.8 0.9 0.6 1.4 0.6 2v21.8c0 .6.2 1.1.6 1.4L13.4 12.9z"/><path fill="#34A853" d="M1.2 0.6L13.4 12.9l4-4L3.3 0.8C2.5 0.3 1.7 0.3 1.2 0.6z"/><path fill="#EA4335" d="M1.2 25.2L13.4 12.9l4 4L3.3 25c-.8.5-1.6.5-2.1.2z"/><path fill="#FBBC04" d="M17.4 8.9l-4 4 4 4 4.6-2.6c1.3-.7 1.3-2.1 0-2.8z"/></svg><span class="vi">Sắp ra mắt trên Google Play</span><span class="en">Coming soon to Google Play</span></span></div>
+
+<img class="hero" src="cover.jpg" alt="Mix &amp; Munch Street · Coming soon · Sắp ra mắt" width="1280" height="640">
+
+<p class="tagline"><span class="vi">Một chiếc xe đẩy. Ba trăm nguyên liệu. Vô số món ăn chưa ai từng nếm.</span><span class="en">One little cart. Three hundred ingredients. Countless dishes no one has ever tasted.</span></p>
+
+<section class="vi" lang="vi"><h2>Khi đèn lồng bật sáng, khu phố bắt đầu thèm</h2>
+<p>Mặt trời vừa lặn, con phố đã rực đèn. Khói nướng quyện mùi nước dùng, tiếng chảo xèo xèo, tiếng rao lẫn tiếng cười. Giữa hàng trăm sạp hàng, bạn chỉ có một chiếc xe đẩy nhỏ và một căn bếp tưởng tượng không giới hạn.</p>
+<p>Ở đây không có thực đơn soạn sẵn. Bạn chọn nguyên liệu, sơ chế theo ý mình, trộn thành món mới rồi đặt cho nó một cái tên thật kêu. Món của bạn có thể làm cả phố xếp hàng, hoặc khiến thực khách nhăn mặt bỏ đi. Chỉ có một cách để biết.</p>
+<p class="hook">Bạn tự trộn. Bạn tự đặt tên. Cả phố cùng nếm.</p></section>
+<section class="en" lang="en"><h2>When the lanterns light up, the street gets hungry</h2>
+<p>The sun goes down and the street comes alive. Grill smoke drifts into steaming broth, woks sizzle, vendors call out over the laughter. Among hundreds of stalls, all you have is one little cart and a kitchen limited only by your imagination.</p>
+<p>There is no ready-made menu here. You pick the ingredients, prep them your way, mix them into something new and give it a name worth remembering. Your dish could have the whole street lining up, or send customers walking away with a frown. There's only one way to find out.</p>
+<p class="hook">You mix it. You name it. The whole street tastes it.</p></section>
+<div class="teaser"><div><b>300</b><span class="vi">nguyên liệu khắp thế giới</span><span class="en">ingredients from around the world</span></div><div><b>200+</b><span class="vi">công thức gợi ý</span><span class="en">recipes to inspire you</span></div><div><b>70+</b><span class="vi">kiểu sạp &amp; quán</span><span class="en">stall &amp; shop styles</span></div><div><b>∞</b><span class="vi">món do chính bạn sáng tạo</span><span class="en">dishes only you can invent</span></div></div>
+
+<h2 class="label"><span class="vi">Vì sao bạn sẽ mê con phố này</span><span class="en">Why you will fall for this street</span></h2>
+<div class="feat">
+<div class="f"><div class="ic">🥢</div><h3><span class="vi">Căn bếp là sân chơi của bạn</span><span class="en">Your kitchen, your playground</span></h3><p><span class="vi">Ba trăm nguyên liệu từ khắp thế giới, mỗi thứ lại có nhiều cách sơ chế: thái lát, hạt lựu, băm nhuyễn, phi lê. Cà chua với xoài? Cá hồi với matcha? Cứ thử. Có khi món "điên rồ" nhất lại thành món bán chạy nhất phố.</span><span class="en">Three hundred ingredients from around the world, each with its own ways to prep: sliced, diced, minced, filleted. Tomato with mango? Salmon with matcha? Go for it. Sometimes the craziest idea becomes the best seller on the street.</span></p></div><div class="f"><div class="ic">⭐</div><h3><span class="vi">Đặt tên cho kiệt tác của bạn</span><span class="en">Name your masterpiece</span></h3><p><span class="vi">Món bạn tạo ra mang đúng cái tên bạn đặt, in lên bảng thực đơn trước sạp. Thực khách nếm thử và chấm điểm từng món. Món ngon được truyền tai khắp phố, món dở… thì lần sau nêm lại.</span><span class="en">Every dish you create carries the name you give it, right on the menu board. Customers taste and rate each one. Great dishes become the talk of the street, and the not-so-great ones… there is always tomorrow night.</span></p></div><div class="f"><div class="ic">🛒</div><h3><span class="vi">Từ xe đẩy thành đế chế phố đêm</span><span class="en">From one cart to a night-market empire</span></h3><p><span class="vi">Khởi nghiệp với chiếc xe đẩy hai bánh, rồi lên sạp mái che có dây đèn, cửa hiệu có tủ kính, và cuối cùng là nhà hàng hai tầng sáng rực cả góc phố.</span><span class="en">Start with a little two-wheel cart, then grow into a stall strung with lights, a shop with a glass counter and finally a two-storey restaurant that lights up the whole corner.</span></p></div><div class="f"><div class="ic">🏮</div><h3><span class="vi">Hơn 70 kiểu sạp khắp năm châu</span><span class="en">70+ stall styles from around the globe</span></h3><p><span class="vi">Gánh hàng rong, xe yatai Nhật, lều pojangmacha Seoul, xe tuk-tuk Thái, food truck graffiti, toa diner thập niên 50, nhà hàng du thuyền… Mỗi sạp hợp với những món riêng, chọn đúng sạp là bán đắt như tôm tươi.</span><span class="en">Street-vendor baskets, Japanese yatai, Seoul pojangmacha tents, Thai tuk-tuks, graffiti food trucks, 50s diners, river-cruise restaurants… Each stall suits its own dishes. Pick the right one and the crowd will follow.</span></p></div><div class="f"><div class="ic">🔥</div><h3><span class="vi">Đối thủ ngay sát vách</span><span class="en">Rivals right next door</span></h3><p><span class="vi">Sạp bên cạnh cũng muốn khách của bạn. Họ đổi món, hạ giá, mở thêm quầy. Bạn có giữ được hàng người xếp dài trước sạp mình không?</span><span class="en">The stall next door wants your customers too. They change menus, cut prices and open new counters. Can you keep the queue in front of yours?</span></p></div><div class="f"><div class="ic">😋</div><h3><span class="vi">Thực khách có gu riêng</span><span class="en">Customers with real taste</span></h3><p><span class="vi">Hàng trăm thực khách đủ mọi lứa tuổi, mọi dáng người dạo phố mỗi đêm. Người mê đồ cay, người chỉ ăn chay, người thèm món lạnh giữa đêm nóng. Hiểu khách, bạn sẽ hiểu cách thắng.</span><span class="en">Hundreds of customers of every age and style stroll the street each night. Spice lovers, vegetarians, someone craving something icy on a hot night. Know your customers and you know how to win.</span></p></div>
+</div>
+
+<h2 class="label"><span class="vi">Bên trong con phố: những con số biết nói</span><span class="en">Inside the street: numbers that speak for themselves</span></h2>
+<p class="meta"><span class="vi">Toàn bộ những gì bạn thấy dưới đây đều đã được vẽ xong và đang có trong game. Bấm vào từng tấm để xem cỡ lớn.</span><span class="en">Everything below is already drawn and in the game. Tap any wall to see it full size.</span></p>
+<div class="big"><div><b data-n="702">0</b><span class="vi">hình nguyên liệu</span><span class="en">ingredient sprites</span></div><div><b data-n="238">0</b><span class="vi">món ăn gợi ý</span><span class="en">signature dishes</span></div><div><b data-n="72">0</b><span class="vi">kiểu sạp &amp; quán</span><span class="en">stall &amp; shop styles</span></div><div><b data-n="100">0</b><span class="vi">thực khách</span><span class="en">customers</span></div></div>
+<div class="wallc"><h3><span class="vi">Một khu chợ nguyên liệu khổng lồ</span><span class="en">A gigantic ingredient market</span></h3><p><span class="vi">300 nguyên liệu từ khắp năm châu, chia 12 nhóm, từ thường gặp đến huyền thoại. Mỗi thứ lại có dạng nguyên vẹn và nhiều cách sơ chế riêng: thái lát, hạt lựu, băm, phi lê, bổ đôi… Tất cả được vẽ tay từng pixel, đủ 702 hình.</span><span class="en">300 ingredients from every corner of the world, in 12 groups, from everyday staples to legendary finds. Each comes whole and in its own prepped forms: sliced, diced, minced, filleted, halved… Every one hand-placed pixel by pixel, 702 sprites in all.</span></p>
+<a class="wall" href="img/kho_nguyen_lieu.webp" target="_blank" rel="noopener" style="--d:70s"><img class="px" src="img/kho_nguyen_lieu.webp" alt="" width="3456" height="1920" loading="lazy"><span class="zoom"><span class="vi">Xem cỡ lớn</span><span class="en">View full size</span> ↗</span></a></div>
+<div class="wallc"><h3><span class="vi">238 món ăn, mỗi món một câu chuyện</span><span class="en">238 dishes, each with a story</span></h3><p><span class="vi">Phở, ramen, pizza, sushi, tacos, trà sữa, chè, bánh ngọt… 238 món từ 9 nhóm, mỗi món được ghép từ đúng những nguyên liệu tạo nên nó. Và đó mới chỉ là gợi ý: món thứ 239 sẽ do bạn sáng tạo.</span><span class="en">Pho, ramen, pizza, sushi, tacos, bubble tea, sweet soups, pastries… 238 dishes in 9 families, each built from the exact ingredients that make it. And they are only suggestions: dish number 239 is yours to invent.</span></p>
+<a class="wall" href="img/kho_mon_an.webp" target="_blank" rel="noopener" style="--d:80s"><img class="px" src="img/kho_mon_an.webp" alt="" width="2720" height="2240" loading="lazy"><span class="zoom"><span class="vi">Xem cỡ lớn</span><span class="en">View full size</span> ↗</span></a></div>
+<div class="wallc"><h3><span class="vi">72 kiểu sạp, mỗi chiếc đều đang "sống"</span><span class="en">72 stalls, every one of them alive</span></h3><p><span class="vi">Gánh hàng rong, xe yatai, lều pojangmacha, tuk-tuk Thái, food truck, toa diner, tiệm pizza lò củi, tửu lầu mái cong, nhà hàng du thuyền… Trong game, đèn lồng đung đưa, than hồng lấp lánh, khói và hơi nước bốc lên không ngừng.</span><span class="en">Street baskets, yatai carts, pojangmacha tents, Thai tuk-tuks, food trucks, 50s diners, wood-fired pizzerias, pagoda restaurants, river cruises… In the game, lanterns sway, embers glow and steam rises nonstop.</span></p>
+<a class="wall" href="img/kho_sap_hang.webp" target="_blank" rel="noopener" style="--d:90s"><img class="px" src="img/kho_sap_hang.webp" alt="" width="2400" height="1372" loading="lazy"><span class="zoom"><span class="vi">Xem cỡ lớn</span><span class="en">View full size</span> ↗</span></a></div>
+<div class="wallc"><h3><span class="vi">100 thực khách, đi được cả bốn hướng</span><span class="en">100 customers, walking every direction</span></h3><p><span class="vi">Già, trẻ, trai, gái, cao, thấp, đủ mọi màu da và phong cách. Mỗi người có dáng đứng, dáng đi riêng ở đủ góc trước, ngang và sau. Họ dạo phố, xếp hàng và chấm điểm món của bạn.</span><span class="en">Young and old, tall and short, every skin tone and style. Each one has their own idle and walk, from the front, side and back. They stroll, queue up and rate your food.</span></p>
+<a class="wall" href="img/kho_nhan_vat.webp" target="_blank" rel="noopener" style="--d:100s"><img class="px" src="img/kho_nhan_vat.webp" alt="" width="2280" height="960" loading="lazy"><span class="zoom"><span class="vi">Xem cỡ lớn</span><span class="en">View full size</span> ↗</span></a></div>
+
+<div class="cta"><b><span class="vi">Con phố đang lên đèn từng ô pixel…</span><span class="en">The street is lighting up, pixel by pixel…</span></b><span class="vi">Theo dõi Make It Wrong Studio để là người đầu tiên mở sạp khi game ra mắt.</span><span class="en">Follow Make It Wrong Studio and be the first to open your stall on launch day.</span></div>
+
+<p class="foot"><span class="vi">Liên hệ</span><span class="en">Contact</span>: <a href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a></p>
+<footer>© 2026 Make It Wrong Studio</footer>
+</main>
+<script>
+(function(){var d=document.documentElement;
+function setL(l){d.setAttribute('data-l',l);d.lang=l;try{localStorage.setItem('miw-lang',l)}catch(e){}}
+
+var nums=document.querySelectorAll('[data-n]');
+function run(el){var n=+el.getAttribute('data-n'),t0=null;function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target);io.unobserve(e.target)}})},{threshold:.4});nums.forEach(function(el){io.observe(el)})}else{nums.forEach(function(el){el.textContent=el.getAttribute('data-n')})}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-set]');if(b)setL(b.getAttribute('data-set'));});
+})();
+</script>
+</body></html>
