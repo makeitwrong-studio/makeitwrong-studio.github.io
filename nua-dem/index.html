@@ -79,6 +79,7 @@ html[data-l="vi"] .lang [data-set="vi"],html[data-l="en"] .lang [data-set="en"]{
 .epc .num{font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ep-n)}
 .epc .epst{font-size:.75rem;font-weight:600;border-radius:999px;padding:1px 10px;border:1px solid;white-space:nowrap}
 .epc .epst-live{color:var(--ep-l);border-color:var(--ep-l)}.epc .epst-live::before{content:"● "}
+@media (max-width:340px){.epc .epst{white-space:normal}}
 .epc .epst-date{color:var(--ep-bf);background:var(--ep-a);border-color:var(--ep-a)}
 .epc .epst-soon{color:var(--muted);border-style:dashed;border-color:var(--muted)}
 .epc .epst-new{color:#fff;background:#e2562f;border-color:#e2562f}
@@ -98,13 +99,17 @@ html[data-l="vi"] .lang [data-set="vi"],html[data-l="en"] .lang [data-set="en"]{
 .epc .btn.alt{background:transparent;color:var(--ep-a)}
 .epc .btn:hover{filter:brightness(1.08)}
 .yt{flex:none;vertical-align:-2px}.yt rect{fill:#FF0000}.yt path{fill:#fff}.yt.w rect{fill:#fff}.yt.w path{fill:#FF0000}
-@media (max-width:560px){.epc{grid-template-columns:1fr;gap:10px;padding:12px}}
+@media (max-width:560px){.epc{grid-template-columns:minmax(0,1fr);gap:10px;padding:12px}}
 :root{--ep-a:var(--accent);--ep-bf:#1a1206;--ep-n:var(--accent);--ep-l:#7fd1a0;--ep-t:#161f2b}
 .epc .thumb.ph{background:radial-gradient(circle at 50% 120%,#2a2015,#0d131b 70%);color:var(--fg)}
 .epc .thumb.ph .gt{font-family:'Grenze Gotisch',serif;font-weight:600;font-size:1.35rem;letter-spacing:.02em;line-height:1.15}
 .epc .thumb.ph .gt em{font-style:normal;color:var(--accent)}
 .epc .thumb.ph small{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:4px}
 .btn .yt{margin-right:7px}
+
+/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
+.brand,.lang button{white-space:nowrap}
+@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
 </style></head><body><main>
 <div class="top"><a class="back" href="../">← Make It Wrong Studio</a>
 <div class="right"><div class="lang" role="group" aria-label="Language"><button type="button" data-set="vi">Tiếng Việt</button><button type="button" data-set="en">English</button></div>

@@ -81,6 +81,10 @@ footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:30px}
 .lb button{position:absolute;top:12px;right:14px;font:600 1rem 'Poppins',sans-serif;background:#fff;color:#173041;border:0;border-radius:999px;padding:6px 14px;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .btn svg.gp{width:22px;height:22px;flex:none}
+
+/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
+.brand,.lang button{white-space:nowrap}
+@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
 </style>
 </head><body><main>
 <div class="top"><a class="back" href="../">← Make It Wrong Studio</a>

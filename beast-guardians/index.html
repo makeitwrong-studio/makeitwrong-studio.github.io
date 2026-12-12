@@ -57,6 +57,10 @@ p{margin:6px 0}
 .more{text-align:center;color:var(--muted);font-size:.95rem;margin:18px 0 0}
 .foot{color:var(--muted);font-size:.9rem;text-align:center;margin-top:28px}
 footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:24px}
+
+/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
+.brand,.lang button{white-space:nowrap}
+@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
 </style>
 </head><body><main>
 <div class="top"><a class="back" href="../">← Make It Wrong Studio</a>

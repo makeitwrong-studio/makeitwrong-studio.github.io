@@ -25,12 +25,18 @@ h2{font-size:1.15rem;margin:34px 0 8px;padding-top:18px;border-top:1px solid var
 p,li{color:var(--fg)}
 ul{padding-left:1.2em}
 li{margin:4px 0}
-a{color:var(--accent)}
+a{color:var(--accent);overflow-wrap:anywhere}
+p,li{overflow-wrap:break-word}
+b{overflow-wrap:anywhere}
 .table{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:.92rem;margin:8px 0}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th,td{overflow-wrap:anywhere;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 th{color:var(--muted);font-weight:600}
 code{font-size:.9em}
+
+/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
+.brand,.lang button{white-space:nowrap}
+@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
 </style>
 </head><body><main>
   <div class="top"><a class="back" href="../">← Make It Wrong Studio</a><a class="brand" href="../" aria-label="Make It Wrong Studio">MAKE IT W<span class="r">R</span>ONG</a></div>

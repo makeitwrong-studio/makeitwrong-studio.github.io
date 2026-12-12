@@ -98,6 +98,10 @@ footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:24px}
 @media (prefers-reduced-motion:reduce){.wall.go{animation:none}}
 .cta{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin:28px 0 0}
 .cta b{display:block;font-size:1.1rem;margin-bottom:4px}
+
+/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
+.brand,.lang button{white-space:nowrap}
+@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
 </style>
 </head><body><main>
 <div class="top"><a class="back" href="../">← Make It Wrong Studio</a>

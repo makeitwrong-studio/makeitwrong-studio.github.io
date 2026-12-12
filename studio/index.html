@@ -149,15 +149,19 @@ footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:34px}
 .app .flip{animation:flipIn 1.4s cubic-bezier(.3,1.6,.5,1) .4s both}
 @keyframes flipIn{from{transform:scaleX(1);color:var(--fg);text-shadow:none}to{transform:scaleX(-1)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero .mos{transform:rotate(-4deg) scale(1.08)}}
+
+/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
+.brand,.lang button{white-space:nowrap}
+@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
 </style></head><body><main>
 <div class="top"><a class="back" href="../">← Make It Wrong Studio</a>
 <div class="right"><div class="lang" role="group" aria-label="Language"><button type="button" data-set="vi">Tiếng Việt</button><button type="button" data-set="en">English</button></div>
 <a class="brand" href="../" aria-label="Make It Wrong Studio">MAKE IT W<span class="r">R</span>ONG</a></div></div>
 
 <div class="app"><img src="icon.png" alt="Make It Wrong Studio channel avatar" width="72" height="72">
-<div><h1>Make It W<span class="flip">R</span>ong Studio</h1><div class="sub"><span class="vi">Kênh YouTube chung của studio</span><span class="en">The studio's main YouTube channel</span> · @MakeItWrongStudio</div></div></div>
+<div><h1>Make It <span style="white-space:nowrap">W<span class="flip">R</span>ong</span> Studio</h1><div class="sub"><span class="vi">Kênh YouTube chung của studio</span><span class="en">The studio's main YouTube channel</span> · @MakeItWrongStudio</div></div></div>
 
-<div class="hero" role="img" aria-label="Make It Wrong Studio: games, stories and music"><div class="mos"><img src="img/lt7.jpg" alt=""><img src="../spiritsealchronicles/img/shot1_en.jpg" alt=""><img src="img/hef12.jpg" alt=""><img src="img/iqw19.jpg" alt=""><img src="../nua-dem/img/ep1.jpg" alt=""><img src="../little-paws/img/shot1_en.jpg" alt=""><img src="../beast-guardians/cover.jpg" alt=""><img src="img/fl_cover.jpg" alt=""><img src="img/mx_cover.jpg" alt=""></div><div class="veil"></div><div class="wm"><b>MAKE IT W<span class="flip">R</span>ONG</b><span class="st">◆ STUDIO ◆</span><small><span class="vi">Game · Truyện · Âm nhạc</span><span class="en">Games · Stories · Music</span></small></div></div>
+<div class="hero" role="img" aria-label="Make It Wrong Studio: games, stories and music"><div class="mos"><img src="img/lt7.jpg" alt=""><img src="../spiritsealchronicles/img/shot1_en.jpg" alt=""><img src="img/hef12.jpg" alt=""><img src="img/iqw19.jpg" alt=""><img src="../nua-dem/img/ep1.jpg" alt=""><img src="../little-paws/img/shot1_en.jpg" alt=""><img src="../beast-guardians/cover.jpg" alt=""><img src="img/fl_cover.jpg" alt=""><img src="img/mx_cover.jpg" alt=""></div><div class="veil"></div><div class="wm"><b>MAKE IT <span style="white-space:nowrap">W<span class="flip">R</span>ONG</span></b><span class="st">◆ STUDIO ◆</span><small><span class="vi">Game · Truyện · Âm nhạc</span><span class="en">Games · Stories · Music</span></small></div></div>
 
 <p class="slogan"><span class="vi">Làm “<span class="wr">sai</span>” một chút, để mọi thứ <span class="w">vui hơn rất nhiều.</span></span><span class="en">We make it a little <span class="wr">wrong</span>, so it turns out <span class="w">a lot more fun.</span></span></p>
 <p class="lead"><span class="vi">Đây là nơi mọi thứ của Make It Wrong Studio gặp nhau: khủng long và Cổng Thời Gian, cổ tích khâu bằng vải nỉ, những câu chuyện kỳ bí lúc nửa đêm, những bản lo-fi bên ô cửa sổ, và cả những Linh thú đang chờ bạn phong ấn. Một kênh, đủ mọi thế giới.</span><span class="en">This is where everything from Make It Wrong Studio comes together: dinosaurs and the Time Gate, fairy tales stitched in felt, midnight mysteries, lo-fi albums by the window, and spirit beasts waiting to be sealed. One channel, every world we build.</span></p>
@@ -247,7 +251,7 @@ footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:34px}
 </ol></div>
 
 <div class="cta rv"><span class="stamp">STUDIO</span>
-<p class="big">MAKE IT W<span class="flip">R</span>ONG</p>
+<p class="big">MAKE IT <span style="white-space:nowrap">W<span class="flip">R</span>ONG</span></p>
 <p><span class="vi">Đăng ký kênh để là người đầu tiên xem tập mới, album mới và game mới của studio.</span><span class="en">Subscribe to be the first to see our new episodes, albums and games.</span></p>
 <div class="btns"><a class="btn" href="https://www.youtube.com/@MakeItWrongStudio?sub_confirmation=1"><svg class="yt" viewBox="0 0 28 20" width="21" height="15" aria-hidden="true"><rect width="28" height="20" rx="5"/><path d="M11 5.5v9l8-4.5z"/></svg><span class="vi">Đăng ký kênh</span><span class="en">Subscribe</span></a><a class="btn alt" href="../"><span class="vi">Về trang chủ studio</span><span class="en">Studio homepage</span></a></div></div>
 

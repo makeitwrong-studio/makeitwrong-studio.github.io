@@ -91,6 +91,10 @@ html[data-l="vi"] .lang [data-set="vi"],html[data-l="en"] .lang [data-set="en"]{
 @media (max-width:560px){.epc{grid-template-columns:1fr;gap:10px;padding:12px}}
 :root{--ep-a:var(--accent);--ep-bf:#1a1206;--ep-n:var(--accent);--ep-l:#8fd6b0;--ep-t:#1b2a40}
 .btn .yt{margin-right:7px}
+
+/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
+.brand,.lang button{white-space:nowrap}
+@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
 </style></head><body><main>
 <div class="top"><a class="back" href="../">← Make It Wrong Studio</a>
 <div class="right"><div class="lang" role="group" aria-label="Language"><button type="button" data-set="vi">Tiếng Việt</button><button type="button" data-set="en">English</button></div>

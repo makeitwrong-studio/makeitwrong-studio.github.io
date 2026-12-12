@@ -122,6 +122,10 @@ h2{color:var(--accent)}
 .meta{font-style:italic}
 .live{padding:2px 11px;border:1.5px solid #2e7d4f;color:#fff;background:#2e7d4f}.live::before{content:"● "}
 .date{padding:2px 11px;border:1.5px solid var(--navy);color:var(--navy);background:var(--card)}.date::before{content:"📅 "}
+
+/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
+.brand,.lang button{white-space:nowrap}
+@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
 </style>
 </head><body><main>
 <div class="top"><a class="back" href="../">← Make It Wrong Studio</a>

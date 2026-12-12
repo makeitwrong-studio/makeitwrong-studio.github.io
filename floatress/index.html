@@ -101,6 +101,10 @@ footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:24px}
 .big b{display:block;font-size:1.9rem;line-height:1.1;color:#ffcf6b}
 .big span{font-size:.82rem;color:#b9d3e6}
 .app img.icon{image-rendering:pixelated}
+
+/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
+.brand,.lang button{white-space:nowrap}
+@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
 </style>
 </head><body><main>
 <div class="top"><a class="back" href="../">← Make It Wrong Studio</a>
