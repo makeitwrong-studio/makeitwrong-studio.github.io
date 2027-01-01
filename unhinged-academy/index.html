@@ -1,0 +1,127 @@
+<!doctype html><html lang="en" data-l="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unhinged Academy</title>
+<meta name="description" content="Unhinged Academy: an animated series about a magic academy chained above a lake, a boy who mends things, and a dragon nobody has asked about lunch. By Make It Wrong Studio. Coming soon.">
+<link rel="canonical" href="https://makeitwrong-studio.github.io/unhinged-academy/">
+<link rel="icon" href="../favicon-32.png">
+<script>(function(){var l;try{l=localStorage.getItem('miw-lang')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-l',l);document.documentElement.lang=l})();</script>
+<style>
+@font-face{font-family:Archivo;src:url(../fonts/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-vietnamese.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+:root{color-scheme:light;--ink:#101d42;--or:#ff6b2c;--red:#d8321f;--w:#fff;--pad:clamp(18px,3.4vw,56px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--w);color:var(--ink);font:400 17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%}
+h2{font-size:clamp(34px,5.4vw,76px);line-height:1.04;font-weight:850;font-stretch:112%;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:focus-visible{outline:4px solid var(--or);outline-offset:3px}
+html[data-l=vi] .en,html[data-l=en] .vi{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:12px 22px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:var(--or);color:var(--ink)}
+.btn.ol{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.ol:hover{background:var(--or);color:var(--ink);box-shadow:none}
+.gp{width:20px;height:22px;flex:none}
+.ico{width:26px;height:19px;flex:none}
+.top{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);padding:18px 0;font-weight:650}
+.top a{text-decoration:none;padding:8px 0}.top a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px;text-decoration-color:var(--or)}
+.lg{margin-left:auto;display:flex}.lg button{font:650 16px Archivo,sans-serif;color:inherit;background:none;border:0;border-bottom:3px solid transparent;padding:8px 6px;margin-left:8px;min-height:44px;cursor:pointer}
+html[data-l=vi] .lg [data-set=vi],html[data-l=en] .lg [data-set=en]{border-color:var(--or)}
+footer{background:var(--ink);color:#fff;padding:clamp(48px,7vw,96px) var(--pad) 34px}
+.ml{font-size:clamp(15px,5.2vw,76px);font-weight:850;font-stretch:104%;letter-spacing:-.02em;line-height:1.1;text-decoration-thickness:.07em;text-underline-offset:.14em;text-decoration-color:var(--or)}.ml:hover{color:var(--or)}
+.ft{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:44px}.ft a,.ft span{padding:6px 0}
+p{text-wrap:pretty}
+
+
+
+:root{--pl:#241248;--la:#c6b8ff;--go:#ffc23d;--te:#3fd0bd;--re:#ff7a5c;--ink:#1a0f36}
+.go{background:var(--go)}.la{background:var(--la)}.te{background:var(--te)}.re{background:var(--re)}
+.btn:hover{background:var(--go);color:var(--ink)}
+.head{padding:clamp(54px,8vw,120px) var(--pad) clamp(26px,3.4vw,48px);display:grid;gap:16px}.head p{font-size:19px;max-width:54ch}
+/* mở đầu: kéo mặt nước */
+.hero{min-height:100svh;display:grid;grid-template-rows:minmax(340px,1fr) auto;background:var(--la)}
+.hoc{position:relative;overflow:hidden;background:#0d5f86;color:#fff;isolation:isolate;--y:100%;cursor:ns-resize;user-select:none;-webkit-user-select:none}
+.hoc img{position:absolute;left:0;top:0;width:100%;height:var(--h,100%);object-fit:cover;max-width:none;pointer-events:none}
+.hoc>img{object-position:50% 30%}
+.nuoc{position:absolute;left:0;right:0;top:0;bottom:0;transform:translateY(var(--y));overflow:hidden;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10C20 0 40 0 60 9S110 20 130 12 150 8 160 10V20H0z'/%3E%3C/svg%3E") repeat-x var(--s,0) 0/160px 20px,linear-gradient(#000 0 0) 0 19px/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10C20 0 40 0 60 9S110 20 130 12 150 8 160 10V20H0z'/%3E%3C/svg%3E") repeat-x var(--s,0) 0/160px 20px,linear-gradient(#000 0 0) 0 19px/100% 100% no-repeat}
+.nuoc img{transform:translateY(calc(var(--y)*-1));object-position:50% 100%}
+.bot{position:absolute;left:0;right:0;top:-2px;height:26px;transform:translateY(var(--y));background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 26' preserveAspectRatio='none'%3E%3Cpath d='M0 12C20 2 40 2 60 11S110 22 130 14 150 10 160 12' fill='none' stroke='%23eafffb' stroke-width='4'/%3E%3C/svg%3E") repeat-x var(--s,0) 0/160px 26px}
+.hoc::after{content:"";position:absolute;inset:0 0 auto;height:130px;background:linear-gradient(#14093599,transparent)}
+.hoc .top{position:relative;z-index:3;padding:18px var(--pad)}html[data-l=vi] .hoc .lg [data-set=vi],html[data-l=en] .hoc .lg [data-set=en]{border-color:var(--go)}.hoc .top a:hover{text-decoration-color:var(--go)}
+.tay{position:absolute;z-index:4;right:var(--pad);top:0;width:60px;height:60px;margin-top:-22px;transform:translateY(var(--y));background:var(--go);color:var(--ink);border:0;padding:0;display:grid;place-items:center;cursor:grab;touch-action:none}.tay:active{cursor:grabbing}.tay svg{width:30px;height:38px}
+.nhan{position:absolute;z-index:3;left:var(--pad);top:0;transform:translateY(calc(var(--y) + 34px));font-weight:750;font-size:clamp(17px,1.5vw,22px);line-height:1.25;max-width:min(22em,calc(100% - 2*var(--pad) - 76px));transition:opacity .25s;text-shadow:0 1px 10px #06324cb0}.nhan.len{transform:translateY(calc(var(--y) - 100% - 20px));text-shadow:0 1px 12px #140935e0,0 0 3px #14093580}.nhan[hidden]{display:block;opacity:0}
+.ten{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px clamp(24px,5vw,80px);align-items:end;padding:clamp(22px,3vw,42px) var(--pad) clamp(22px,3.4vh,40px)}
+.ten h1{font-size:clamp(39px,6.5vw,124px);line-height:.96;font-weight:890;font-stretch:116%;letter-spacing:-.03em}.ten p{font-size:clamp(19px,1.8vw,26px);line-height:1.3;font-weight:600;margin-top:14px;max-width:62ch}
+.sap{justify-self:start;display:inline-flex;align-items:center;min-height:50px;padding:12px 22px;background:var(--or);color:var(--ink);font-weight:750}
+/* luật phép */
+.luat{background:var(--pl);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center}
+.luat>div{padding:clamp(56px,8vw,120px) 0 clamp(56px,8vw,120px) var(--pad);display:grid;gap:clamp(26px,3vw,44px)}.luat h2{color:var(--go)}
+.luat img{width:100%;height:auto;align-self:end}
+.luat li{padding:18px 0;border-top:2px solid #ffffff3d;font-size:19px;line-height:1.45}.luat li b{display:block;font-size:23px;font-weight:800}
+/* nhân vật */
+.cast{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.cast li{position:relative;overflow:hidden;display:flex;flex-direction:column;padding:clamp(18px,2vw,32px) clamp(16px,1.8vw,30px) 22px;min-height:clamp(560px,52vw,860px)}
+.cast b{font-size:clamp(28px,2.9vw,48px);line-height:1.05;font-weight:870;font-stretch:110%}.cast li>span{font-size:18px;line-height:1.38;margin-top:8px;font-weight:550;min-height:5.6em}
+.cast img{height:clamp(350px,35vw,600px);width:auto;max-width:none;margin:auto 0 0;align-self:center;flex:none;transition:transform .45s cubic-bezier(.3,1.5,.5,1);transform-origin:50% 100%}
+@media(hover:hover){.cast li:hover img{transform:scale(1.05)}}
+.rong{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:#0b6d8f;color:#fff}.rong .ah{position:relative;min-height:clamp(340px,44vw,720px)}.rong img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.rong>div:last-child{padding:clamp(40px,6vw,96px) var(--pad);align-self:center;display:grid;gap:16px}.rong p{font-size:clamp(19px,1.7vw,24px);line-height:1.42;max-width:32ch}
+/* đấu phép */
+.dau{position:relative;min-height:clamp(560px,56.25vw,1040px);display:flex;align-items:end;color:#fff;isolation:isolate;overflow:hidden;background:#3a3aa0}.dau img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:49.5% 20%;z-index:-2}
+.dau::after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(transparent,#1a0f36e6 78%);z-index:-1}.dau div{padding:0 var(--pad) clamp(30px,4vw,60px);display:grid;gap:12px}.dau p{font-size:clamp(19px,1.7vw,24px);max-width:44ch;line-height:1.4}
+/* trong trường */
+.tr{background:var(--go)}.ph{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.ph li{grid-column:span 2;background:var(--pl);color:#fff}.ph li:nth-child(-n+2){grid-column:span 3}.ph img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.ph div{padding:18px clamp(16px,1.8vw,30px) 30px}.ph b{display:block;font-size:clamp(22px,1.9vw,30px);line-height:1.15;font-weight:820}.ph div>span{display:block;font-size:18px;margin-top:5px}
+/* mùa một */
+.mua{background:var(--te);padding:clamp(54px,8vw,120px) var(--pad);display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px clamp(30px,6vw,110px);align-items:center}
+.mua .so{font-size:clamp(150px,27vw,440px);line-height:.78;font-weight:900;font-stretch:112%;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.mua ul{margin-top:24px}.mua li{font-size:clamp(19px,1.6vw,23px);line-height:1.4;padding:14px 0;border-top:2px solid #1a0f3640;font-weight:550}
+/* kết */
+.ket{position:relative;min-height:clamp(560px,56.25vw,1000px);display:flex;align-items:end;color:#fff;isolation:isolate;overflow:hidden;background:var(--pl)}.ket img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;z-index:-2}.ket::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#1a0f36f2 80%);z-index:-1}
+.ket div{padding:0 var(--pad) clamp(34px,4.4vw,70px);display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between;width:100%}.ket h2{max-width:15ch}.ket .btn{background:#fff;color:var(--ink)}.ket .btn:hover{background:var(--go)}
+footer{background:var(--ink)}
+@media(max-width:1000px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}.cast li{min-height:0}.cast img{height:clamp(330px,62vw,560px);margin-top:16px}.luat,.rong,.mua{grid-template-columns:minmax(0,1fr)}.luat>div{padding:clamp(54px,8vw,90px) var(--pad) 0}.ph li,.ph li:nth-child(-n+2){grid-column:span 3}.ph li:last-child{grid-column:1/-1}}
+@media(max-width:600px){.top{gap:14px;font-size:16px}.top a{white-space:nowrap}.lg button{margin-left:4px}.hoc .top{padding:10px var(--pad)}.ten{grid-template-columns:minmax(0,1fr)}.cast li{padding-inline:14px}.cast li>span{font-size:16px;min-height:8.4em}.cast img{height:272px}.ph li,.ph li:nth-child(-n+2){grid-column:1/-1}}
+@media(max-width:360px){.cast{grid-template-columns:minmax(0,1fr)}.cast li>span{min-height:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero"><div class="hoc" id="hoc"><img src="img/tren.webp" width="2200" height="1238" alt="" fetchpriority="high"><div class="nuoc"><img src="img/duoi.webp" width="2200" height="1238" alt="" ></div><div class="bot"></div>
+<p class="nhan len" id="n1"><span class="vi">Học viện trên trời, sáu sợi xích giữ lại</span><span class="en">The academy in the sky, held by six chains</span></p><p class="nhan" id="n2"><span class="vi">Trường cũ dưới đáy hồ, sâu 72 mét</span><span class="en">The old school on the lake bed, 72 meters down</span></p>
+<nav class="top" aria-label="Menu"><a href="../"><span class="vi">Trang chủ</span><span class="en">Home</span></a><a href="../#games"><span class="vi">Game</span><span class="en">Games</span></a><a href="../#channels"><span class="vi">Kênh</span><span class="en">Channels</span></a>
+<div class="lg" role="group" aria-label="Language / Ngôn ngữ"><button type="button" data-set="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set="en" aria-label="English">EN</button></div></nav>
+<button class="tay" id="tay" type="button" role="slider" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" aria-label="Water level / Mặt nước"><svg viewBox="0 0 30 38" aria-hidden="true"><path d="M15 2l10 12H5zM15 36l10-12H5z" fill="currentColor"/></svg></button></div>
+<div class="ten"><div><h1>Unhinged Academy</h1><p><span class="vi">Mỗi câu phép là một chút hơi ấm đi mượn. Tối nay, ai đang lạnh vì bạn?</span><span class="en">Every spell borrows someone’s warmth. So who is going cold for you tonight?</span></p></div><span class="sap"><span class="vi">Sắp ra mắt</span><span class="en">Coming soon</span></span></div></header><main>
+<section class="luat"><div><h2><span class="vi">Phép thuật ở đây là hơi ấm đi mượn</span><span class="en">Magic here is borrowed warmth</span></h2><ul>
+<li><b><span class="vi">Mượn thì phải trả</span><span class="en">What you borrow goes back</span></b><span class="vi">Buông tay ra là phép về chỗ cũ. Chỉ thứ được cho mới ở lại.</span><span class="en">Let go and it returns. Only what is given stays.</span></li>
+<li><b><span class="vi">Làm phép xong thì lạnh tay</span><span class="en">Every spell leaves you colder</span></b><span class="vi">Ngón tay buốt, hơi thở ra khói. Nhà vô địch mượn hơi ấm của cả khán đài.</span><span class="en">Numb fingers, smoke in your breath. A champion borrows from the whole crowd.</span></li>
+<li><b><span class="vi">Phép không sửa được gì</span><span class="en">Magic mends nothing</span></b><span class="vi">Muốn sửa thì phải dùng tay. Trinket giỏi đúng việc đó.</span><span class="en">Only hands do. That happens to be what Trinket is good at.</span></li></ul></div><img src="img/phep.webp" width="1200" height="1111" alt="" loading="lazy" decoding="async"></section>
+<section><div class="head"><h2><span class="vi">Lớp này hơi khó dạy</span><span class="en">A difficult class to teach</span></h2></div><ul class="cast"><li class="go"><b>Trinket</b><span><span class="vi">16 tuổi, thợ sửa đồ trong con hẻm. Nhìn là biết món đồ hỏng hay chỉ bị lắp ngược.</span><span class="en">16, mends things in a back alley. One look and he knows if it’s broken or just put together backwards.</span></span><img src="img/trinket.webp" width="437" height="1100" alt="" loading="lazy" decoding="async"></li>
+<li class="la"><b><span class=vi>Thầy Bolt</span><span class=en>Mister Bolt</span></b><span><span class="vi">Thầy giáo nghiêm nhất trường. Là mèo. Không ai thấy chuyện đó lạ.</span><span class="en">The strictest teacher in school. He is a cat. Nobody finds this strange.</span></span><img src="img/bolt.webp" width="844" height="1200" alt="" loading="lazy" decoding="async"></li>
+<li class="te"><b>Latch</b><span><span class="vi">17 tuổi, ba lần vô địch. Lạnh lùng, đúng mực, ghét bài tập về nhà.</span><span class="en">17, three-time champion. Cold, proper, hates homework.</span></span><img src="img/latch.webp" width="455" height="1100" alt="" loading="lazy" decoding="async"></li>
+<li class="re"><b>Wick</b><span><span class="vi">16 tuổi, mang theo que diêm cuối cùng của bà. Nói to điều cả lớp đang nghĩ thầm.</span><span class="en">16, carries her grandmother’s last match. Says out loud what the whole class is thinking.</span></span><img src="img/wick.webp" width="340" height="1100" alt="" loading="lazy" decoding="async"></li>
+</ul><div class="rong"><div class="ah"><img src="img/nugget.webp" width="900" height="926" alt="" loading="lazy" decoding="async"></div><div><h2>Nugget</h2><p><span class="vi">Con rồng của trường. Thích được hỏi, ghét bị ra lệnh. Đói ba trăm năm nay mà chưa ai để ý.</span><span class="en">The school dragon. Likes being asked, hates being told. Hungry for three hundred years, and nobody noticed.</span></p></div></div></section>
+<section class="dau"><img src="img/dau-phep.webp" width="2200" height="1238" alt="" loading="lazy" decoding="async"><div><h2><span class="vi">Ai quỳ trước là thua</span><span class="en">First to kneel loses</span></h2><p><span class="vi">Lửa, nước, băng, đá, gió. Đấu phép ở đây không có lượt, và không ai đứng chờ.</span><span class="en">Fire, water, ice, stone, wind. Duels here have no turns, and nobody waits for theirs.</span></p></div></section>
+<section class="tr"><div class="head"><h2><span class="vi">Đi một vòng quanh trường</span><span class="en">A walk around the school</span></h2></div><ul class="ph"><li><img src="img/lop-am-nuoc.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"><div><b><span class="vi">Lớp xin lỗi ấm nước</span><span class="en">The class where you apologize to a kettle</span></b><span><span class="vi">Tấm bảng trên tường ghi: nói thật lòng.</span><span class="en">The sign on the wall says it all.</span></span></div></li>
+<li><img src="img/nha-an.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"><div><b><span class="vi">Nhà ăn</span><span class="en">The dining hall</span></b><span><span class="vi">Vòm kính nằm dưới nước, ngẩng lên là thấy cá.</span><span class="en">The roof is glass and the lake is on top of it.</span></span></div></li>
+<li><img src="img/lop-can.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"><div><b><span class="vi">Lớp cân đồ vật</span><span class="en">The weighing class</span></b><span><span class="vi">Thầy Bolt dạy lớp này. Cái cân không nể ai.</span><span class="en">Mister Bolt teaches here. The scales flatter nobody.</span></span></div></li>
+<li><img src="img/ghi-danh.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"><div><b><span class="vi">Phòng ghi danh</span><span class="en">The registry</span></b><span><span class="vi">Ba tầng cửa, một cái bàn và một cô giữ sổ.</span><span class="en">Three floors of doors, one desk, one registrar.</span></span></div></li>
+<li><img src="img/truong-cu.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"><div><b><span class="vi">Trường cũ dưới đáy hồ</span><span class="en">The old school on the lake bed</span></b><span><span class="vi">Sâu 72 mét. Đèn vẫn sáng.</span><span class="en">72 meters down. The lights are still on.</span></span></div></li>
+</ul></section>
+<section class="mua"><div class="so">16</div><div><h2><span class="vi">tập trong mùa đầu</span><span class="en">episodes in season one</span></h2><ul><li><span class="vi">Mỗi tập là một kiểu truyện khác nhau.</span><span class="en">Every episode is a different kind of story.</span></li><li><span class="vi">Không có người dẫn chuyện. Nhân vật tự lo lấy.</span><span class="en">No narrator. The characters have to manage on their own.</span></li><li><span class="vi">Lời thoại tiếng Anh, có thêm bản tiếng Việt.</span><span class="en">In English, with a Vietnamese version.</span></li></ul></div></section>
+<section class="ket"><img src="img/hoang-hon.webp" width="2200" height="1271" alt="" loading="lazy" decoding="async"><div><h2><span class="vi">Thầy Bolt chờ em ở lớp</span><span class="en">Mister Bolt will see you in class</span></h2><a class="btn" href="https://www.youtube.com/@MakeItWrongStudio"><svg class="ico" viewBox="0 0 28 20" aria-hidden="true"><path d="M5 0h18a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5zm6 5.5v9l8-4.5z" fill="currentColor" fill-rule="evenodd"/></svg><span class="vi">Theo dõi studio trên YouTube</span><span class="en">Follow the studio on YouTube</span></a></div></section></main>
+<footer><a class="ml" href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a>
+<div class="ft"><a href="https://www.youtube.com/@MakeItWrongStudio"><span class="vi">Kênh YouTube của studio</span><span class="en">Studio YouTube channel</span></a><a href="https://makeitwrong-studio.github.io/spiritsealchronicles/privacy.html"><span class="vi">Quyền riêng tư: Spirit Seal</span><span class="en">Privacy: Spirit Seal</span></a><a href="https://makeitwrong-studio.github.io/little-paws/privacy.html"><span class="vi">Quyền riêng tư: Little Paws</span><span class="en">Privacy: Little Paws</span></a><a href="https://makeitwrong-studio.github.io/mix-munch-street/privacy.html"><span class="vi">Quyền riêng tư: Phố Mix Món</span><span class="en">Privacy: Mix &amp; Munch Street</span></a><a href="https://makeitwrong-studio.github.io/solumbra/privacy.html"><span class="vi">Quyền riêng tư: Solumbra</span><span class="en">Privacy: Solumbra</span></a></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),de=document.documentElement,h=$('hoc'),t=$('tay'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let p=calm?.66:1.02,used=false,raf=0;
+const ve=()=>{const H=h.clientHeight;h.style.setProperty('--h',H+'px');h.style.setProperty('--y',Math.round(p*H)+'px');t.setAttribute('aria-valuenow',Math.round((1-p)*100));$('n1').hidden=p<.42||p>1;$('n2').hidden=p>.78};
+const dat=v=>{p=Math.min(.94,Math.max(.14,v));ve()},tu=e=>dat((e.clientY-h.getBoundingClientRect().top)/h.clientHeight);
+let keo=false;const bat=e=>{if(e.target.closest('.top'))return;if(e.pointerType!=='mouse'&&!e.target.closest('#tay'))return;used=keo=true;cancelAnimationFrame(raf);h.setPointerCapture(e.pointerId);tu(e);if(e.pointerType==='mouse')e.preventDefault()};
+h.addEventListener('pointerdown',bat);h.addEventListener('pointermove',e=>keo&&tu(e));['pointerup','pointercancel'].forEach(n=>h.addEventListener(n,()=>keo=false));
+t.addEventListener('keydown',e=>{const d={ArrowUp:-.05,ArrowDown:.05,ArrowRight:-.05,ArrowLeft:.05,PageUp:-.2,PageDown:.2}[e.key];if(d){e.preventDefault();used=true;dat(p+d)}else if(e.key==='Home'||e.key==='End'){e.preventDefault();used=true;dat(e.key==='Home'?1:0)}});
+addEventListener('resize',ve);ve();
+if(!calm){const a=performance.now()+500,f=n=>{if(used)return;const u=Math.min(1,Math.max(0,(n-a)/1900)),k=1-Math.pow(1-u,3);p=1.02+(.66-1.02)*k;ve();if(u<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f);
+let x=0,chay=true;new IntersectionObserver(e=>{chay=e[0].isIntersecting}).observe(h);setInterval(()=>{if(chay&&!document.hidden)h.style.setProperty('--s',(x=(x+1)%160)+'px')},50)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(!b)return;const l=b.dataset.set;de.dataset.l=l;de.lang=l;try{localStorage.setItem('miw-lang',l)}catch(x){}});
+}
+</script></body></html>
