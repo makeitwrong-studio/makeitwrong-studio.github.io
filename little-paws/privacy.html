@@ -1,72 +1,66 @@
-<!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en" data-l="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Little Paws · Privacy Policy</title>
+<meta name="description" content="Privacy policy for Little Paws by Make It Wrong Studio.">
 <link rel="canonical" href="https://makeitwrong-studio.github.io/little-paws/privacy.html">
 <link rel="icon" href="icon.png">
-<script>(function(){var l;try{l=localStorage.getItem('miw-lang')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-l',l);document.documentElement.lang=l})();</script>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>(function(){var l;try{l=(localStorage.getItem('miw-lang')||localStorage.getItem('lp-lang'))}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-l',l);document.documentElement.lang=l})();</script>
 <style>
-:root{--bg:#fff7f0;--fg:#173041;--muted:#566f7a;--accent:#e2562f;--card:#fff;--line:#f0dccd;--pink:#e8578a}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f2029;--fg:#e8f4f1;--muted:#a3bcc5;--accent:#ff8a5c;--card:#163240;--line:#2a4a58;--pink:#ff8fb1;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f2029;--fg:#e8f4f1;--muted:#a3bcc5;--accent:#ff8a5c;--card:#163240;--line:#2a4a58;--pink:#ff8fb1;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.65;padding:0 max(16px,env(safe-area-inset-left))}
-main{max-width:720px;margin:0 auto;padding:28px 0 64px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{display:inline-flex;align-items:center;background:#173041;color:#fff;border-radius:12px;padding:8px 14px;font-weight:700;letter-spacing:.08em;font-size:.9rem;text-decoration:none;line-height:1.2;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
-.brand .r{display:inline-block;transform:scaleX(-1);color:#ff7a45}
-.back{font-size:.9rem;color:var(--accent);font-weight:600}
-.app{display:flex;align-items:center;gap:14px;margin:26px 0 14px}
-.app img{width:72px;height:72px;border-radius:18px;flex:none}
-h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.15;margin:0}
-.sub{color:var(--muted);font-size:.95rem}
-.hero{width:100%;border-radius:20px;display:block;margin:6px 0 4px}
-section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 22px 18px;margin:18px 0}
-h2{font-size:1.15rem;margin:16px 0 6px}
-h3{font-size:1rem;margin:18px 0 4px}
-p,li{margin:6px 0}
-ul{padding-left:1.2em}
-a{color:var(--accent);font-weight:600;overflow-wrap:anywhere}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
-.btn{display:inline-block;padding:10px 18px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none}
-.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
-.lang{display:flex;gap:14px;margin:8px 0 0}
-.meta{color:var(--muted);font-size:.9rem}
-.table{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:.9rem;margin:8px 0}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--muted);font-weight:600}
-footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:34px}
-html[data-l="vi"] .en,html[data-l="en"] .vi{display:none!important}
-.langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
-.langsw button{font:600 .8rem 'Poppins',sans-serif;border:0;background:none;color:var(--muted);padding:6px 12px;cursor:pointer}
-html[data-l="vi"] .langsw [data-set="vi"],html[data-l="en"] .langsw [data-set="en"]{background:var(--accent);color:#fff}
-
-/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
-.brand,.lang button{white-space:nowrap}
-@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
-</style>
-</head><body><main>
-<div class="top"><a class="back" href="./">← Little Paws</a><a class="brand" href="../" aria-label="Make It Wrong Studio">MAKE IT W<span class="r">R</span>ONG</a></div>
-<div class="app"><img src="icon.png" alt="Little Paws app icon"><div><h1>Privacy Policy</h1><div class="sub">Little Paws · Make It Wrong Studio</div></div></div>
-<div class="lang"><div class="langsw" role="group" aria-label="Language / Ngôn ngữ"><button type="button" data-set="vi">Tiếng Việt</button><button type="button" data-set="en">English</button></div></div>
-
-<section id="vi" class="vi" lang="vi"><h2>Chính sách quyền riêng tư</h2>
+@font-face{font-family:Archivo;src:url(../fonts/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-vietnamese.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+:root{color-scheme:light;--ink:#101d42;--or:#ff6b2c;--red:#d8321f;--w:#fff;--pad:clamp(18px,3.4vw,56px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--w);color:var(--ink);font:400 17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%}
+h2{font-size:clamp(34px,5.4vw,76px);line-height:1.04;font-weight:850;font-stretch:112%;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:focus-visible{outline:4px solid var(--or);outline-offset:3px}
+html[data-l=vi] .en,html[data-l=en] .vi{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:12px 22px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:var(--or);color:var(--ink)}
+.btn.ol{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.ol:hover{background:var(--or);color:var(--ink);box-shadow:none}
+.gp{width:20px;height:22px;flex:none}
+.ico{width:26px;height:19px;flex:none}
+.top{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);padding:18px 0;font-weight:650}
+.top a{text-decoration:none;padding:8px 0}.top a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px;text-decoration-color:var(--or)}
+.lg{margin-left:auto;display:flex}.lg button{font:650 16px Archivo,sans-serif;color:inherit;background:none;border:0;border-bottom:3px solid transparent;padding:8px 6px;margin-left:8px;min-height:44px;cursor:pointer}
+html[data-l=vi] .lg [data-set=vi],html[data-l=en] .lg [data-set=en]{border-color:var(--or)}
+footer{background:var(--ink);color:#fff;padding:clamp(48px,7vw,96px) var(--pad) 34px}
+.ml{font-size:clamp(15px,5.2vw,76px);font-weight:850;font-stretch:104%;letter-spacing:-.02em;line-height:1.1;text-decoration-thickness:.07em;text-underline-offset:.14em;text-decoration-color:var(--or)}.ml:hover{color:var(--or)}
+.ft{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:44px}.ft a,.ft span{padding:6px 0}
+p{text-wrap:pretty}
+:root{--c:#ffc6d6;--f:#101d42;--m:#e8427c}
+.hd{background:var(--c);color:var(--f);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto 1fr}
+.hd .top{grid-column:1;padding:18px var(--pad);flex-wrap:wrap}.hd .lg button{border-color:transparent}html[data-l=vi] .hd .lg [data-set=vi],html[data-l=en] .hd .lg [data-set=en]{border-color:currentColor}.hd .top a:hover{text-decoration-color:currentColor}
+.tt{padding:clamp(26px,4vw,64px) var(--pad) clamp(34px,4.4vw,68px);align-self:end;display:grid;gap:20px}.tt .ap{display:flex;align-items:center;gap:16px;font-weight:650;font-size:18px;line-height:1.35}.tt .ap img{width:64px;height:64px;border-radius:15px;flex:none}
+h1{font-size:clamp(40px,5.4vw,84px);line-height:1.02;font-weight:850;font-stretch:112%;letter-spacing:-.02em;text-wrap:balance}
+.pic{grid-column:2;grid-row:1/3;width:100%;height:100%;min-height:clamp(300px,31vw,520px);max-height:560px;object-fit:cover}
+.doc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr);gap:clamp(30px,5vw,96px);padding:clamp(40px,5vw,80px) var(--pad) clamp(56px,7vw,110px)}
+.toc{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:12px 0 24px}.toc b{display:block;font-size:20px;margin-bottom:8px}.toc a{display:block;padding:7px 0;text-decoration:none;line-height:1.35;font-size:16px;border-top:1px solid #d9deea}.toc a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.tx{max-width:70ch;font-size:18px;line-height:1.65}.tx h2{font-size:clamp(28px,2.8vw,42px);font-stretch:108%;margin-bottom:14px}.tx .meta{color:#4d5878;font-size:16px;overflow-wrap:anywhere}
+.tx .h{font-size:clamp(21px,1.7vw,26px);line-height:1.2;font-weight:800;letter-spacing:-.01em;font-stretch:104%;margin:38px 0 10px;padding-top:22px;border-top:2px solid var(--ink);scroll-margin-top:12px}
+.tx p,.tx ul{margin:10px 0}.tx ul{list-style:square;padding-left:1.2em}.tx li{margin:6px 0}.tx li::marker{color:var(--m)}.tx a{font-weight:650;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--m);overflow-wrap:anywhere}
+.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.45;margin:14px 0}th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid #cfd5e4;vertical-align:top;overflow-wrap:break-word}th{font-weight:750;border-bottom:2px solid var(--ink)}
+@media(max-width:900px){.hd{grid-template-columns:minmax(0,1fr)}.hd .top,.tt{grid-column:1}.pic{grid-column:1;grid-row:3;min-height:0;height:52vw}.doc{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:26px}.toc{position:static;max-height:none;padding:0}.tx{font-size:17px}table{font-size:15px}th,td{padding-right:10px}}
+details.toc summary{display:none}@media(max-width:900px){.toc summary{display:flex!important;justify-content:space-between;align-items:center;font-weight:750;font-size:18px;padding:13px 0;border-block:2px solid var(--ink);cursor:pointer;list-style:none}.toc summary::-webkit-details-marker{display:none}.toc summary::after{content:"+";font-size:26px;line-height:1}.toc[open] summary::after{content:"−"}.toc b{display:none}.toc a:first-of-type{border-top:0}}
+</style></head><body>
+<header class="hd"><nav class="top" aria-label="Menu"><a href="../"><span class="vi">Trang chủ</span><span class="en">Home</span></a><a href="./"><span class="vi">Trang game</span><span class="en">Game page</span></a><div class="lg" role="group" aria-label="Language / Ngôn ngữ"><button type="button" data-set="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set="en" aria-label="English">EN</button></div></nav><div class="tt"><div class="ap"><img src="icon.png" alt="" width="64" height="64"><span>Little Paws · Make It Wrong Studio</span></div><h1><span class="vi">Quyền riêng tư</span><span class="en">Privacy Policy</span></h1></div><img class="pic" src="../media/home/w_little-paws.webp" alt="" width="1920" height="1080"></header>
+<main class="doc"><details class="toc" id="toc"><summary><span class="vi">Mục lục</span><span class="en">Contents</span></summary><b><span class="vi">Mục lục</span><span class="en">Contents</span></b><span class="vi"><a href="#vi-1">1. Thông tin chúng tôi thu thập</a><a href="#vi-2">2. Google Play Games (không bắt buộc)</a><a href="#vi-3">3. Đánh giá game</a><a href="#vi-4">4. Quảng cáo (Google AdMob)</a><a href="#vi-5">5. Thống kê và báo lỗi (Google Firebase)</a><a href="#vi-6">6. Dữ liệu được chia sẻ</a><a href="#vi-7">7. Trẻ em</a><a href="#vi-8">8. Quyền của ứng dụng</a><a href="#vi-9">9. Bảo mật, lưu trữ và xoá dữ liệu</a><a href="#vi-10">10. Thay đổi chính sách</a><a href="#vi-11">11. Liên hệ</a></span><span class="en"><a href="#en-1">1. Information we collect</a><a href="#en-2">2. Google Play Games (optional)</a><a href="#en-3">3. Rating the game</a><a href="#en-4">4. Advertising (Google AdMob)</a><a href="#en-5">5. Analytics and crash reports (Google Firebase)</a><a href="#en-6">6. Data we share</a><a href="#en-7">7. Children</a><a href="#en-8">8. App permissions</a><a href="#en-9">9. Security, retention and deletion</a><a href="#en-10">10. Changes</a><a href="#en-11">11. Contact</a></span></details><div class="tx"><section class="vi" lang="vi"><h2>Chính sách quyền riêng tư</h2>
 <p class="meta">Có hiệu lực từ: 12/12/2026 · Nhà phát triển: Make It Wrong Studio · Liên hệ: <a href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a></p>
-<h3>1. Thông tin chúng tôi thu thập</h3>
+<h3 class="h" id="vi-1">1. Thông tin chúng tôi thu thập</h3>
 <p>Little Paws không bắt buộc tạo tài khoản và không hỏi tên, email, số điện thoại, danh bạ, ảnh hay vị trí của bạn. Tiến trình chơi (các bé mèo, paws, phòng, cài đặt) được lưu trên điện thoại của bạn. Chúng tôi không có máy chủ riêng và không nhận dữ liệu này.</p>
-<h3>2. Google Play Games (không bắt buộc)</h3>
+<h3 class="h" id="vi-2">2. Google Play Games (không bắt buộc)</h3>
 <p>Nếu bạn đăng nhập Google Play Games (tự động hoặc bằng nút trong game), Google cung cấp cho game mã người chơi Play Games và tên hiển thị của bạn để hiện trong Cài đặt. Game lưu một bản tiến trình (Saved Games) vào tài khoản Google của bạn qua dịch vụ Play Games, để bạn chơi tiếp trên máy khác. Bản lưu này do Google lưu trữ và xử lý theo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>; chúng tôi không truy cập được tài khoản Google của bạn.</p>
 <p>Bạn có thể không đăng nhập mà vẫn chơi bình thường. Để xoá dữ liệu Play Games (gồm bản lưu của game), mở ứng dụng hoặc cài đặt Google Play Games và chọn xoá tài khoản Play Games và dữ liệu, hoặc liên hệ chúng tôi để được hướng dẫn.</p>
-<h3>3. Đánh giá game</h3>
+<h3 class="h" id="vi-3">3. Đánh giá game</h3>
 <p>Nút đánh giá trong Cài đặt mở trang Google Play, và game có thể hiện hộp đánh giá của Google Play. Đánh giá của bạn do Google Play xử lý và hiển thị công khai theo chính sách của Google Play; game không biết bạn đã đánh giá hay chưa.</p>
-<h3>4. Quảng cáo (Google AdMob)</h3>
+<h3 class="h" id="vi-4">4. Quảng cáo (Google AdMob)</h3>
 <p>Game hiển thị quảng cáo của Google AdMob: quảng cáo có tặng thưởng chỉ khi bạn tự chọn xem, banner nhỏ dưới màn chơi mini game và thẻ quảng cáo gốc trong danh sách mini game và bảng kết quả. Để hiển thị và đo lường quảng cáo, Google có thể thu thập: mã nhận dạng quảng cáo (Advertising ID) và mã thiết bị, thông tin thiết bị và hệ điều hành, địa chỉ IP (để ước tính vị trí gần đúng), tương tác với quảng cáo, dữ liệu chẩn đoán và sự cố. Dữ liệu này do Google xử lý: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 <p>Bạn có thể đặt lại hoặc xoá mã quảng cáo trong Cài đặt Android › Google › Quảng cáo. Tại Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thụy Sĩ, game hỏi sự đồng ý trước khi dùng dữ liệu cho quảng cáo cá nhân hoá; bạn có thể đổi lựa chọn bất cứ lúc nào trong Cài đặt › Tùy chọn quyền riêng tư quảng cáo.</p>
-<h3>5. Thống kê và báo lỗi (Google Firebase)</h3>
+<h3 class="h" id="vi-5">5. Thống kê và báo lỗi (Google Firebase)</h3>
 <p>Game dùng Google Analytics for Firebase để biết cách người chơi dùng game, ví dụ màn chơi nào khó, tính năng nào được dùng nhiều, nhằm cải thiện game. Dữ liệu gồm: các thao tác trong game (bắt đầu và qua màn, quay gacha, nhận quà, xem quảng cáo thưởng), thời gian chơi, mã cài đặt ứng dụng của Firebase, mã quảng cáo, loại máy, hệ điều hành, phiên bản game và quốc gia ước tính từ địa chỉ IP. Firebase Crashlytics gửi báo cáo khi game bị lỗi (thông tin lỗi, loại máy, phiên bản hệ điều hành) để chúng tôi sửa lỗi. Chúng tôi chỉ xem số liệu thống kê gộp, không biết tên, email hay tài khoản Google của bạn. Dữ liệu do Google xử lý: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 <p>Tại Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thụy Sĩ, dữ liệu thống kê làm theo lựa chọn đồng ý quảng cáo bạn đã chọn trong game.</p>
-<h3>6. Dữ liệu được chia sẻ</h3>
+<h3 class="h" id="vi-6">6. Dữ liệu được chia sẻ</h3>
 <div class="table"><table>
 <tr><th>Dữ liệu</th><th>Bên nhận</th><th>Mục đích</th></tr>
 <tr><td>Mã quảng cáo, thông tin thiết bị, tương tác quảng cáo, chẩn đoán</td><td>Google AdMob</td><td>Hiển thị quảng cáo, chống gian lận, đo lường</td></tr>
@@ -75,33 +69,31 @@ html[data-l="vi"] .langsw [data-set="vi"],html[data-l="en"] .langsw [data-set="e
 <tr><td>Tiến trình và cài đặt trên máy</td><td>Không ai (ở lại trên máy)</td><td>Ghi nhớ các bé mèo của bạn</td></tr>
 </table></div>
 <p>Chúng tôi không bán thông tin cá nhân của bạn.</p>
-<h3>7. Trẻ em</h3>
+<h3 class="h" id="vi-7">7. Trẻ em</h3>
 <p>Little Paws dành cho người từ 13 tuổi trở lên và không hướng tới trẻ em dưới 13 tuổi. Quảng cáo được cấu hình không dành cho trẻ em. Nếu bạn là phụ huynh và cho rằng con mình đã cung cấp thông tin cho chúng tôi, hãy liên hệ để được xoá.</p>
-<h3>8. Quyền của ứng dụng</h3>
+<h3 class="h" id="vi-8">8. Quyền của ứng dụng</h3>
 <p>Internet và trạng thái mạng: để tải quảng cáo, gửi số liệu thống kê và báo lỗi, và dùng Google Play Games. Mã quảng cáo (AD_ID): do thư viện AdMob dùng cho quảng cáo. Game không dùng camera, micro, danh bạ, vị trí GPS hay tệp của bạn.</p>
-<h3>9. Bảo mật, lưu trữ và xoá dữ liệu</h3>
+<h3 class="h" id="vi-9">9. Bảo mật, lưu trữ và xoá dữ liệu</h3>
 <p>Dữ liệu gửi tới Google được truyền qua kết nối mã hoá. Bạn có thể xoá dữ liệu trên máy bằng cách xoá dữ liệu ứng dụng hoặc gỡ cài đặt; bản lưu trên tài khoản Google được xoá theo hướng dẫn ở mục 2.</p>
-<h3>10. Thay đổi chính sách</h3>
+<h3 class="h" id="vi-10">10. Thay đổi chính sách</h3>
 <p>Khi chính sách thay đổi, chúng tôi cập nhật trang này và ngày hiệu lực ở trên.</p>
-<h3>11. Liên hệ</h3>
-<p>Make It Wrong Studio · <a href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a></p></section>
-
-<section id="en" class="en" lang="en"><h2>Privacy Policy</h2>
+<h3 class="h" id="vi-11">11. Liên hệ</h3>
+<p>Make It Wrong Studio · <a href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a></p></section><section class="en" lang="en"><h2>Privacy Policy</h2>
 <p class="meta">Effective date: 12 December 2026 · Developer: Make It Wrong Studio · Contact: <a href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a></p>
-<h3>1. Information we collect</h3>
+<h3 class="h" id="en-1">1. Information we collect</h3>
 <p>Little Paws does not require an account and does not ask for your name, email, phone number, contacts, photos or location. Your game progress (cats, paws, rooms, settings) is saved on your phone. We have no servers of our own and do not receive this data.</p>
-<h3>2. Google Play Games (optional)</h3>
+<h3 class="h" id="en-2">2. Google Play Games (optional)</h3>
 <p>If you sign in to Google Play Games (automatically or with the in-game button), Google gives the game your Play Games player ID and display name, shown in Settings. The game saves a copy of your progress (Saved Games) to your Google account through Play Games, so you can keep playing on another phone. This save is stored and processed by Google under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>; we cannot access your Google account.</p>
 <p>You can play without signing in. To delete your Play Games data (including this game's save), open the Google Play Games app or settings and delete your Play Games account and data, or contact us for help.</p>
-<h3>3. Rating the game</h3>
+<h3 class="h" id="en-3">3. Rating the game</h3>
 <p>The rating card in Settings opens Google Play, and the game may show Google Play's rating dialog. Your review is handled and shown publicly by Google Play under its policies; the game does not learn whether you rated it.</p>
-<h3>4. Advertising (Google AdMob)</h3>
+<h3 class="h" id="en-4">4. Advertising (Google AdMob)</h3>
 <p>The game shows Google AdMob ads: rewarded ads only when you choose to watch one, a small banner below the mini game boards, and native ad cards in the mini game list and result screens. To serve and measure ads, Google may collect: the advertising ID and device identifiers, device and operating-system information, IP address (used to estimate approximate location), ad interactions, and diagnostics and crash data. Google handles this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 <p>You can reset or delete your advertising ID in Android Settings › Google › Ads. In the European Economic Area, the UK and Switzerland the game asks for your consent before data is used for personalized ads; you can change your choice any time in Settings › Ad privacy options.</p>
-<h3>5. Analytics and crash reports (Google Firebase)</h3>
+<h3 class="h" id="en-5">5. Analytics and crash reports (Google Firebase)</h3>
 <p>The game uses Google Analytics for Firebase to understand how the game is played, for example which levels are hard and which features are used most, so we can improve it. This includes: in-game actions (starting and clearing levels, gacha rolls, claiming gifts, watching reward ads), play time, the Firebase app instance ID, the advertising ID, device model, operating system, game version and approximate country from the IP address. Firebase Crashlytics sends a report when the game crashes (error details, device model, OS version) so we can fix it. We only see aggregated statistics and do not know your name, email or Google account. Google handles this data: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 <p>In the European Economic Area, the UK and Switzerland, analytics follows the ad consent choice you made in the game.</p>
-<h3>6. Data we share</h3>
+<h3 class="h" id="en-6">6. Data we share</h3>
 <div class="table"><table>
 <tr><th>Data</th><th>Who receives it</th><th>Why</th></tr>
 <tr><td>Advertising ID, device information, ad interactions, diagnostics</td><td>Google AdMob</td><td>Showing ads, preventing fraud, measurement</td></tr>
@@ -110,16 +102,17 @@ html[data-l="vi"] .langsw [data-set="vi"],html[data-l="en"] .langsw [data-set="e
 <tr><td>Progress and settings on the phone</td><td>Nobody (stays on your phone)</td><td>Remembering your cats</td></tr>
 </table></div>
 <p>We do not sell your personal information.</p>
-<h3>7. Children</h3>
+<h3 class="h" id="en-7">7. Children</h3>
 <p>Little Paws is meant for players aged 13 and over and is not directed to children under 13. Ads are set as not child-directed. If you are a parent and believe your child has given us information, contact us and we will delete it.</p>
-<h3>8. App permissions</h3>
+<h3 class="h" id="en-8">8. App permissions</h3>
 <p>Internet and network state: to load ads, send analytics and crash reports, and use Google Play Games. Advertising ID (AD_ID): used by the AdMob library for ads. The game does not use your camera, microphone, contacts, GPS location or files.</p>
-<h3>9. Security, retention and deletion</h3>
+<h3 class="h" id="en-9">9. Security, retention and deletion</h3>
 <p>Data sent to Google travels over encrypted connections. You can delete the data on your phone by clearing the app's data or uninstalling it; the save in your Google account is deleted as described in section 2.</p>
-<h3>10. Changes</h3>
+<h3 class="h" id="en-10">10. Changes</h3>
 <p>When this policy changes we update this page and the effective date above.</p>
-<h3>11. Contact</h3>
-<p>Make It Wrong Studio · <a href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a></p></section>
-<footer>© 2026 Make It Wrong Studio</footer>
-</main>
+<h3 class="h" id="en-11">11. Contact</h3>
+<p>Make It Wrong Studio · <a href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a></p></section></div></main>
+<footer><a class="ml" href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a>
+<div class="ft"><a href="https://www.youtube.com/@MakeItWrongStudio"><span class="vi">Kênh YouTube của studio</span><span class="en">Studio YouTube channel</span></a><a href="../spiritsealchronicles/privacy.html"><span class="vi">Quyền riêng tư: Spirit Seal</span><span class="en">Privacy: Spirit Seal</span></a><a href="../little-paws/privacy.html"><span class="vi">Quyền riêng tư: Little Paws</span><span class="en">Privacy: Little Paws</span></a><a href="../mix-munch-street/privacy.html"><span class="vi">Quyền riêng tư: Phố Mix Món</span><span class="en">Privacy: Mix &amp; Munch Street</span></a><a href="../solumbra/privacy.html"><span class="vi">Quyền riêng tư: Solumbra</span><span class="en">Privacy: Solumbra</span></a><span>© 2026 Make It Wrong Studio</span></div></footer>
+<script>{const t=document.getElementById('toc'),q=matchMedia('(min-width:901px)'),f=()=>{t.open=q.matches};f();q.addEventListener('change',f);t.addEventListener('click',e=>{if(e.target.closest('a')&&!q.matches)t.open=false})}</script>
 <script>document.addEventListener('click',function(e){var b=e.target.closest('[data-set]');if(!b)return;var l=b.getAttribute('data-set'),d=document.documentElement;d.setAttribute('data-l',l);d.lang=l;try{localStorage.setItem('miw-lang',l)}catch(x){}});</script></body></html>
