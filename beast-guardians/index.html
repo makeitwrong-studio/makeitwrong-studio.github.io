@@ -1,114 +1,254 @@
-<!doctype html>
-<html lang="vi" data-l="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Spirit Seal: Beast Guardians · Make It Wrong Studio</title>
-<meta name="description" content="Spirit Seal: Beast Guardians (Linh Thú Hộ Trận): summon Spirit Beasts and guard the Sacred Shrine. Coming soon to Android. A game by Make It Wrong Studio.">
+<!doctype html><html lang="vi" data-l="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spirit Seal: Beast Guardians</title>
+<meta name="description" content="Spirit Seal: Beast Guardians (Linh Thú Hộ Trận): a lane battle game where you drag Spirit Beasts of six elements onto the field to guard the Sacred Shrine against demons from Vietnamese folklore. Coming soon to Android. By Make It Wrong Studio.">
 <link rel="canonical" href="https://makeitwrong-studio.github.io/beast-guardians/">
 <link rel="icon" href="icon.png">
-<meta property="og:image" content="https://makeitwrong-studio.github.io/beast-guardians/cover.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>(function(){var l;try{l=(localStorage.getItem('miw-lang')||localStorage.getItem('bg-lang'))}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-l',l);document.documentElement.lang=l})();</script>
 <style>
-:root{--bg:#fff7f0;--fg:#173041;--muted:#566f7a;--accent:#e2562f;--card:#fff;--line:#f0dccd;--gold:#b7731d}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f2029;--fg:#e8f4f1;--muted:#a3bcc5;--accent:#ff8a5c;--card:#163240;--line:#2a4a58;--gold:#ffc46b;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f2029;--fg:#e8f4f1;--muted:#a3bcc5;--accent:#ff8a5c;--card:#163240;--line:#2a4a58;--gold:#ffc46b;color-scheme:dark}
-*{box-sizing:border-box}
-img{max-width:100%;height:auto}
-html[data-l="vi"] .en,html[data-l="en"] .vi{display:none!important}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.65;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right))}
-main{max-width:960px;margin:0 auto;padding:24px 0 64px}
-a{color:var(--accent);font-weight:600}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{display:inline-flex;align-items:center;background:#173041;color:#fff;border-radius:12px;padding:8px 14px;font-weight:700;letter-spacing:.08em;font-size:.9rem;text-decoration:none;line-height:1.2;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
-.brand .r{display:inline-block;transform:scaleX(-1);color:#ff7a45}
-.back{font-size:.9rem}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
-.lang button{font:600 .8rem 'Poppins',sans-serif;border:0;background:none;color:var(--muted);padding:6px 12px;cursor:pointer}
-html[data-l="vi"] .lang [data-set="vi"],html[data-l="en"] .lang [data-set="en"]{background:var(--accent);color:#fff}
-.right{display:flex;gap:10px;align-items:center}
-.app{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin:28px 0 18px}
-.app img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 18px rgba(23,48,65,.15)}
-h1{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.12;margin:0}
-.dev{color:var(--accent);font-weight:600;font-size:.95rem;margin-top:2px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.tag{font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px;background:var(--card)}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 22px}
-.btn.soon{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:transparent;color:var(--muted);border:2px dashed var(--line);font-weight:600}
-.hero{width:100%;border-radius:20px;display:block;margin:0 0 4px}
-section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 22px 18px;margin:18px 0}
-h2{font-size:1.2rem;margin:16px 0 6px}
-p{margin:6px 0}
-.hook{font-weight:700;color:var(--gold);letter-spacing:.02em}
-.label{font-size:1.2rem;margin:34px 0 4px}
-.meta{color:var(--muted);font-size:.92rem;margin:0 0 14px}
-.teaser{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;margin:10px 0 4px}
-.teaser div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 6px}
-.teaser b{display:block;font-size:1.5rem;line-height:1.1;color:var(--accent)}
-.teaser span{font-size:.85rem;color:var(--muted)}
-.deck{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (min-width:560px){.deck{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:760px){.deck{grid-template-columns:repeat(5,minmax(0,1fr))}}
-.tc{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:2/3;min-width:0;transition:transform .25s ease;animation:rise .6s both;animation-delay:calc(var(--i)*70ms)}
-.tc img{display:block;width:100%;height:100%;object-fit:cover}
-.tc::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.35) 48%,transparent 60%);transform:translateX(-120%);animation:shine 5s ease-in-out infinite;animation-delay:calc(var(--i)*.45s + 1s)}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-vietnamese.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+:root{color-scheme:light;--ink:#101d42;--or:#ff6b2c;--w:#fff;--pad:clamp(18px,3.4vw,56px);--jade:#0f3d35;--jade2:#145247;--gold:#f2c14e;--fire:#ff6b2c;--cream:#fbf4e4}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--w);color:var(--ink);font:400 17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%}
+h2{font-size:clamp(34px,5.4vw,76px);line-height:1.04;font-weight:850;font-stretch:112%;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:focus-visible{outline:4px solid var(--or);outline-offset:3px}
+html[data-l=vi] .en,html[data-l=en] .vi{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:12px 22px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}
+.btn.ol{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.gp{width:20px;height:22px;flex:none}
+.top{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);padding:18px 0;font-weight:650}
+.top a{text-decoration:none;padding:8px 0}.top a{white-space:nowrap}@media(max-width:360px){.top{gap:12px;font-size:15px}}.top a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px;text-decoration-color:var(--or)}
+.lg{margin-left:auto;display:flex}.lg button{font:650 16px Archivo,sans-serif;color:inherit;background:none;border:0;border-bottom:3px solid transparent;padding:8px 6px;margin-left:8px;min-height:44px;cursor:pointer}
+html[data-l=vi] .lg [data-set=vi],html[data-l=en] .lg [data-set=en]{border-color:var(--or)}
+footer{background:var(--ink);color:#fff;padding:clamp(48px,7vw,96px) var(--pad) 34px}
+.ml{font-size:clamp(15px,5.2vw,76px);font-weight:850;font-stretch:104%;letter-spacing:-.02em;line-height:1.1;text-decoration-thickness:.07em;text-underline-offset:.14em;text-decoration-color:var(--or)}.ml:hover{color:var(--or)}
+.ft{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:44px}.ft a,.ft span{padding:6px 0}
+p{text-wrap:pretty}
+.sec{padding:clamp(54px,8vw,120px) var(--pad)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;color:#fff;background:#0b2620 url(img/tran.webp) center 58%/cover;padding:0 var(--pad);overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 70% 60% at 0% 20%,#071a16d9,#071a1600 70%),linear-gradient(180deg,#071a16cc 0%,#071a1640 30%,#071a1600 48%,#071a1633 70%,#071a16f2 100%)}
+.hi{display:grid;gap:12px;max-width:760px;padding-top:clamp(10px,3vh,40px)}
+.hi h1{font-size:clamp(42px,6.2vw,92px);line-height:.98;font-weight:900;font-stretch:115%;letter-spacing:-.03em;text-wrap:balance}
+.hi .en1{font-size:clamp(17px,1.6vw,22px);font-weight:650;color:var(--gold)}
+.hi .vb{font-size:clamp(20px,2.2vw,30px);line-height:1.3;font-weight:650;max-width:30ch}
+.row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:6px}
+.soon{background:var(--fire);color:var(--ink)}
+.tg{font-size:14px;font-weight:650;padding:6px 12px;box-shadow:inset 0 0 0 2px #ffffff80}
+.stage{position:relative;height:clamp(170px,30vh,300px);margin:0 calc(var(--pad)*-1);touch-action:none}
+.zone{position:absolute;left:0;top:0;bottom:0;width:46%;background:linear-gradient(90deg,#7fe0b833,#7fe0b800);border-right:2px dashed #ffffff55;opacity:0;transition:opacity .2s}
+.stage.drag .zone{opacity:1}
+.sp{position:absolute;bottom:6%;background-repeat:no-repeat;background-size:600% 100%;will-change:transform;filter:drop-shadow(0 10px 8px #0008);pointer-events:none}
+.qdd{right:max(3%,calc(var(--pad) - 1%));bottom:calc(6% - var(--h)*.037);width:calc(var(--h)*1.058);height:calc(var(--h)*1.063);background:url(img/quy_dau_dong.webp) 0 0/800% 100% no-repeat;pointer-events:auto;cursor:pointer;border:0;padding:0;-webkit-tap-highlight-color:transparent}
+.qdd:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.qdd.lunge{transition:transform .12s ease-out;transform:translateX(-14%)}
+.tap{position:absolute;left:50%;top:-4px;transform:translateX(-50%);background:var(--gold);color:var(--ink);font:800 clamp(13px,1.1vw,16px) Archivo,sans-serif;padding:4px 9px;white-space:nowrap;animation:bob 1.2s ease-in-out infinite;pointer-events:none}
+.tap::after{content:"";position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid transparent;border-top-color:var(--gold)}
+.qdd.tapped .tap{display:none}
+@keyframes bob{50%{transform:translateX(-50%) translateY(-6px)}}
+.pop.dmg{color:#fff;text-shadow:0 3px 0 #9c1a10,0 0 12px #e8452c,0 0 3px #000}
+.sp.ko{transition:transform .5s ease-out,opacity .5s .25s;opacity:0}
+.qdd.hit{animation:shk .35s}
+@keyframes shk{20%{transform:translateX(10px)}50%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
+.stage{--h:clamp(110px,19vh,210px)}
+.pop{position:absolute;font-weight:900;font-size:clamp(20px,2.4vw,34px);color:#fff;text-shadow:0 3px 0 #000,0 0 14px #000;pointer-events:none;animation:up 1.4s forwards;white-space:nowrap}
+.pop b{color:var(--gold)}
+@keyframes up{from{opacity:0;transform:translateY(10px)}15%{opacity:1}to{opacity:0;transform:translateY(-60px)}}
+.hand{display:flex;gap:10px;align-items:end;padding:0 0 18px;flex-wrap:wrap}
+.hand p{font-weight:650;margin-right:6px;flex-basis:100%}
+.cd{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px;min-height:64px;padding:6px 14px 6px 6px;background:#071a16cc;color:#fff;border:2px solid #ffffff40;font:700 16px Archivo,sans-serif;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.cd:hover,.cd:focus-visible{border-color:var(--gold)}
+.cd .hi{display:block;width:54px;height:54px;background:url(img/hand.webp) var(--p) 0/300% 100% no-repeat;pointer-events:none}
+.cd small{display:block;font-weight:500;font-size:13px;color:#d8e6df}
+.cd i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--ink);font-size:13px;margin-right:4px}
+.cd[disabled]{opacity:.45;cursor:default}
+.gh{position:fixed;z-index:9;width:90px;height:90px;object-fit:contain;pointer-events:none;transform:translate(-50%,-60%);filter:drop-shadow(0 8px 6px #0009)}
+@media(max-width:700px){.zone{width:55%}.cd{flex:1 1 28%;grid-template-columns:1fr;justify-items:center;text-align:center;gap:2px;padding:6px;font-size:14px;min-height:0}.cd .hi{width:48px;height:48px}.cd small{display:none}.cd i{width:18px;height:18px;font-size:11px}}
+</style>
+<header class="hero" id="hero">
+<nav class="top" aria-label="Menu"><a href="../"><span class="vi">Trang chủ</span><span class="en">Home</span></a><a href="../#games"><span class="vi">Game</span><span class="en">Games</span></a><a href="../#channels"><span class="vi">Kênh</span><span class="en">Channels</span></a>
+<div class="lg" role="group" aria-label="Language / Ngôn ngữ"><button type="button" data-set="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set="en" aria-label="English">EN</button></div></nav>
+<div class="hi">
+<h1><span class="vi">Linh Thú Hộ Trận</span><span class="en">Spirit Seal: Beast Guardians</span></h1>
+<p class="en1 vi">Spirit Seal: Beast Guardians</p>
+<p class="vb"><span class="vi">Yêu ma kéo đến từng bầy, ra quân Linh thú, đền này ai lay?</span><span class="en">Demons swarm in by the score. Summon your Spirit Beasts, and they swarm no more.</span></p>
+<div class="row"><span class="btn soon"><svg class="gp" viewBox="0 0 23.5 25.8" aria-hidden="true"><path fill="currentColor" d="M1.2 0.6C0.8 0.9 0.6 1.4 0.6 2v21.8c0 .6.2 1.1.6 1.4L13.4 12.9zM1.2 0.6L13.4 12.9l4-4L3.3 0.8C2.5 0.3 1.7 0.3 1.2 0.6zM1.2 25.2L13.4 12.9l4 4L3.3 25c-.8.5-1.6.5-2.1.2zM17.4 8.9l-4 4 4 4 4.6-2.6c1.3-.7 1.3-2.1 0-2.8z"/></svg><span class="vi">Sắp ra mắt</span><span class="en">Coming soon</span></span>
+<span class="tg">Android</span><span class="tg"><span class="vi">Thế giới Spirit Seal</span><span class="en">Spirit Seal universe</span></span></div>
+</div>
+<div class="stage" id="stage" aria-label="Thử triệu hồi / Try a summon"><div class="zone"></div><button type="button" class="sp qdd" id="qdd" aria-label="Quỷ Đầu Đồng: chạm để vung chùy / tap to swing the mace"><span class="tap"><span class="vi">Chạm quỷ!</span><span class="en">Tap me!</span></span></button></div>
+<div class="hand" id="hand"><p><span class="vi">Kéo một Linh thú vào vùng sáng, hoặc chạm vào thẻ. Chạm Quỷ Đầu Đồng để nó phản đòn.</span><span class="en">Drag a Spirit Beast into the glowing zone, or tap its card. Tap Bronzehead to strike back.</span></p>
+<button type="button" class="cd" data-b="0"><b class="hi" style="--p:0%"></b><span><i>3</i>Cú Than<small><span class="vi">Hỏa · bay, bắn cầu lửa</span><span class="en">Fire · flies, shoots fireballs</span></small></span></button>
+<button type="button" class="cd" data-b="1"><b class="hi" style="--p:50%"></b><span><i>4</i>Voi Đất Sét<small><span class="vi">Thổ · trâu, húc đầu</span><span class="en">Earth · tank, headbutts</span></small></span></button>
+<button type="button" class="cd" data-b="2"><b class="hi" style="--p:100%"></b><span><i>3</i>Sói Bạc<small><span class="vi">Kim · chạy nhanh, cắn</span><span class="en">Metal · fast, bites</span></small></span></button>
+</div>
+</header>
+<main>
+
+<style>
+.st{background:var(--jade);color:var(--cream);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(30px,6vw,110px);align-items:start}
+.st h2{color:#fff}.st p{font-size:clamp(18px,1.6vw,21px);max-width:58ch;margin-top:18px}
+.st .hk{color:var(--gold);font-weight:800;font-size:clamp(22px,2.2vw,30px);line-height:1.25;margin-top:26px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:#ffffff26}
+.nums div{background:var(--jade);padding:22px 4px 18px}
+.nums b{display:block;font-size:clamp(48px,6vw,88px);line-height:1;font-weight:900;font-stretch:115%;color:#fff}
+.nums span{font-weight:650;color:var(--gold)}
+@media(max-width:820px){.st{grid-template-columns:1fr}}
+</style>
+<section class="sec st" id="truyen"><div>
+<h2><span class="vi">Đền Thiêng đang chờ người hộ trận</span><span class="en">The Sacred Shrine needs its guardians</span></h2>
+<p class="vi">Bên kia màn sương Rừng Trúc, Cổng U Minh đã hé mở. Ma tộc đang tập hợp, và chúng không đánh bừa: chúng rình đường trận yếu nhất, chờ đúng lúc bạn sơ hở.</p>
+<p class="en">Beyond the misty bamboo forest, the Netherworld Gate has cracked open. The Demon Clan is gathering, and they don't fight blindly: they hunt for your weakest lane and wait for the moment you slip.</p>
+<p class="vi">Những Linh thú đầu tiên đã đáp lời triệu hồi, và còn nhiều nữa đang trên đường tới. Ai sẽ đứng tiền tuyến, ai sẽ giữ đền?</p>
+<p class="en">The first Spirit Beasts have answered the call, and many more are on their way. Who holds the front line? Who guards the shrine?</p>
+<p class="hk"><span class="vi">Hai ngôi đền. Những đường trận rực lửa. Một trận chiến không ngơi nghỉ.</span><span class="en">Two shrines. Lanes of fire. One battle that never rests.</span></p>
+</div>
+<div class="nums"><div><b>6</b><span class="vi">hệ Linh thú</span><span class="en">elements</span></div><div><b>2–3</b><span class="vi">đường trận</span><span class="en">lanes</span></div><div><b>16</b><span class="vi">màn ở Vùng Mộc</span><span class="en">stages in the Wood Realm</span></div><div><b>4</b><span class="vi">cấp độ, Dễ tới Ác Mộng</span><span class="en">difficulties, Easy to Nightmare</span></div></div>
+</section>
+
+<style>
+.how{background:var(--gold);color:var(--ink)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,44px);margin-top:clamp(28px,4vw,56px);counter-reset:s}
+.steps li{border-top:4px solid var(--ink);padding-top:18px}
+.steps li::before{counter-increment:s;content:counter(s);display:block;font-size:clamp(54px,6vw,90px);font-weight:900;line-height:1;font-stretch:115%}
+.steps h3{font-size:clamp(22px,2vw,28px);line-height:1.15;margin:10px 0 8px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="sec how" id="cach-choi">
+<h2><span class="vi">Kéo, thả, giữ đền</span><span class="en">Drag, drop, hold the shrine</span></h2>
+<ol class="steps">
+<li><h3><span class="vi">Thả Linh thú vào vùng của mình</span><span class="en">Drop beasts on your side</span></h3><p><span class="vi">Mỗi lá bài tốn Linh Lực. Linh Lực hồi dần trong trận, Linh thú tier cao mạnh hơn và tốn nhiều hơn.</span><span class="en">Every card costs Spirit Power. It refills during the battle, and higher-tier beasts hit harder but cost more.</span></p></li>
+<li><h3><span class="vi">Linh thú tự tiến theo đường trận</span><span class="en">Beasts march down the lanes</span></h3><p><span class="vi">Gặp đối thủ trong tầm là đánh, ở cùng đường trước rồi tới đường bên cạnh. Hết đối thủ mới đánh vào cổng.</span><span class="en">They fight any enemy in range, same lane first, then the next lane. Only when the way is clear do they strike the gate.</span></p></li>
+<li><h3><span class="vi">Phá Cổng U Minh</span><span class="en">Break the Netherworld Gate</span></h3><p><span class="vi">Ma tộc cũng thả quân có tính toán: chặn đường, dồn đường yếu, gom thành nhóm. Phá cổng của chúng trước khi chúng chạm tới Đền Thiêng.</span><span class="en">The Demon Clan deploys with a plan: blocking, piling onto your weakest lane, grouping up. Break their gate before they reach your shrine.</span></p></li>
+</ol>
+</section>
+
+<style>
+.nh{background:#0c1b2e;color:#e9eef7;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:center}
+.nh h2{color:#fff}.nh p{font-size:clamp(18px,1.6vw,21px);margin-top:18px;max-width:52ch}
+.wheel{width:100%;max-width:520px;margin:0 auto}
+.wheel text{font:800 19px Archivo,sans-serif;fill:#fff}
+.nh .vo{margin-top:22px;font-weight:650;color:#c9d3e6}
+@media(max-width:820px){.nh{grid-template-columns:1fr}}
+</style>
+<section class="sec nh" id="ngu-hanh">
+<div><h2><span class="vi">Ngũ hành khắc chế</span><span class="en">Five elements, one cycle</span></h2>
+<p class="vi">Đặt đúng Linh thú vào đúng đường: hệ khắc gây thêm 50% sát thương. Cú Than hệ Hỏa thiêu Quỷ Đầu Đồng hệ Kim nhanh gấp rưỡi.</p>
+<p class="en">Put the right beast in the right lane: an element that counters its target deals 50% more damage. Cú Than, a Fire beast, burns the Metal-clad Bronzehead demon one and a half times as fast.</p>
+<p class="vo"><span class="vi">Hệ thứ sáu, Vô, đứng ngoài vòng khắc chế.</span><span class="en">The sixth element, Void, stands outside the cycle.</span></p></div>
+<svg class="wheel" viewBox="0 0 400 400" role="img" aria-label="Hỏa khắc Kim, Kim khắc Mộc, Mộc khắc Thổ, Thổ khắc Thủy, Thủy khắc Hỏa / Fire beats Metal, Metal beats Wood, Wood beats Earth, Earth beats Water, Water beats Fire">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#f2c14e"/></marker></defs>
+<g id="wh"></g></svg>
+</section>
+
+<style>
+.dk{background:var(--cream)}
+.deck{display:grid;gap:clamp(10px,1.4vw,18px);grid-template-columns:repeat(5,minmax(0,1fr));margin-top:clamp(28px,4vw,52px)}
+@media(max-width:900px){.deck{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:520px){.deck{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tc{position:relative;overflow:hidden;aspect-ratio:2/3;transition:transform .25s}
+.tc{background:#1b2a3a var(--x) var(--y)/500% 200% no-repeat}.deck.in .tc{background-image:url(img/cards.webp)}
+.tc::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#ffffff59 48%,transparent 60%);transform:translateX(-120%);animation:shine 5s ease-in-out infinite;animation-delay:calc(var(--i)*.45s + 1s)}
 .tc:hover{transform:translateY(-6px) rotate(-1deg)}
 @keyframes shine{0%,70%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.tc,.tc::after{animation:none}.tc::after{display:none}.tc:hover{transform:none}}
-.more{text-align:center;color:var(--muted);font-size:.95rem;margin:18px 0 0}
-.foot{color:var(--muted);font-size:.9rem;text-align:center;margin-top:28px}
-footer{color:var(--muted);font-size:.88rem;text-align:center;margin-top:24px}
-
-/* narrow screens (foldable cover screens): keep logo and language buttons on one line */
-.brand,.lang button{white-space:nowrap}
-@media (max-width:380px){.top{gap:8px}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:.74rem;padding:7px 10px;letter-spacing:.05em}.lang button{padding:6px 9px;font-size:.74rem}}
+.dk .sub{font-size:clamp(18px,1.6vw,21px);margin-top:14px;max-width:60ch}
+.dk .more{margin-top:28px;font-weight:650}
 </style>
-</head><body><main>
-<div class="top"><a class="back" href="../">← Make It Wrong Studio</a>
-<div class="right"><div class="lang" role="group" aria-label="Language"><button type="button" data-set="vi">Tiếng Việt</button><button type="button" data-set="en">English</button></div>
-<a class="brand" href="../" aria-label="Make It Wrong Studio">MAKE IT W<span class="r">R</span>ONG</a></div></div>
+<section class="sec dk" id="the-bai">
+<h2><span class="vi">Mười lá bài đầu tiên</span><span class="en">The first ten cards</span></h2>
+<p class="sub"><span class="vi">Mỗi Linh thú một lá bài, mỗi lá bài một sức mạnh. Ngoài trận là hình anime đầy đủ, vào trận là dáng chibi trên đường.</span><span class="en">One beast, one card, one power. Full anime art in your hand, a chibi fighter in the lane.</span></p>
+<div class="deck" id="deck"></div>
+<p class="more"><span class="vi">Đây mới chỉ là khởi đầu. Còn nhiều Linh thú đang chờ được triệu hồi.</span><span class="en">This is only the beginning. More Spirit Beasts are waiting to be summoned.</span></p>
+</section>
 
-<div class="app"><img src="icon.png" alt="Spirit Seal: Beast Guardians app icon" width="96" height="96">
-<div><h1><span class="vi">Linh Thú Hộ Trận</span><span class="en">Spirit Seal: Beast Guardians</span></h1>
-<div class="dev">Make It Wrong Studio</div>
-<div class="tags"><span class="tag">Android</span><span class="tag vi">Sắp ra mắt</span><span class="tag en">Coming soon</span><span class="tag vi">Thế giới Spirit Seal</span><span class="tag en">Spirit Seal universe</span></div></div></div>
+<style>
+.mt{background:#2a1438;color:#f3e9f7;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,6vw,100px);align-items:center}
+.mt h2{color:#fff}.mt p{font-size:clamp(18px,1.6vw,21px);margin-top:18px;max-width:54ch}
+.mt img{width:min(100%,460px);margin:0 auto;filter:drop-shadow(0 18px 24px #0009)}
+.names{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.names li{padding:8px 14px;background:#ffffff14;font-weight:650}
+.names li.bs{background:var(--fire);color:var(--ink)}
+@media(max-width:820px){.mt{grid-template-columns:1fr}.mt img{width:min(70%,340px)}}
+</style>
+<section class="sec mt" id="ma-toc">
+<img src="img/qdd_attack.webp" width="482" height="420" alt="Quỷ Đầu Đồng" loading="lazy">
+<div><h2><span class="vi">Ma tộc bước ra từ chuyện dân gian</span><span class="en">Demons straight out of Vietnamese folklore</span></h2>
+<p class="vi">Dễ thương pha chút đáng sợ, không ghê rợn. Mỗi yêu ma một kiểu đánh: Quỷ Đầu Đồng khoác giáp đồng, bước nặng và nện chùy; con bay lượn trên đầu, con lừ đừ lấy máu trâu đỡ đòn.</p>
+<p class="en">Cute with a pinch of spooky, never gory. Each demon fights its own way: Bronzehead lumbers in bronze armour swinging a mace, others glide overhead or soak up hits.</p>
+<ul class="names"><li>Quỷ Đầu Đồng</li><li>Ma Gà</li><li>Ma Xó</li><li>Ngạ Quỷ</li><li>Ma Da</li><li>Ma Trành</li><li>Quỷ Dạ Xoa</li><li class="bs"><span class="vi">Trùm: Chằn Tinh</span><span class="en">Boss: Chằn Tinh</span></li></ul></div>
+</section>
 
-<div class="btns"><span class="btn soon"><svg class="gp" viewBox="0 0 23.5 25.8" width="18" height="20" aria-hidden="true"><path fill="#4285F4" d="M1.2 0.6C0.8 0.9 0.6 1.4 0.6 2v21.8c0 .6.2 1.1.6 1.4L13.4 12.9z"/><path fill="#34A853" d="M1.2 0.6L13.4 12.9l4-4L3.3 0.8C2.5 0.3 1.7 0.3 1.2 0.6z"/><path fill="#EA4335" d="M1.2 25.2L13.4 12.9l4 4L3.3 25c-.8.5-1.6.5-2.1.2z"/><path fill="#FBBC04" d="M17.4 8.9l-4 4 4 4 4.6-2.6c1.3-.7 1.3-2.1 0-2.8z"/></svg><span class="vi">Sắp ra mắt trên Google Play</span><span class="en">Coming soon to Google Play</span></span></div>
-
-<img class="hero" src="cover.jpg" alt="Spirit Seal: Beast Guardians · Coming soon · Sắp ra mắt" width="1280" height="625">
-
-<section class="vi" lang="vi"><h2>Đền Thiêng đang chờ người hộ trận</h2>
-<p>Bên kia màn sương Rừng Trúc, Cổng U Minh đã hé mở. Ma tộc đang tập hợp, và chúng không đánh bừa: chúng rình đường trận yếu nhất, chờ đúng lúc bạn sơ hở.</p>
-<p>Những Linh thú đầu tiên đã đáp lời triệu hồi, và còn nhiều nữa đang trên đường tới. Ai sẽ đứng tiền tuyến, ai sẽ giữ đền?</p>
-<p class="hook">Hai ngôi đền. Những đường trận rực lửa. Một trận chiến không ngơi nghỉ.</p></section>
-<section class="en" lang="en"><h2>The Sacred Shrine needs its guardians</h2>
-<p>Beyond the misty bamboo forest, the Netherworld Gate has cracked open. The Demon Clan is gathering, and they don't fight blindly: they hunt for your weakest lane and wait for the moment you slip.</p>
-<p>The first Spirit Beasts have answered the call, and many more are on their way. Who holds the front line? Who guards the shrine?</p>
-<p class="hook">Two shrines. Lanes of fire. One battle that never rests.</p></section>
-<div class="teaser"><div><b>2–3</b><span class="vi">đường trận</span><span class="en">lanes</span></div><div><b>6</b><span class="vi">hệ</span><span class="en">elements</span></div><div><b>10+</b><span class="vi">Linh thú</span><span class="en">Spirit Beasts</span></div></div>
-
-<h2 class="label"><span class="vi">Mười lá bài đầu tiên</span><span class="en">The first ten cards</span></h2>
-<p class="meta"><span class="vi">Mỗi Linh thú một lá bài, mỗi lá bài một sức mạnh.</span><span class="en">One beast, one card, one power.</span></p>
-<div class="deck">
-<div class="tc" style="--i:0"><img src="img/card_loc_non.webp" alt="Lộc Non" width="440" height="660" loading="lazy"></div>
-<div class="tc" style="--i:1"><img src="img/card_cu_than.webp" alt="Cú Than" width="440" height="660" loading="lazy"></div>
-<div class="tc" style="--i:2"><img src="img/card_rai_ca_song.webp" alt="Rái Cá Sóng" width="440" height="660" loading="lazy"></div>
-<div class="tc" style="--i:3"><img src="img/card_voi_dat_set.webp" alt="Voi Đất Sét" width="440" height="660" loading="lazy"></div>
-<div class="tc" style="--i:4"><img src="img/card_soi_bac.webp" alt="Sói Bạc" width="440" height="660" loading="lazy"></div>
-<div class="tc" style="--i:5"><img src="img/card_oc_reu.webp" alt="Ốc Rêu" width="440" height="660" loading="lazy"></div>
-<div class="tc" style="--i:6"><img src="img/card_chuot_than.webp" alt="Chuột Than" width="440" height="660" loading="lazy"></div>
-<div class="tc" style="--i:7"><img src="img/card_ca_chep_may.webp" alt="Cá Chép Mây" width="440" height="660" loading="lazy"></div>
-<div class="tc" style="--i:8"><img src="img/card_te_te_soi.webp" alt="Te Te Sỏi" width="440" height="660" loading="lazy"></div>
-<div class="tc" style="--i:9"><img src="img/card_ve_dong.webp" alt="Ve Đồng" width="440" height="660" loading="lazy"></div>
-</div>
-<p class="more"><span class="vi">Đây mới chỉ là khởi đầu. Còn nhiều Linh thú đang chờ được triệu hồi…</span><span class="en">This is only the beginning. More Spirit Beasts are waiting to be summoned…</span></p>
-
-<p class="foot"><span class="vi">Cùng thế giới với <a href="../spiritsealchronicles/">Spirit Seal Chronicles</a>. Theo dõi Make It Wrong Studio để biết ngày ra mắt.</span><span class="en">Same world as <a href="../spiritsealchronicles/">Spirit Seal Chronicles</a>. Follow Make It Wrong Studio for the launch date.</span><br><span class="vi">Liên hệ</span><span class="en">Contact</span>: <a href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a></p>
-<footer>© 2026 Make It Wrong Studio</footer>
+<style>
+.end{background:var(--fire);color:var(--ink);display:flex;flex-wrap:wrap;gap:24px 60px;align-items:end;justify-content:space-between}
+.end p{font-size:clamp(18px,1.6vw,21px);max-width:52ch;margin-top:14px}
+</style>
+<section class="sec end">
+<div><h2><span class="vi">Cùng thế giới với Spirit Seal</span><span class="en">Part of the Spirit Seal world</span></h2>
+<p><span class="vi">Linh thú trong trận là những Linh thú bạn gặp ở Linh Thú Ký. Theo dõi Make It Wrong Studio để biết ngày ra mắt.</span><span class="en">The beasts in battle are the same Spirit Beasts you meet in Spirit Seal Chronicles. Follow Make It Wrong Studio for the launch date.</span></p></div>
+<a class="btn" href="../spiritsealchronicles/">Spirit Seal Chronicles</a>
+</section>
 </main>
+<footer><a class="ml" href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a>
+<div class="ft"><a href="https://www.youtube.com/@MakeItWrongStudio"><span class="vi">Kênh YouTube của studio</span><span class="en">Studio YouTube channel</span></a><a href="https://makeitwrong-studio.github.io/spiritsealchronicles/privacy.html"><span class="vi">Quyền riêng tư: Spirit Seal</span><span class="en">Privacy: Spirit Seal</span></a><a href="https://makeitwrong-studio.github.io/little-paws/privacy.html"><span class="vi">Quyền riêng tư: Little Paws</span><span class="en">Privacy: Little Paws</span></a><a href="https://makeitwrong-studio.github.io/mix-munch-street/privacy.html"><span class="vi">Quyền riêng tư: Phố Mix Món</span><span class="en">Privacy: Mix &amp; Munch Street</span></a><a href="https://makeitwrong-studio.github.io/solumbra/privacy.html"><span class="vi">Quyền riêng tư: Solumbra</span><span class="en">Privacy: Solumbra</span></a><span>© 2026 Make It Wrong Studio</span></div></footer>
+
 <script>
-(function(){var d=document.documentElement;
-function setL(l){d.setAttribute('data-l',l);d.lang=l;try{localStorage.setItem('miw-lang',l);localStorage.setItem('bg-lang',l)}catch(e){}}
-document.addEventListener('click',function(e){var b=e.target.closest('[data-set]');if(b)setL(b.getAttribute('data-set'));});
-})();
+{
+const de=document.documentElement,$=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(!b)return;const l=b.dataset.set;de.dataset.l=l;de.lang=l;try{localStorage.setItem('miw-lang',l)}catch(x){}});
+/* cards */
+const C=[['loc_non','Lộc Non'],['cu_than','Cú Than'],['rai_ca_song','Rái Cá Sóng'],['voi_dat_set','Voi Đất Sét'],['soi_bac','Sói Bạc'],['oc_reu','Ốc Rêu'],['chuot_than','Chuột Than'],['ca_chep_may','Cá Chép Mây'],['te_te_soi','Tê Tê Sỏi'],['ve_dong','Ve Đồng']];
+$('deck').innerHTML=C.map(([k,n],i)=>`<div class="tc" role="img" aria-label="${n}" style="--i:${i};--x:${i%5*25}%;--y:${i<5?0:100}%"></div>`).join('');
+{const d=$('deck');if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){d.classList.add('in');io.disconnect()}},{rootMargin:'400px'});io.observe(d)}else d.classList.add('in')}
+/* element wheel: generating order Hỏa→Thổ→Kim→Thủy→Mộc, counters skip one */
+const E=[['Hỏa','Fire','#e8452c'],['Thổ','Earth','#c98a3a'],['Kim','Metal','#9fb4c8'],['Thủy','Water','#2f74c9'],['Mộc','Wood','#3aa35a']];
+const R=150,c=200,pt=i=>{const a=-Math.PI/2+i*2*Math.PI/5;return[c+R*Math.cos(a),c+R*Math.sin(a)]};
+let g='';for(let i=0;i<5;i++){const[a1,b1]=pt(i),[a2,b2]=pt((i+2)%5),dx=a2-a1,dy=b2-b1,L=Math.hypot(dx,dy),k=46/L;g+=`<line x1="${a1+dx*k}" y1="${b1+dy*k}" x2="${a2-dx*k}" y2="${b2-dy*k}" stroke="#f2c14e" stroke-width="3" marker-end="url(#ar)"/>`}
+for(let i=0;i<5;i++){const[x,y]=pt(i);g+=`<circle cx="${x}" cy="${y}" r="40" fill="${E[i][2]}"/><text x="${x}" y="${y+7}" text-anchor="middle"><tspan class="vi">${E[i][0]}</tspan><tspan class="en">${E[i][1]}</tspan></text>`}
+$('wh').innerHTML=g;
+/* mini battle */
+const st=$('stage'),q=$('qdd'),B=[{k:'cu_than',el:'Hỏa',x2:1.5,ar:1.053,fly:1},{k:'voi_dat_set',el:'Thổ',x2:1,ar:1.26},{k:'soi_bac',el:'Kim',x2:1,ar:1.323}];
+let busy=false,cur=null,qBusy=false,stay=0;const N=7,fp=n=>n*100/N+'% 0';
+const cards=on=>document.querySelectorAll('.cd').forEach(c=>c.disabled=!on);
+function hitQ(){q.classList.remove('hit');void q.offsetWidth;q.classList.add('hit');q.style.backgroundPosition=fp(1);setTimeout(()=>q.style.backgroundPosition=fp(2),170);setTimeout(()=>{if(!qBusy)q.style.backgroundPosition=fp(0)},420)}
+function pop(x,y,html,c){const p=document.createElement('div');p.className='pop'+(c?' '+c:'');p.innerHTML=html;p.style.left=x+'px';p.style.top=y+'px';st.appendChild(p);setTimeout(()=>p.remove(),1400)}
+function leave(b){if(!b||b.gone)return;b.gone=1;clearTimeout(stay);b.s.style.transition='opacity .5s';b.s.style.opacity=0;setTimeout(()=>{b.s.remove();if(cur===b)cur=null;busy=false;cards(1)},500)}
+function summon(i,x0){if(busy)return;busy=true;cards(0);
+ const b=B[i],s=document.createElement('div'),H=q.offsetHeight/1.063*(b.fly?.9:.92),w=H*b.ar;s.className='sp';s.style.height=H+'px';s.style.width=w+'px';s.style.backgroundImage=`url(img/${b.k}_walk.webp)`;if(b.fly)s.style.bottom='28%';
+ const W=st.clientWidth;let x=Math.max(0,Math.min(x0??W*.08,W*.4));s.style.transform=`translateX(${x}px)`;st.appendChild(s);
+ const o={b,s,H,w,x:0,ready:0};cur=o;
+ const end=q.offsetLeft+q.offsetWidth*.06-w*.72;let fr=0,last=performance.now();
+ const tick=t=>{if(o.gone||o.halt)return;if(t-last>95){fr=(fr+1)%6;s.style.backgroundPosition=fr*20+'% 0';last=t}
+  x+=(calm?40:Math.max(2.6,W/300));o.x=x;s.style.transform=`translateX(${x}px)`;
+  if(x<end){requestAnimationFrame(tick);return}
+  s.style.backgroundPosition='0 0';o.ready=1;
+  if(!qBusy)hitQ();const dm=Math.round(120*b.x2);const vi=de.dataset.l==='vi';
+  pop(q.offsetLeft-20,st.clientHeight*.18,`-${dm}`+(b.x2>1?` <b>${vi?'Hỏa khắc Kim ×1,5':'Fire beats Metal ×1.5'}</b>`:''));
+  stay=setTimeout(()=>leave(o),2600)};
+ requestAnimationFrame(tick)}
+function strike(){if(qBusy)return;qBusy=true;q.classList.add('tapped');const seq=[3,4,5,6,7,0],dt=calm?60:[110,110,90,240,160,0];let k=0;
+ const step=()=>{const n=seq[k];q.style.backgroundPosition=fp(n);if(n===5)q.classList.add('lunge');if(n===7||n===0)q.classList.remove('lunge');
+  if(n===6){q.classList.remove('hit');void q.offsetWidth;q.classList.add('hit');const o=cur,vi=de.dataset.l==='vi';
+   if(o&&!o.gone&&(o.ready||o.x+o.w>q.offsetLeft-st.clientWidth*.1)){o.halt=1;clearTimeout(stay);o.ready=0;const hr=o.b.k==='voi_dat_set'?1.2:o.b.k==='soi_bac'?1.017:1;o.s.style.backgroundImage=`url(img/${o.b.k}_hit.webp)`;o.s.style.backgroundSize='100% 100%';o.s.style.height=o.H*hr+'px';
+    pop(o.x+o.w*.15,0,'-80','dmg');setTimeout(()=>{o.s.classList.add('ko');o.s.style.transform=`translateX(${o.x-o.w*.5}px)`;setTimeout(()=>leave(o),700)},380)}
+   else pop(q.offsetLeft-q.offsetWidth*.1,st.clientHeight*.12,vi?'Hụt!':'Miss!')}
+  if(++k<seq.length)setTimeout(step,dt[k-1]??60);else qBusy=false};step()}
+q.addEventListener('click',strike);
+let drag=null;
+document.querySelectorAll('.cd').forEach(c=>{
+ c.addEventListener('pointerdown',e=>{if(busy)return;drag={i:+c.dataset.b,x:e.clientX,y:e.clientY,mv:false,c};c.setPointerCapture(e.pointerId)});
+ c.addEventListener('pointermove',e=>{if(!drag)return;if(!drag.mv&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>8){drag.mv=true;drag.g=Object.assign(document.createElement('img'),{className:'gh',src:c.querySelector('img').src,alt:''});document.body.appendChild(drag.g);st.classList.add('drag')}
+  if(drag.g){drag.g.style.left=e.clientX+'px';drag.g.style.top=e.clientY+'px'}});
+ c.addEventListener('pointerup',e=>{if(!drag)return;const d=drag;drag=null;st.classList.remove('drag');if(d.g)d.g.remove();
+  if(!d.mv){summon(d.i);return}const r=st.getBoundingClientRect(),inZ=e.clientX>=r.left&&e.clientX<=r.left+r.width*(innerWidth<=700?.55:.46)&&e.clientY>=r.top-40&&e.clientY<=r.bottom;
+  if(inZ)summon(d.i,e.clientX-r.left-40)});
+ c.addEventListener('pointercancel',()=>{if(drag&&drag.g)drag.g.remove();drag=null;st.classList.remove('drag')});
+ c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();summon(+c.dataset.b)}});
+});
+if(!calm)setTimeout(()=>summon(0),1200);
+}
 </script>
 </body></html>

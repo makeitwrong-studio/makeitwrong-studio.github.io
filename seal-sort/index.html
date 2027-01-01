@@ -1,0 +1,277 @@
+<!doctype html><html lang="vi" data-l="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spirit Seal: Seal Sort · Make It Wrong Studio</title>
+<meta name="description" content="Spirit Seal: Seal Sort. Sort Five-Element seals into their jars across 500 levels, with guardian beasts on call and 25 Spirit Beast cards to collect. Coming soon to Android. A game by Make It Wrong Studio.">
+<link rel="canonical" href="https://makeitwrong-studio.github.io/seal-sort/"><link rel="icon" href="icon.png">
+<meta property="og:image" content="https://makeitwrong-studio.github.io/seal-sort/w_seal-sort.webp">
+<script>(function(){var l;try{l=localStorage.getItem('miw-lang')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-l',l);document.documentElement.lang=l})();</script>
+<style>
+@font-face{font-family:Archivo;src:url(../fonts/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-vietnamese.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+:root{color-scheme:light;--ink:#101d42;--or:#ff6b2c;--co:#f26a5a;--pe:#ffc38f;--cr:#fff4e6;--w:#fff;--pad:clamp(18px,3.4vw,56px);
+--moc:#4f9d58;--hoa:#e5533c;--thuy:#2f8fd0;--tho:#c2873a;--kim:#8e97a8}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--w);color:var(--ink);font:400 17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}img{display:block;max-width:100%;height:auto}
+h2{font-size:clamp(34px,5.4vw,76px);line-height:1.04;font-weight:850;font-stretch:112%;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}p{text-wrap:pretty}
+:focus-visible{outline:4px solid var(--or);outline-offset:3px}
+html[data-l=vi] .en,html[data-l=en] .vi{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:12px 22px;background:var(--ink);color:#fff;font:700 17px Archivo,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--or);color:var(--ink)}
+.btn.ol{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.ol:hover{background:var(--ink);color:#fff;box-shadow:none}
+.top{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);padding:18px 0;font-weight:650;position:relative;z-index:2}
+.top a{text-decoration:none;padding:8px 0}.top a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
+.lg{margin-left:auto;display:flex}.lg button{font:650 16px Archivo,sans-serif;color:inherit;background:none;border:0;border-bottom:3px solid transparent;padding:8px 6px;margin-left:8px;min-height:44px;cursor:pointer}
+html[data-l=vi] .lg [data-set=vi],html[data-l=en] .lg [data-set=en]{border-color:var(--ink)}
+.tag{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;font-weight:750;padding:10px 18px;min-height:46px}
+.tag svg{width:20px;height:20px;color:#ffc94a}
+.ey{font-weight:750;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+/* sprites */
+.o{display:block;aspect-ratio:240/242;background:url(img/ui.webp) no-repeat;background-size:591.667% 247.107%}
+.o.moc{background-position:0 0}.o.hoa{background-position:20.339% 0}.o.thuy{background-position:40.678% 0}.o.tho{background-position:61.017% 0}.o.kim{background-position:81.356% 0}
+.jr{background:url(img/ui.webp) no-repeat 100% 0/645.45% 100%}
+.cd{display:block;aspect-ratio:240/343;background:url(img/cards.webp) no-repeat;background-size:500% 500%}
+.an{display:block;background-repeat:no-repeat}
+
+/* hero */
+.hero{position:relative;isolation:isolate;padding:0 var(--pad) clamp(40px,7vh,84px);background:#f7895f url(img/bg_hoa.webp) 50% 0/cover;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#f26a5af2 0%,#f57a5cd9 34%,#f7895f66 62%,#f7895f1a),linear-gradient(0deg,#ffc38f 0%,#ffc38f00 34%)}
+.hero .emb{position:absolute;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(2px 2px at 20% 30%,#fff8 50%,#0000 51%),radial-gradient(3px 3px at 70% 60%,#ffe2a8aa 50%,#0000 51%),radial-gradient(2px 2px at 85% 20%,#fff9 50%,#0000 51%),radial-gradient(3px 3px at 40% 80%,#ffe2a8 50%,#0000 51%);background-size:340px 300px;animation:drift 18s linear infinite}
+@keyframes drift{to{background-position:0 -300px}}
+.bd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,72px);align-items:center;min-height:calc(100svh - 90px)}
+.say h1{font-size:clamp(46px,7vw,112px);line-height:.96;font-weight:850;font-stretch:112%;letter-spacing:-.025em;margin:14px 0 22px;text-wrap:balance}
+.say h1 small{display:block;font-size:.34em;letter-spacing:.02em;font-stretch:100%;margin-top:.5em}
+.say .lead{font-size:clamp(19px,1.6vw,23px);max-width:34ch;margin-bottom:28px;font-weight:550}
+.say .row{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.say .row a{font-weight:700;text-underline-offset:5px}
+/* mini puzzle */
+.pz{position:relative;margin:clamp(90px,10vw,140px) 14px 14px 0;background:#fff6eadb;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:clamp(18px,2.4vw,32px) clamp(14px,2.4vw,34px) clamp(16px,2vw,24px);box-shadow:0 0 0 4px var(--ink),14px 14px 0 var(--ink)}
+.pz .owl{position:absolute;right:clamp(8px,2vw,30px);bottom:calc(100% - 14px);width:clamp(120px,14vw,200px);pointer-events:none;filter:drop-shadow(0 8px 10px #6a2a1a55);transition:transform .3s}
+.pz.won .owl{animation:hop .55s 3}@keyframes hop{50%{transform:translateY(-16px)}}
+.pz .hd b{display:block;font-size:clamp(20px,1.8vw,26px);font-weight:800;font-stretch:106%;padding-right:clamp(110px,12vw,180px)}
+.pz .hd .hn{display:block;font-size:15px;font-weight:600;margin-top:4px}
+.jars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2vw,28px);align-items:end;padding-top:clamp(50px,6vw,90px)}
+.jar{position:relative;border:0;padding:0;background:none;cursor:pointer;aspect-ratio:220/598;width:100%;max-width:140px;justify-self:center}
+.jar .jr{position:absolute;inset:0}
+.jar .st{position:absolute;left:0;right:0;bottom:7.5%;top:6%;display:flex;flex-direction:column-reverse;align-items:center;pointer-events:none;z-index:1}
+.jar .o{width:61.5%;margin:-4.3% 0;transition:transform .22s cubic-bezier(.3,.7,.2,1.3)}
+.jar.up .o:last-child{transform:translateY(-150%)}
+.jar.sealed::after{content:"";position:absolute;inset:-8% -20%;background:radial-gradient(closest-side,#ffd27acc,#ffd27a00);pointer-events:none;animation:gl 1s ease-out;z-index:2;mix-blend-mode:screen}
+.jar.sealed{cursor:default}.jar.no{animation:sh .3s}
+@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes gl{from{opacity:0;transform:scale(.6)}}
+.pz .ft{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+.pz .ft output{font-weight:700}.pz .ft button{min-height:44px;padding:8px 16px;font-size:16px}
+.win{font-weight:800;color:var(--hoa)}
+@media(max-width:860px){.bd{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:10px}.say h1{margin-top:8px}.hero::before{background:linear-gradient(180deg,#f26a5af2 0%,#f57a5cd0 40%,#f7895f99 70%,#ffc38f)}}
+
+/* parade */
+.pa{position:relative;background:linear-gradient(180deg,#ffc38f 0%,#ffe9cf 100%);padding:clamp(28px,4vw,56px) 0 0;overflow:hidden}
+.pa .tr{display:flex;align-items:flex-end;gap:clamp(18px,3vw,48px);width:max-content;padding:0 var(--pad);animation:slide 60s linear infinite}
+.pa:hover .tr{animation-play-state:paused}
+.pa .an{height:clamp(120px,13vw,190px);flex:none}
+.pa::after{content:"";display:block;height:clamp(26px,3vw,40px);background:linear-gradient(180deg,#e9c89c,#d9ae7a);margin-top:-10px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--ink);color:#fff}
+.how li{padding:clamp(32px,4.4vw,64px) var(--pad);border-right:1px solid #ffffff26;position:relative;overflow:hidden}
+.how li:last-child{border:0}
+.how b{display:block;font-size:clamp(56px,7vw,110px);line-height:1;font-weight:850;font-stretch:112%;color:var(--pe)}
+.how h3{font-size:clamp(24px,2.3vw,34px);font-weight:800;margin:14px 0 8px}
+.how .o{position:absolute;right:clamp(14px,2vw,34px);top:clamp(24px,3vw,44px);width:clamp(54px,5vw,80px)}
+@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}.how li{border-right:0;border-bottom:1px solid #ffffff26}}
+
+/* cycle */
+.cy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(56px,8vw,120px) var(--pad);background:var(--cr) url(img/bg_thuy.webp) 50% 0/cover;position:relative;isolation:isolate}
+.cy::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff4e6f5 0%,#fff4e6e0 48%,#fff4e6a6)}
+.cy .txt p{font-size:19px;max-width:44ch;margin-top:20px}
+.cy .say2{margin-top:26px;font-size:clamp(24px,2.6vw,38px);font-weight:800;min-height:2.6em;line-height:1.2}
+.ring{position:relative;aspect-ratio:1;max-width:560px;width:100%;justify-self:center}
+.ring svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ring button{position:absolute;width:23%;transform:translate(-50%,-50%);border:0;padding:0;background:none;cursor:pointer;border-radius:50%;transition:transform .2s}
+.ring button span.n{position:absolute;left:50%;top:100%;transform:translateX(-50%);font-weight:800;white-space:nowrap;font-size:clamp(14px,1.3vw,18px)}
+.ring button.on{transform:translate(-50%,-50%) scale(1.14)}
+.ring path.a{transition:stroke .2s}.ring path.a.on{stroke:var(--or);stroke-width:7}
+@media(max-width:860px){.cy{grid-template-columns:minmax(0,1fr)}.ring{max-width:430px}.cy::before{background:#fff4e6e6}}
+
+/* guardians */
+.gd{padding:clamp(56px,8vw,120px) var(--pad) 0}
+.gd .head{display:grid;gap:18px;margin-bottom:clamp(28px,4vw,56px)}.gd .head p{font-size:19px;max-width:56ch}
+.gl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.gl li{color:#fff;padding:0 0 28px}
+.gl .sc{position:relative;aspect-ratio:4/5;background:50% 0/cover;display:flex;align-items:flex-end;justify-content:center;padding-bottom:9%;overflow:hidden}
+.gl .sc::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(#0000,#00000030)}
+.gl .an{width:88%;position:relative;z-index:1;filter:drop-shadow(0 12px 10px #0003)}
+.gl h3{font-size:clamp(20px,1.8vw,26px);font-weight:800;margin:18px clamp(14px,1.6vw,24px) 6px}
+.gl p{margin:0 clamp(14px,1.6vw,24px);font-size:17px}
+.gl small{display:block;margin:10px clamp(14px,1.6vw,24px) 0;opacity:.85;font-size:14px}
+.gl .m{background:var(--moc)}.gl .h{background:var(--hoa)}.gl .t{background:var(--thuy)}.gl .d{background:var(--tho)}.gl .k{background:var(--kim)}
+@media(max-width:980px){.gl{grid-template-columns:repeat(2,minmax(0,1fr))}.gl li:last-child{grid-column:1/-1}.gl li:last-child .sc{aspect-ratio:16/9}.gl li:last-child .an{width:44%}}
+@media(max-width:520px){.gl{grid-template-columns:minmax(0,1fr)}.gl .sc,.gl li:last-child .sc{aspect-ratio:4/3}.gl .an,.gl li:last-child .an{width:60%}}
+
+/* album */
+.al{padding:clamp(56px,8vw,120px) var(--pad)}
+.al .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 40px;margin-bottom:28px}
+.al .head p{font-size:19px;max-width:48ch;margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:8px 16px;border:0;font:700 16px Archivo,sans-serif;background:#eef0f5;color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:1100px;gap:clamp(10px,1.4vw,20px)}
+.cards li.off{display:none}
+.cards button{display:block;width:100%;border:0;padding:0;background:none;cursor:pointer;text-align:left;font:inherit;color:inherit;transition:transform .2s}
+.cards button:hover{transform:translateY(-6px)}
+.cards .cw{position:relative;display:block}
+.cards .mv::after{content:"";position:absolute;right:8px;top:8px;width:28px;height:28px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7v10l8-5z' fill='%23ffc38f'/%3E%3C/svg%3E") center/18px no-repeat}
+.cards b{display:block;font-weight:750;margin-top:8px;line-height:1.25}.cards small{font-size:14px;opacity:.75}
+@media(max-width:820px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:560px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.cards b{font-size:14px}.cards small{font-size:12px}}
+.lb{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:#101d42e6;padding:20px}
+.lb.on{display:grid}
+.lb .bx{width:min(560px,100%);background:var(--cr);box-shadow:0 0 0 4px var(--ink)}
+.lb .sc{position:relative;aspect-ratio:5/4;background:50% 0/cover;display:flex;align-items:flex-end;justify-content:center;padding-bottom:7%}
+.lb .sc .an{width:70%;filter:drop-shadow(0 12px 10px #0003)}
+.lb .sc .cd{height:90%;align-self:center}
+.lb .tx{padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.lb b{font-size:24px;font-weight:800}
+
+/* features */
+.fe{background:var(--ink);color:#fff;padding:clamp(56px,8vw,120px) var(--pad);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px)}
+.fe li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;padding:20px 0;border-bottom:1px solid #ffffff26;font-size:clamp(18px,1.5vw,21px)}
+.fe li:first-child{padding-top:0}
+.fe li .o{width:30px}
+@media(max-width:860px){.fe{grid-template-columns:minmax(0,1fr)}}
+.end{background:linear-gradient(180deg,var(--co),var(--pe));display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:end;gap:24px clamp(24px,4vw,64px);padding:clamp(48px,7vw,100px) var(--pad) 0}
+.end .t{padding-bottom:clamp(48px,7vw,100px);display:grid;gap:24px;justify-items:start}
+.end .row{display:flex;flex-wrap:wrap;gap:14px 20px}
+.end img{width:100%;max-width:400px;justify-self:end}
+@media(max-width:860px){.end{grid-template-columns:minmax(0,1fr)}.end .t{padding-bottom:0}.end img{justify-self:center;max-width:280px}}
+footer{background:var(--ink);color:#fff;padding:clamp(48px,7vw,96px) var(--pad) 34px}
+.ml{font-size:clamp(15px,5.2vw,76px);font-weight:850;font-stretch:104%;letter-spacing:-.02em;line-height:1.1;text-decoration-thickness:.07em;text-underline-offset:.14em;text-decoration-color:var(--or)}.ml:hover{color:var(--or)}
+.ft{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:44px}.ft a,.ft span{padding:6px 0}
+@media(prefers-reduced-motion:reduce){.pa .tr,.hero .emb{animation:none}}
+</style></head><body>
+<header class="hero"><div class="emb" aria-hidden="true"></div>
+<nav class="top" aria-label="Menu"><a href="../"><span class="vi">Trang chủ</span><span class="en">Home</span></a><a href="../#games"><span class="vi">Game</span><span class="en">Games</span></a><a href="../#channels"><span class="vi">Kênh</span><span class="en">Channels</span></a><div class="lg" role="group" aria-label="Language / Ngôn ngữ"><button type="button" data-set="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set="en" aria-label="English">EN</button></div></nav>
+<div class="bd">
+<div class="say"><p class="ey">Spirit Seal</p>
+<h1><span class="vi">Linh Thú Xếp Ấn</span><span class="en">Seal Sort</span><small><span class="vi">Spirit Seal: Seal Sort</span><span class="en">Linh Thú Xếp Ấn</span></small></h1>
+<p class="lead"><span class="vi">Xếp ấn Ngũ hành vào bình, bí thì Linh thú hộ mình một tay. Năm trăm màn xếp càng hay, hai lăm thẻ quý về tay sưu tầm.</span><span class="en">Sort Five-Element seals into their jars, with guardian beasts on call. 500 levels and 25 beast cards: collect them all.</span></p>
+<div class="row"><span class="tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 9.4 22.5 12l-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z" fill="currentColor"/></svg><span class="vi">Sắp ra mắt</span><span class="en">Coming soon</span></span><a href="#how"><span class="vi">Xem cách chơi</span><span class="en">See how it plays</span></a></div></div>
+<section class="pz" id="pz" aria-label="Seal Sort mini puzzle"><span class="owl an" data-a="a07" data-now="1" aria-hidden="true"></span>
+<div class="hd"><b><span class="vi">Thử đóng ấn ba bình</span><span class="en">Try sealing three jars</span></b><span class="hn"><span class="vi">Chạm bình để nhấc viên trên cùng, chạm bình khác để thả.</span><span class="en">Tap a jar to lift its top seal, tap another to drop it.</span></span></div>
+<div class="jars" id="jars"></div>
+<div class="ft"><output id="pzs" aria-live="polite"></output><button class="btn ol" id="rs" type="button"><span class="vi">Xếp lại từ đầu</span><span class="en">Start over</span></button></div>
+</section></div></header>
+<main>
+<div class="pa" aria-label="Linh thú / Spirit Beasts"><div class="tr" id="tr"></div></div>
+<ol class="how" id="how">
+<li><span class="o hoa" aria-hidden="true"></span><b>1</b><h3><span class="vi">Nhấc</span><span class="en">Lift</span></h3><p><span class="vi">Chạm một bình, viên ấn trên cùng bay lên.</span><span class="en">Tap a jar and its top seal floats up.</span></p></li>
+<li><span class="o thuy" aria-hidden="true"></span><b>2</b><h3><span class="vi">Thả</span><span class="en">Drop</span></h3><p><span class="vi">Chạm bình khác để thả xuống, lên viên cùng hệ hoặc vào bình trống.</span><span class="en">Tap another jar to drop it, onto the same element or into an empty jar.</span></p></li>
+<li><span class="o moc" aria-hidden="true"></span><b>3</b><h3><span class="vi">Đóng ấn</span><span class="en">Seal</span></h3><p><span class="vi">Gom đủ 4 viên cùng hệ, bình được đóng ấn. Đóng hết là qua màn.</span><span class="en">Gather four seals of one element and the jar is sealed. Seal them all to clear the level.</span></p></li>
+</ol>
+<section class="cy"><div class="txt"><p class="ey"><span class="vi">Luật Tương sinh</span><span class="en">The Generating Cycle</span></p><h2><span class="vi">Có hệ này mới sinh hệ kia</span><span class="en">One element feeds the next</span></h2>
+<p><span class="vi">Từ chặng 2, bạn được thả một viên lên viên của hệ sinh ra nó. Một luật cũ của Ngũ hành mở ra những nước đi mới. Chạm vào từng viên để xem.</span><span class="en">From stage 2 you may drop a seal onto the element that generates it. An old rule of the Five Elements opens up new moves. Tap each seal to see.</span></p>
+<p class="say2" id="cys" aria-live="polite"></p></div>
+<div class="ring" id="ring"><svg viewBox="0 0 100 100" aria-hidden="true" id="rsv"></svg></div></section>
+<section class="gd"><div class="head"><p class="ey"><span class="vi">Linh thú hộ ấn</span><span class="en">Guardian beasts</span></p><h2><span class="vi">Bí nước đi? Gọi bạn đồng hành</span><span class="en">Stuck? Call a guardian</span></h2><p><span class="vi">Mang một Linh thú trong album vào màn. Mỗi hệ có một kỹ năng riêng để gỡ thế bí.</span><span class="en">Bring one beast from your album into a level. Each element has its own skill for getting unstuck.</span></p></div>
+<ul class="gl" id="gl"></ul></section>
+<section class="al"><div class="head"><div><p class="ey">Album</p><h2><span class="vi">25 Linh thú, 25 chặng</span><span class="en">25 beasts, 25 stages</span></h2><p><span class="vi">Mỗi chặng vượt qua mở một thẻ Linh thú vào album và thắp sáng biểu tượng Ngũ hành. Chạm vào thẻ để gặp Linh thú, thẻ có dấu ▶ là Linh thú đang cử động.</span><span class="en">Every stage you clear adds a Spirit Beast card to your album and lights up the Five Elements emblem. Tap a card to meet the beast; cards marked ▶ come alive.</span></p></div>
+<div class="chips" role="group" aria-label="Hệ / Element" id="chips"></div></div>
+<ul class="cards" id="cards"></ul></section>
+<section class="fe"><h2><span class="vi">Trong bình còn có gì</span><span class="en">What else is in the jars</span></h2>
+<ul>
+<li><span class="o moc" aria-hidden="true"></span><span><span class="vi">500 màn, màn nào cũng đã được kiểm tra là giải được.</span><span class="en">500 levels, every one proven solvable.</span></span></li>
+<li><span class="o hoa" aria-hidden="true"></span><span><span class="vi">Viên úp mặt, bình khoá dây bùa, viên hệ Vô và màn Linh thú.</span><span class="en">Face-down seals, charm-locked jars, Void seals and Spirit Beast levels.</span></span></li>
+<li><span class="o thuy" aria-hidden="true"></span><span><span class="vi">Hoàn tác, gợi ý và thêm bình khi bí.</span><span class="en">Undo, hints and an extra jar when you get stuck.</span></span></li>
+<li><span class="o tho" aria-hidden="true"></span><span><span class="vi">Nền và nhạc đổi theo hệ của từng chặng.</span><span class="en">Backgrounds and music change with each stage's element.</span></span></li>
+<li><span class="o kim" aria-hidden="true"></span><span><span class="vi">Chữ trên viên ấn bằng tiếng Việt, tiếng Anh hoặc tiếng Nhật.</span><span class="en">Seal labels in Vietnamese, English or Japanese.</span></span></li>
+<li><span class="o moc" aria-hidden="true"></span><span><span class="vi">Chơi không cần mạng.</span><span class="en">Plays offline.</span></span></li>
+</ul></section>
+<section class="end"><div class="t"><h2><span class="vi">Sắp lên Google Play</span><span class="en">Coming soon to Google Play</span></h2>
+<p><span class="vi">Cùng thế giới Spirit Seal:</span><span class="en">More from the world of Spirit Seal:</span></p>
+<div class="row"><a class="btn" href="../spiritsealchronicles/">Spirit Seal Chronicles</a><a class="btn" href="../beast-guardians/"><span class="vi">Linh Thú Hộ Trận</span><span class="en">Beast Guardians</span></a><a class="btn ol" href="../"><span class="vi">Về trang chủ</span><span class="en">Back to the homepage</span></a></div></div>
+<img src="p_seal-sort.webp" width="1560" height="2080" alt="" loading="lazy"></section>
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbn"><div class="bx"><div class="sc"></div><div class="tx"><div><b id="lbn"></b><br><span class="s"></span></div><button class="btn x" type="button"><span class="vi">Đóng</span><span class="en">Close</span></button></div></div></div>
+<footer><a class="ml" href="mailto:makeitwrong.studio@gmail.com">makeitwrong.studio@gmail.com</a>
+<div class="ft"><a href="https://www.youtube.com/@MakeItWrongStudio"><span class="vi">Kênh YouTube của studio</span><span class="en">Studio YouTube channel</span></a><a href="https://makeitwrong-studio.github.io/spiritsealchronicles/privacy.html"><span class="vi">Quyền riêng tư: Spirit Seal</span><span class="en">Privacy: Spirit Seal</span></a><a href="https://makeitwrong-studio.github.io/little-paws/privacy.html"><span class="vi">Quyền riêng tư: Little Paws</span><span class="en">Privacy: Little Paws</span></a><a href="https://makeitwrong-studio.github.io/mix-munch-street/privacy.html"><span class="vi">Quyền riêng tư: Phố Mix Món</span><span class="en">Privacy: Mix &amp; Munch Street</span></a><a href="https://makeitwrong-studio.github.io/solumbra/privacy.html"><span class="vi">Quyền riêng tư: Solumbra</span><span class="en">Privacy: Solumbra</span></a><span>© 2026 Make It Wrong Studio</span></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),de=document.documentElement,L=()=>de.dataset.l==='vi'?'vi':'en';
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const EL={moc:['Mộc','Wood'],hoa:['Hỏa','Fire'],thuy:['Thủy','Water'],tho:['Thổ','Earth'],kim:['Kim','Metal']};
+const nm=k=>EL[k][L()==='vi'?0:1];
+const N=[['Mầm Trúc','Bamboo Sprout'],['Ốc Rêu','Moss Snail'],['Lộc Non','Sproutfawn'],['Gấu Trúc Lá','Leafpaw'],['Ốc Vườn Rêu','Mossgarden Snail'],['Đom Lửa','Emberfly'],['Chuột Than','Ember Mouse'],['Cú Than','Cinderowl'],['Phượng Non','Emberling'],['Hổ Than','Embercub'],['Ếch Mưa','Rainfrog'],['Cá Chép Mây','Cloud Koi'],['Rái Cá Sóng','Tidepup'],['Sứa Mây','Drizzlejelly'],['Rái Thủy Triều','Tideotter'],['Tê Tê Sỏi','Pebble Pangolin'],['Chuột Chũi Mầm','Sprout Mole'],['Voi Đất Sét','Claytusk'],['Lửng Đất','Mudger'],['Tê Tê Đá Tảng','Boulder Pangolin'],['Ve Đồng','Bronze Cicada'],['Sói Bạc','Silverpup'],['Báo Gấm Kim','Gleamleopard'],['Én Kim','Steelswift'],['Nhím Kim Châm','Needlehog']];
+const E5=['moc','hoa','thuy','tho','kim'],elOf=i=>E5[Math.floor(i/5)],aid=i=>'a'+String(i).padStart(2,'0');
+/* animated beasts: sprite sheets, 6 columns, 12 fps, loaded when near the screen */
+const AM={"a23":{"n":28,"w":412,"h":260},"a12":{"n":33,"w":312,"h":260},"a00":{"n":34,"w":277,"h":260},"a19":{"n":33,"w":325,"h":225},"a20":{"n":33,"w":325,"h":260},"a07":{"n":34,"w":287,"h":260},"a17":{"n":34,"w":424,"h":260},"a11":{"n":33,"w":266,"h":260},"a13":{"n":33,"w":368,"h":260},"a06":{"n":34,"w":365,"h":260},"a05":{"n":33,"w":297,"h":260},"a08":{"n":34,"w":291,"h":260},"a03":{"n":33,"w":395,"h":260},"a01":{"n":35,"w":384,"h":260},"a04":{"n":35,"w":352,"h":260},"a18":{"n":35,"w":417,"h":260}};
+const live=new Set();
+const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;el._vis=e.isIntersecting;if(e.isIntersecting&&!el._ld)load(el)}),{rootMargin:'300px'});
+function load(el){el._ld=1;el.style.backgroundImage='url(img/'+el.dataset.a+'.webp)'}
+function setupAn(el){const m=AM[el.dataset.a];if(!m)return;const R=Math.ceil(m.n/6);el.style.aspectRatio=m.w+'/'+m.h;el.style.backgroundSize='600% '+(R*100)+'%';el._f=Math.floor(Math.random()*m.n);el._R=R;live.add(el);
+ if(el.dataset.now){el._vis=true;load(el)}io.observe(el);paint(el)}
+function paint(el){const m=AM[el.dataset.a],c=el._f%6,r=Math.floor(el._f/6);el.style.backgroundPosition=(c*20)+'% '+(el._R>1?r*100/(el._R-1):0)+'%'}
+setInterval(()=>{if(calm||document.hidden)return;live.forEach(el=>{if(!el.isConnected){live.delete(el);return}if(!el._vis)return;el._f=(el._f+1)%AM[el.dataset.a].n;paint(el)})},83);
+/* parade of every animated beast */
+const tr=$('tr'),PA=Object.keys(AM).sort();tr.innerHTML=PA.concat(PA).map(a=>'<span class="an" data-a="'+a+'" aria-hidden="true"></span>').join('');
+/* mini puzzle */
+const START=[['moc','hoa','thuy','hoa'],['thuy','hoa','moc','moc'],['thuy','moc','thuy','hoa'],[]];
+let J,up=-1,mv=0;const box=$('jars'),pz=$('pz');
+const full=a=>a.length===4&&a.every(x=>x===a[0]);
+function draw(){box.innerHTML='';J.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.className='jar'+(full(a)?' sealed':'')+(i===up?' up':'');
+ b.setAttribute('aria-label',(L()==='vi'?'Bình ':'Jar ')+(i+1)+': '+(a.length?a.map(nm).join(', '):(L()==='vi'?'trống':'empty')));
+ b.innerHTML='<span class="jr"></span><span class="st">'+a.map(k=>'<span class="o '+k+'"></span>').join('')+'</span>';
+ b.onclick=()=>tap(i);box.appendChild(b)});status()}
+function status(){const done=J.filter(full).length,o=$('pzs');pz.classList.toggle('won',done===3);
+ if(done===3)o.innerHTML='<span class="win">'+(L()==='vi'?'Đã đóng ấn đủ ba bình trong '+mv+' nước!':'All three jars sealed in '+mv+' moves!')+'</span>';
+ else o.textContent=(L()==='vi'?'Nước đi: ':'Moves: ')+mv+' · '+(L()==='vi'?'Bình đã đóng ấn: ':'Jars sealed: ')+done+'/3'}
+function shake(i){const b=box.children[i];b.classList.remove('no');void b.offsetWidth;b.classList.add('no')}
+function tap(i){const a=J[i];
+ if(up<0){if(!a.length||full(a))return shake(i);up=i;return draw()}
+ if(i===up){up=-1;return draw()}
+ const s=J[up],t=s[s.length-1];
+ if(a.length<4&&!full(a)&&(!a.length||a[a.length-1]===t)){a.push(s.pop());mv++;up=-1;draw()}
+ else if(a.length&&!full(a)){up=i;draw()}else shake(i)}
+function reset(){J=START.map(a=>a.slice());up=-1;mv=0;draw()}
+$('rs').onclick=reset;reset();
+/* generating cycle: Thủy > Mộc > Hỏa > Thổ > Kim > Thủy */
+const C=['thuy','moc','hoa','tho','kim'],sv=$('rsv'),ring=$('ring'),P=C.map((k,i)=>{const a=-Math.PI/2+i*2*Math.PI/5;return[50+38*Math.cos(a),50+38*Math.sin(a)]});
+let svg='<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#101d42"/></marker></defs>';
+C.forEach((k,i)=>{const[a,b]=P[i],[c,d]=P[(i+1)%5],mx=(a+c)/2,my=(b+d)/2,ox=(mx-50)*.22,oy=(my-50)*.22;
+ svg+='<path class="a" data-i="'+i+'" d="M'+(a+(c-a)*.2)+' '+(b+(d-b)*.2)+' Q'+(mx+ox)+' '+(my+oy)+' '+(a+(c-a)*.8)+' '+(b+(d-b)*.8)+'" fill="none" stroke="#101d42" stroke-width="1.1" marker-end="url(#ah)" vector-effect="non-scaling-stroke"/>'});
+sv.innerHTML=svg;
+C.forEach((k,i)=>{const b=document.createElement('button');b.type='button';b.style.left=P[i][0]+'%';b.style.top=P[i][1]+'%';b.dataset.i=i;
+ b.innerHTML='<span class="o '+k+'"></span><span class="n"><span class="vi">'+EL[k][0]+'</span><span class="en">'+EL[k][1]+'</span></span>';b.onclick=()=>pick(i);ring.appendChild(b)});
+let cur=0;
+function pick(i){cur=i;const a=C[i],b=C[(i+1)%5],l=L();ring.querySelectorAll('button').forEach(x=>x.classList.toggle('on',+x.dataset.i===i||+x.dataset.i===(i+1)%5));
+ sv.querySelectorAll('.a').forEach(p=>p.classList.toggle('on',+p.dataset.i===i));
+ $('cys').innerHTML=(l==='vi'?nm(a)+' sinh '+nm(b)+'.':nm(a)+' feeds '+nm(b)+'.')+'<br><span style="font-weight:500;font-size:.62em">'+(l==='vi'?'Thả viên '+nm(b)+' lên viên '+nm(a)+' được.':'So a '+nm(b)+' seal can drop onto '+nm(a)+'.')+'</span>'}
+pick(0);
+/* guardians */
+const G=[['m','moc',0,'Mọc thêm một bình.','Grows an extra jar.'],['h','hoa',7,'Đốt dây bùa đang khoá bình.','Burns away a charm lock.'],['t','thuy',12,'Đổi chỗ hai viên ấn.','Swaps two seals.'],['d','tho',19,'Đào một viên ở dưới lên.','Digs a buried seal up.'],['k','kim',23,'Chuyển một viên đi tự do.','Moves a seal anywhere.']];
+$('gl').innerHTML=G.map(([c,e,i,v,en])=>'<li class="'+c+'"><div class="sc" data-bg="bg_'+e+'"><span class="an" data-a="'+aid(i)+'" role="img" aria-label="'+N[i][1]+'"></span></div><h3><span class="vi">'+EL[e][0]+'</span><span class="en">'+EL[e][1]+'</span></h3><p><span class="vi">'+v+'</span><span class="en">'+en+'</span></p><small><span class="vi">Ví dụ: '+N[i][0]+'</span><span class="en">For example: '+N[i][1]+'</span></small></li>').join('');
+const bio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.backgroundImage='url(img/'+e.target.dataset.bg+'.webp)';bio.unobserve(e.target)}}),{rootMargin:'400px'});
+document.querySelectorAll('[data-bg]').forEach(x=>bio.observe(x));
+/* album */
+const cpos=i=>(i%5)*25+'% '+Math.floor(i/5)*25+'%',ul=$('cards');
+N.forEach((n,i)=>{const li=document.createElement('li'),e=elOf(i);li.dataset.e=e;
+ li.innerHTML='<button type="button"><span class="cw'+(AM[aid(i)]?' mv':'')+'"><span class="cd" style="background-position:'+cpos(i)+'"></span></span><b><span class="vi">'+n[0]+'</span><span class="en">'+n[1]+'</span></b><small><span class="vi">Chặng '+(i+1)+' · '+EL[e][0]+'</span><span class="en">Stage '+(i+1)+' · '+EL[e][1]+'</span></small></button>';
+ li.querySelector('button').onclick=()=>openLb(i);ul.appendChild(li)});
+const ch=$('chips');[['all','Tất cả','All']].concat(E5.map(k=>[k,EL[k][0],EL[k][1]])).forEach(([k,v,e])=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',k==='all');
+ b.innerHTML='<span class="vi">'+v+'</span><span class="en">'+e+'</span>';b.onclick=()=>{ch.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));ul.querySelectorAll('li').forEach(li=>li.classList.toggle('off',k!=='all'&&li.dataset.e!==k))};ch.appendChild(b)});
+const lb=$('lb');let back=null;
+function openLb(i){const e=elOf(i),id=aid(i),n=N[i],sc=lb.querySelector('.sc');back=document.activeElement;
+ sc.style.backgroundImage='url(img/bg_'+e+'.webp)';
+ sc.innerHTML=AM[id]?'<span class="an" data-a="'+id+'" data-now="1" role="img" aria-label="'+n[1]+'"></span>':'<span class="cd" role="img" aria-label="'+n[1]+'" style="background-position:'+cpos(i)+'"></span>';
+ const a=sc.querySelector('.an');if(a)setupAn(a);
+ $('lbn').innerHTML='<span class="vi">'+n[0]+'</span><span class="en">'+n[1]+'</span>';
+ lb.querySelector('.s').innerHTML='<span class="vi">Hệ '+EL[e][0]+' · Chặng '+(i+1)+'</span><span class="en">'+EL[e][1]+' · Stage '+(i+1)+'</span>';
+ lb.classList.add('on');lb.querySelector('.x').focus()}
+function closeLb(){lb.classList.remove('on');lb.querySelector('.sc').innerHTML='';if(back)back.focus()}
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.closest('.x'))closeLb()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('on'))closeLb()});
+document.querySelectorAll('.an').forEach(setupAn);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(!b)return;const l=b.dataset.set;de.dataset.l=l;de.lang=l;try{localStorage.setItem('miw-lang',l)}catch(x){}draw();pick(cur)});
+}
+</script></body></html>
