@@ -44,12 +44,13 @@ p{text-wrap:pretty}
 .cap .big{font-size:clamp(23px,2.5vw,38px);line-height:1.16;font-weight:750;max-width:24ch;text-wrap:balance}
 .cap .rest p+p{max-width:34ch}.cap .now{opacity:0;visibility:hidden}.on .cap .now{opacity:1;visibility:visible}.on .cap .rest{opacity:0;visibility:hidden}
 .now .btn{background:#fff;color:var(--ink)}.now .btn:hover,.now .btn.no{background:var(--or)}.now p+p{max-width:46ch;margin-top:4px}
+#ch{position:absolute;left:0;top:0;z-index:6;padding:9px 15px;background:#fff;color:var(--ink);font-weight:850;font-size:17px;line-height:1.2;pointer-events:none;opacity:0;transition:opacity .15s;white-space:nowrap}#ch.in{opacity:1}.hero.ms .now .btn{display:none}.lt{cursor:pointer}
 @media(max-width:760px){.wm.d{display:none}.wm.m{display:block;margin:5svh 0 auto;max-height:calc(100svh - 300px)}.top{gap:16px;font-size:16px;padding:12px 0}.cap{min-height:150px}.cap>div{align-content:start}}
 .ten.rg{display:none}.ten.rg text,html[data-l=en] .ten.rg text{font-size:45px}@media(min-width:1560px){.ten.rg{display:block}.ten.vg{display:none}}
 </style></head><body>
 <div class="pin" id="pin"><nav class="top" aria-label="Menu 2"><a class="lo" href="#hero" aria-label="Make It Wrong Studio"><b>MAKE IT W</b><i>R</i><b>ONG</b></a><a href="#games"><span class="vi">Game</span><span class="en">Games</span></a><a href="#channels"><span class="vi">Kênh</span><span class="en">Channels</span></a><a href="studio/"><span class="vi">Về studio</span><span class="en">About</span></a>
 <div class="lg" role="group" aria-label="Language / Ngôn ngữ"><button type="button" data-set="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set="en" aria-label="English">EN</button></div></nav></div>
-<header class="hero" id="hero"><div class="fl" id="fa"></div><div class="fl" id="fb"></div>
+<header class="hero" id="hero"><div class="fl" id="fa"></div><div class="fl" id="fb"></div><span id="ch" aria-hidden="true"><span class="vi">Vào xem</span><span class="en">Step inside</span></span>
 <nav class="top" aria-label="Menu"><a href="#games"><span class="vi">Game</span><span class="en">Games</span></a><a href="#channels"><span class="vi">Kênh</span><span class="en">Channels</span></a><a href="studio/"><span class="vi">Về studio</span><span class="en">About</span></a>
 <div class="lg" role="group" aria-label="Language / Ngôn ngữ"><button type="button" data-set="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set="en" aria-label="English">EN</button></div></nav>
 <h1 class="sr">Make It Wrong Studio</h1>
@@ -144,11 +145,15 @@ function show(g){const k=g&&g.dataset.k;if(k===cur)return;
  const r=g.getBoundingClientRect(),h=H.getBoundingClientRect(),n=cur?back:front;if(cur){back=front;front=n}
  cur=k;n.style.transition='none';n.classList.remove('in');n.style.setProperty('--x',r.x+r.width/2-h.x+'px');n.style.setProperty('--y',r.y+r.height/2-h.y+'px');n.style.backgroundImage='url(media/home/w_'+k+'.webp)';n.style.zIndex=-1;back.style.zIndex=-2;n.offsetWidth;n.style.transition='';n.classList.add('in');H.classList.add('on');words()}
 H.querySelectorAll('.lt').forEach(g=>{g.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){used=true;show(g)}});
- g.addEventListener('click',()=>{used=true;const was=g.classList.contains('a')&&g.dataset.t;H.querySelectorAll('.lt').forEach(x=>delete x.dataset.t);if(was)return show(null);g.dataset.t=1;show(g)});
- g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.dispatchEvent(new Event('click'))}if(e.key==='Escape')show(null)})});
-let ht=0,kc=1e9;const vl=()=>{clearTimeout(ht);ht=0};/* roi chu thi tu ve goc sau 0,6 giay; dang dua chuot toi nut Vao xem thi cho them */
-H.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;if(!cur||e.target.closest('.lt,.btn')){kc=1e9;return vl()}const r=$('nb').getBoundingClientRect(),d=Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2);if(d<kc-3)vl();kc=d;if(!ht)ht=setTimeout(()=>{ht=0;kc=1e9;show(null)},600)});
-H.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){vl();ht=setTimeout(()=>{ht=0;show(null)},150)}});
+ g.addEventListener('pointerdown',e=>{g.dataset.pt=e.pointerType});
+ /* chuot: bam chu la vao trang con. Cam ung, ban phim: lan 1 xem truoc, lan 2 vao */
+ g.addEventListener('click',e=>{used=true;const m=g.dataset.pt==='mouse'&&e.isTrusted,u=D[g.dataset.k].u;if((m||g.classList.contains('a'))&&u){if(e.ctrlKey||e.metaKey)window.open(u);else location.href=u;return}show(g)});
+ g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.dataset.pt='';g.dispatchEvent(new Event('click'))}if(e.key==='Escape')show(null)})});
+let ht=0;const vl=()=>{clearTimeout(ht);ht=0},ch=$('ch');/* roi chu thi tu ve goc; nhan Vao xem chay theo chuot */
+H.addEventListener('pointermove',e=>{const m=e.pointerType==='mouse';if(!m)return H.classList.remove('ms');H.classList.add('ms');const g=e.target.closest('.lt'),r=H.getBoundingClientRect();ch.classList.toggle('in',!!g);if(g){ch.style.transform='translate('+Math.min(e.clientX-r.left+16,r.width-ch.offsetWidth-8)+'px,'+(e.clientY-r.top+20)+'px)'}if(!cur||g)return vl();if(!ht)ht=setTimeout(()=>{ht=0;show(null)},280)});
+H.addEventListener('click',e=>{if(cur&&!H.classList.contains('ms')&&!e.target.closest('.lt,a,button'))show(null)});/* cam ung: giu hinh, cham vung trong moi ve goc */
+H.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')H.classList.remove('ms')});
+H.addEventListener('pointerleave',e=>{ch.classList.remove('in');if(e.pointerType==='mouse'){vl();ht=setTimeout(()=>{ht=0;show(null)},150)}});
 addEventListener('scroll',()=>{if(cur&&H.getBoundingClientRect().bottom<innerHeight*.35){vl();show(null)}},{passive:true});
 if(!calm)setTimeout(()=>{if(used||scrollY>80)return;const r=[...H.querySelectorAll('.lt[data-k=dreamweaver]')].find(x=>x.getBoundingClientRect().width);if(!r)return;show(r);setTimeout(()=>{if(!used)show(null)},2600)},1500);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(!b)return;const l=b.dataset.set;de.dataset.l=l;de.lang=l;try{localStorage.setItem('miw-lang',l)}catch(x){}words()});
@@ -172,6 +177,6 @@ addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&!ms){ms=1;if(!U.c
 const f=()=>{b=0;if(ms)return;let m=null,d=innerHeight*.3;for(const l of T){const r=l.getBoundingClientRect(),x=Math.abs(r.top+r.height/2-innerHeight/2);if(x<d){d=x;m=l}}on(m)};
 if(matchMedia('(any-hover:hover)').matches)ms=1;
 addEventListener('scroll',()=>{if(ms){if(!U.matches(':hover'))hen(null);return}b||(b=requestAnimationFrame(f))},{passive:true});f();
-addEventListener('pageshow',e=>{if(e.persisted){document.querySelectorAll('.zm').forEach(x=>x.remove());on(null)}})})();
+addEventListener('pageshow',e=>{if(e.persisted){show(null);document.querySelectorAll('.zm').forEach(x=>x.remove());on(null)}})})();
 }
 </script></body></html>
